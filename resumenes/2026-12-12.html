@@ -364,10 +364,36 @@ a { color: var(--acento); }
   font-size: .95rem; text-align: left;
 }
 .app-ios-info ol { margin: 6px 0 2px 18px; padding: 0; }
+/* Boton flotante de descarga, justo encima del control de zoom */
+.descarga-flotante {
+  position: fixed; right: 12px; bottom: 76px; z-index: 30;
+  width: 52px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--papel-alto); color: var(--tinta);
+  border: 1px solid var(--tinta); border-radius: 2px;
+  box-shadow: 3px 3px 0 rgba(36,26,18,.35);
+  font-size: 1.35rem; line-height: 1; text-decoration: none;
+}
+.descarga-flotante:hover { background: rgba(122,31,18,.09); color: var(--acento); }
+.descarga-flotante.rec { outline: 2px solid var(--acento); outline-offset: 2px; }
+/* Seccion de descarga (a la que lleva el boton flotante) */
+.descargar-app {
+  margin: 34px 0 8px; padding: 22px 18px 20px; text-align: center;
+  border-top: 3px double var(--tinta); border-bottom: 1px solid var(--linea);
+  scroll-margin-top: 20px;
+}
+.descargar-app h2 {
+  font-family: "Old English Text MT", Georgia, serif;
+  font-size: 1.6rem; letter-spacing: 1px; margin: 0 0 6px; font-weight: 400;
+}
+.descargar-app p { margin: 0 auto 4px; max-width: 560px; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
 
 /* ================= IMPRESION ================= */
 @media print {
-  .control-letra, .app-descarga, .app-ios-info { display: none; }
+  .control-letra, .app-descarga, .app-ios-info, .descarga-flotante, .descargar-app { display: none; }
   html, body { background: #fff; }
   body { padding: 0; }
   body::before { display: none; }
@@ -399,6 +425,8 @@ a { color: var(--acento); }
   <button type="button" class="esc-mas" data-delta="1" aria-label="Letra más grande">A+</button>
   <span class="sr" aria-live="polite" id="esc-aviso"></span>
 </div>
+<a class="descarga-flotante" id="btn-flotante-descarga" href="#descargar-app"
+   aria-label="Descargar la app de Atenas" title="Descargar la app">⬇</a>
 <div class="hoja">
 
   <div class="cinta">
@@ -424,20 +452,6 @@ a { color: var(--acento); }
       <span>Últimas noticias del mundo</span>
     </div>
   </header>
-
-  <div class="app-descarga" role="group" aria-label="Descargar o instalar la app de Atenas">
-    <a class="btn-app" id="btn-android" href="../descargas/atenas.apk" download>Android: descargar la app</a>
-    <button class="btn-app" id="btn-ios" type="button" aria-expanded="false" aria-controls="app-ios-info">iPhone / iPad: cómo instalarla</button>
-  </div>
-  <div class="app-ios-info" id="app-ios-info" hidden>
-    <strong>En iPhone o iPad (Apple no permite archivos APK):</strong>
-    <ol>
-      <li>Abre esta página en <b>Safari</b>.</li>
-      <li>Pulsa el botón <b>Compartir</b> (el cuadrado con la flecha hacia arriba).</li>
-      <li>Elige <b>«Agregar a pantalla de inicio»</b> y luego <b>«Agregar»</b>.</li>
-    </ol>
-    Quedará el icono del Partenón en tu pantalla de inicio, como una app más.
-  </div>
 
 <nav class="sumario" aria-label="Sumario de la edición"><a href="#seccion-1"><span class="num">I</span>Tecnología e IA</a><a href="#seccion-2"><span class="num">II</span>Datos y analítica</a><a href="#seccion-3"><span class="num">III</span>Ciencia</a><a href="#seccion-4"><span class="num">IV</span>Mercados y finanzas</a></nav>
 
@@ -655,10 +669,28 @@ a { color: var(--acento); }
       <p class="firma">— El Editor</p>
     </section>
 
+  <section class="descargar-app" id="descargar-app">
+    <h2>Descargar la app de Atenas</h2>
+    <p>Lleva el periódico en tu pantalla de inicio, con el icono del Partenón y sin barras del navegador.</p>
+    <div class="app-descarga" role="group" aria-label="Descargar o instalar la app de Atenas">
+      <a class="btn-app" id="btn-android" href="../descargas/atenas.apk" download>Android: descargar la app</a>
+      <button class="btn-app" id="btn-ios" type="button" aria-expanded="false" aria-controls="app-ios-info">iPhone / iPad: cómo instalarla</button>
+    </div>
+    <div class="app-ios-info" id="app-ios-info" hidden>
+      <strong>En iPhone o iPad (Apple no permite archivos APK):</strong>
+      <ol>
+        <li>Abre esta página en <b>Safari</b>.</li>
+        <li>Pulsa el botón <b>Compartir</b> (el cuadrado con la flecha hacia arriba).</li>
+        <li>Elige <b>«Agregar a pantalla de inicio»</b> y luego <b>«Agregar»</b>.</li>
+      </ol>
+      Quedará el icono del Partenón en tu pantalla de inicio, como una app más.
+    </div>
+  </section>
+
   <footer class="pie">
     <span class="flor" aria-hidden="true">❦</span>
     <p>ATENAS · Nº 0 · sábado, 12 de diciembre de 2026</p>
-    <p>Compuesto y publicado el 12/12/2026 18:53 · Todas las historias enlazan a su fuente original</p>
+    <p>Compuesto y publicado el 12/12/2026 18:55 · Todas las historias enlazan a su fuente original</p>
     <p>Retícula, columnas y consultas de contenedor según Modern Web Guidance</p>
   </footer>
 
@@ -702,6 +734,8 @@ a { color: var(--acento); }
   var caja = document.getElementById('app-ios-info');
   if (esAndroid && bA) bA.classList.add('rec');
   if (esIOS && bI) bI.classList.add('rec');
+  var bD = document.getElementById('btn-flotante-descarga');
+  if ((esAndroid || esIOS) && bD) bD.classList.add('rec');
   if (bI && caja) {
     bI.addEventListener('click', function () {
       var abrir = caja.hidden;
