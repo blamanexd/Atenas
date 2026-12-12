@@ -46,5 +46,6 @@ jobs:
           git checkout --orphan edicion-del-dia
           git add -A
           git commit -m "Edición $(date -u +%F)" --allow-empty
-          git branch -M main
-          git push -f origin main
+          # La rama "edicion" es la que sirve GitHub Pages;
+          # "main" queda como rama de desarrollo en tu PC.
+          git push -f origin HEAD:edicion
