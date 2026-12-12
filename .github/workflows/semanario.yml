@@ -1,0 +1,50 @@
+name: Publicar Atenas
+
+# Cada día a las 12:00 UTC = 7:00 AM en Colombia (UTC-5, sin horario de verano)
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: semanario
+  cancel-in-progress: false
+
+jobs:
+  edicion:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 'Paso 1 · Recolectar titulares de las 10 fuentes'
+        run: python semanario/recolectar.py
+
+      - name: 'Paso 2 · Redactar la edición con IA (español)'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python semanario/editar.py
+
+      - name: 'Paso 3 · Componer el periódico con sus fotos'
+        run: python semanario/publicar.py
+
+      - name: 'Paso 4 · Archivar (conservar 14 ediciones)'
+        run: python semanario/limpiar.py 14
+
+      - name: 'Paso 5 · Publicar en internet'
+        run: |
+          git config user.name "Atenas"
+          git config user.email "semanario@users.noreply.github.com"
+          git checkout --orphan edicion-del-dia
+          git add -A
+          git commit -m "Edición $(date -u +%F)" --allow-empty
+          git branch -M main
+          git push -f origin main

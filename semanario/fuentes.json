@@ -1,0 +1,15 @@
+{
+  "semanas_atras": 1,
+  "fuentes": [
+    { "nombre": "TechCrunch", "seccion": "Tecnología e IA", "rss": "https://techcrunch.com/feed/" },
+    { "nombre": "The Verge", "seccion": "Tecnología e IA", "rss": "https://www.theverge.com/rss/index.xml" },
+    { "nombre": "Wired", "seccion": "Tecnología e IA", "rss": "https://www.wired.com/feed/rss" },
+    { "nombre": "Xataka", "seccion": "Tecnología e IA", "rss": "https://feeds.feedburner.com/xataka" },
+    { "nombre": "MIT Technology Review", "seccion": "Datos y analítica", "rss": "https://www.technologyreview.com/feed/" },
+    { "nombre": "KDnuggets", "seccion": "Datos y analítica", "rss": "https://www.kdnuggets.com/feed" },
+    { "nombre": "ScienceDaily", "seccion": "Ciencia", "rss": "https://www.sciencedaily.com/rss/all.xml" },
+    { "nombre": "BBC Ciencia", "seccion": "Ciencia", "rss": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
+    { "nombre": "MarketWatch", "seccion": "Mercados y finanzas", "rss": "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
+    { "nombre": "CNBC", "seccion": "Mercados y finanzas", "rss": "https://www.cnbc.com/id/100003114/device/rss/rss.html" }
+  ]
+}

@@ -1,0 +1,726 @@
+# -*- coding: utf-8 -*-
+"""
+PUBLICADOR DEL SEMANARIO
+Toma la edicion preparada (datos/editorial.json) y genera el periodico
+visual en HTML con estilo de periodico antiguo dentro de resumenes/.
+
+Diseño: papel envejecido, retícula de periodico, columnas de texto,
+consultas de contenedor (adaptan la tarjeta a su ancho) y fotos
+descargadas localmente para que la edición funcione sin internet.
+
+Uso:  python publicar.py
+"""
+
+import hashlib
+import json
+import os
+import urllib.parse
+import urllib.request
+from datetime import datetime
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+PROYECTO = os.path.dirname(BASE)
+ENTRADA = os.path.join(BASE, "datos", "editorial.json")
+SALIDA_DIR = os.path.join(PROYECTO, "resumenes")
+IMAGENES_DIR = os.path.join(SALIDA_DIR, "imagenes")
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Semanal/1.0"
+
+ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+
+
+# ------------------------------------------------------------------ utilidades
+def esc(texto):
+    """Escape basico para HTML."""
+    return (str(texto or "")
+            .replace("&", "&amp;")
+            .replace("<", "&lt;")
+            .replace(">", "&gt;")
+            .replace('"', "&quot;"))
+
+
+def descargar_imagenes(noticias):
+    """Descarga las fotos a resumenes/imagenes/ para que el periodico
+    funcione siempre (sin depender de sitios externos)."""
+    os.makedirs(IMAGENES_DIR, exist_ok=True)
+    vistos = {}
+    ok = 0
+    for n in noticias:
+        url = n.get("imagen", "")
+        if not url:
+            n["imagen_local"] = ""
+            continue
+        if url in vistos:
+            n["imagen_local"] = vistos[url]
+            continue
+        try:
+            bajo = url.split("?")[0].lower()
+            ext = ".jpg"
+            for e in (".png", ".webp", ".gif"):
+                if bajo.endswith(e):
+                    ext = e
+            nombre = hashlib.md5(url.encode()).hexdigest()[:16] + ext
+            ruta = os.path.join(IMAGENES_DIR, nombre)
+            if not os.path.exists(ruta) or os.path.getsize(ruta) < 800:
+                p = urllib.parse.urlparse(n.get("enlace", ""))
+                referer = "%s://%s" % (p.scheme, p.netloc) if p.netloc else ""
+                encabezados = {"User-Agent": UA}
+                if referer:
+                    encabezados["Referer"] = referer
+                req = urllib.request.Request(url, headers=encabezados)
+                datos = urllib.request.urlopen(req, timeout=20).read()
+                if len(datos) < 800:
+                    raise ValueError("imagen demasiado pequena")
+                with open(ruta, "wb") as f:
+                    f.write(datos)
+            n["imagen_local"] = "imagenes/" + nombre
+            vistos[url] = n["imagen_local"]
+            ok += 1
+        except Exception:
+            n["imagen_local"] = ""   # se usara el ornamento
+    return ok
+
+
+# ------------------------------------------------------------------- fragmentos
+def bloque_imagen(n, eager=False):
+    """Foto vintage de la noticia o ornamento tipografico si no hay."""
+    img = n.get("imagen_local", "") or n.get("imagen", "")
+    if img:
+        cap = ""
+        if n.get("fuente"):
+            cap = '<figcaption>Foto: %s</figcaption>' % esc(n["fuente"])
+        prio = ' loading="eager" fetchpriority="high"' if eager else ' loading="lazy"'
+        return ('<figure class="foto"><img src="%s" alt="%s"%s>%s</figure>'
+                % (esc(img), esc(n["titulo"]), prio, cap))
+    return ('<div class="ornamento" aria-hidden="true">'
+            '<span class="grieta"></span>❦<span class="grieta"></span></div>')
+
+
+def tarjeta_noticia(n, clase=""):
+    """Una noticia como region de tarjeta: foto, titular, resumen,
+    nota 'por que importa' y pie con la fuente (todos hijos directos)."""
+    clase = ("noticia " + clase).strip()
+    tiene_foto = bool(n.get("imagen_local") or n.get("imagen"))
+    if tiene_foto:
+        clase += " has-foto"
+    porque = ""
+    if n.get("por_que"):
+        porque = ('<p class="porque"><span class="etiqueta">Por qué importa</span>%s</p>'
+                  % esc(n["por_que"]))
+    fecha = ('<span class="fecha">%s</span>' % esc(n["fecha"])) if n.get("fecha") else ""
+    return """
+      <article class="%s">
+        %s
+        <h3><a href="%s" target="_blank" rel="noopener">%s</a></h3>
+        <p class="resumen">%s</p>
+        %s
+        <footer class="fuente">%s · <a href="%s" target="_blank" rel="noopener">Ver fuente ↗</a>%s</footer>
+      </article>""" % (clase, bloque_imagen(n), esc(n["url"]), esc(n["titulo"]),
+                       esc(n.get("resumen", "")), porque,
+                       esc(n.get("fuente", "")), esc(n["url"]), fecha)
+
+
+def caja_rail(titulo, cuerpo, clase=""):
+    return ('<div class="caja %s"><h3>%s</h3>%s</div>' % (clase, esc(titulo), cuerpo))
+
+
+def construir_rail(ed, todas):
+    """Barra lateral: cifras de la edición, fuentes y notas de cabecera."""
+    fuentes = {}
+    fotos = 0
+    for n in todas:
+        f = n.get("fuente", "—")
+        fuentes[f] = fuentes.get(f, 0) + 1
+        if n.get("imagen_local") or n.get("imagen"):
+            fotos += 1
+
+    cifras = ("<ul class='lista-cifras'>"
+              "<li><strong>%d</strong><span>noticias</span></li>"
+              "<li><strong>%d</strong><span>fuentes</span></li>"
+              "<li><strong>%d</strong><span>fotografías</span></li>"
+              "</ul>" % (len(todas), len(fuentes), fotos))
+
+    items = "".join(
+        "<li><span>%s</span><b>%d</b></li>" % (esc(f), c)
+        for f, c in sorted(fuentes.items(), key=lambda x: -x[1]))
+    lista_fuentes = "<ul class='lista-fuentes'>%s</ul>" % items
+
+    return ('<aside class="rail">'
+            + caja_rail("En cifras", cifras, "cifras")
+            + caja_rail("Fuentes de la semana", lista_fuentes, "fuentes")
+            + "</aside>")
+
+
+# ------------------------------------------------------------------------ main
+def main():
+    if not os.path.exists(ENTRADA):
+        print("Falta datos/editorial.json — primero prepara la edicion.")
+        return
+
+    with open(ENTRADA, encoding="utf-8") as f:
+        ed = json.load(f)
+
+    fecha_txt = ed.get("fecha", datetime.now().strftime("%Y-%m-%d"))
+    try:
+        dt = datetime.strptime(fecha_txt, "%Y-%m-%d")
+        meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+                 "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+        dias = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+        fecha_larga = "%s, %d de %s de %d" % (dias[dt.weekday()], dt.day,
+                                              meses[dt.month - 1], dt.year)
+    except ValueError:
+        fecha_larga = fecha_txt
+
+    destacados = ed.get("destacados", [])
+    secciones = ed.get("secciones", [])
+    todas = list(destacados) + [n for s in secciones for n in s.get("noticias", [])]
+    bajadas = descargar_imagenes(todas)
+    print("Fotos guardadas localmente: %d/%d" % (bajadas, len(todas)))
+
+    # --- Portada -------------------------------------------------------
+    principal = tarjeta_noticia(destacados[0], "destacada") if destacados else ""
+    secundarias = "\n".join(tarjeta_noticia(n, "nota") for n in destacados[1:3])
+
+    # --- Sumario (indice con enlaces a cada seccion) --------------------
+    items_sumario = []
+    for i, s in enumerate(secciones, 1):
+        num = ROMANOS[i - 1] if i <= len(ROMANOS) else str(i)
+        items_sumario.append(
+            '<a href="#seccion-%d"><span class="num">%s</span>%s'
+            '<span class="punto">%s</span></a>'
+            % (i, num, esc(s["nombre"]), esc(s.get("icono", "❦"))))
+    sumario = '<nav class="sumario" aria-label="Sumario de la edición">%s</nav>' % "".join(items_sumario)
+
+    # --- Secciones ------------------------------------------------------
+    bloques_seccion = []
+    for i, s in enumerate(secciones, 1):
+        num = ROMANOS[i - 1] if i <= len(ROMANOS) else str(i)
+        noticias = "\n".join(tarjeta_noticia(n) for n in s.get("noticias", []))
+        contador = "%d noticias" % len(s.get("noticias", []))
+        bloques_seccion.append("""
+    <section class="seccion" id="seccion-%d">
+      <h2 class="tit-seccion">
+        <span class="lado"></span>
+        <span class="rotulo"><span class="num">%s</span>
+        <span class="icono">%s</span> %s
+        <span class="cuenta">%s</span></span>
+        <span class="lado"></span>
+      </h2>
+      <div class="rejilla">%s</div>
+    </section>""" % (i, num, esc(s.get("icono", "❦")), esc(s["nombre"]),
+                     contador, noticias))
+    secciones_html = "\n".join(bloques_seccion)
+
+    # --- Cierre del editor ---------------------------------------------
+    cierre = ""
+    if ed.get("cierre"):
+        cierre = """
+    <section class="cierre">
+      <h2>✎ El cierre del editor</h2>
+      <p class="mano">%s</p>
+      <p class="firma">— El Editor</p>
+    </section>""" % esc(ed["cierre"])
+
+    rail = construir_rail(ed, todas)
+
+    # --- Composición: se reemplazan tokens @@...@@ (evita choques con %)
+    html = PLANTILLA
+    reemplazos = {
+        "TITULO": esc(ed.get("titulo", "Atenas")),
+        "BAJADA": esc(ed.get("bajada", "La ciudad de la sabiduría")),
+        "FECHA_TXT": esc(fecha_txt),
+        "FECHA_LARGA": esc(fecha_larga),
+        "NUMERO": esc(ed.get("numero", fecha_txt)),
+        "SUMARIO": sumario,
+        "PRINCIPAL": principal,
+        "SECUNDARIAS": secundarias,
+        "SECCIONES": secciones_html,
+        "RAIL": rail,
+        "CIERRE": cierre,
+        "GENERADO": datetime.now().strftime("%d/%m/%Y %H:%M"),
+        "TOTAL": str(len(todas)),
+    }
+    for clave, valor in reemplazos.items():
+        html = html.replace("@@" + clave + "@@", valor)
+
+    os.makedirs(SALIDA_DIR, exist_ok=True)
+    salida = os.path.join(SALIDA_DIR, "%s.html" % fecha_txt)
+    with open(salida, "w", encoding="utf-8") as f:
+        f.write(html)
+
+    publicar_indices(fecha_txt)
+    print("Periodico publicado: %s" % salida)
+
+
+def publicar_indices(fecha_txt):
+    """Escribe resumenes/index.html (archivo de ediciones) y un index.html
+    en la raiz que redirige a la ultima edicion (lo que abre el celular)."""
+    ediciones = sorted(
+        (f[:-5] for f in os.listdir(SALIDA_DIR)
+         if f.endswith(".html") and f != "index.html"),
+        reverse=True)
+    if not ediciones:
+        return
+
+    filas = "\n".join(
+        '<li><a href="%s.html">%s</a></li>' % (e, e) for e in ediciones)
+    indice = INDICE_TEMPLATE.replace("@@FILAS@@", filas).replace(
+        "@@ULTIMA@@", ediciones[0])
+    with open(os.path.join(SALIDA_DIR, "index.html"), "w", encoding="utf-8") as f:
+        f.write(indice)
+
+    raiz = ('<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
+            '<meta http-equiv="refresh" content="0; url=resumenes/%s.html">'
+            '<title>Atenas</title></head>'
+            '<body style="font-family:Georgia,serif;background:#f3e9d2;'
+            'color:#241a12;display:grid;place-items:center;min-height:100vh;'
+            'text-align:center">'
+            '<p>Abriendo la última edición…<br><a href="resumenes/%s.html">'
+            '%s</a><br><a href="resumenes/index.html">Ediciones anteriores</a>'
+            '</p></body></html>') % (ediciones[0], ediciones[0], ediciones[0])
+    with open(os.path.join(PROYECTO, "index.html"), "w", encoding="utf-8") as f:
+        f.write(raiz)
+
+
+# ------------------------------------------------------------------ plantilla
+PLANTILLA = """<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>@@TITULO@@ — @@FECHA_TXT@@</title>
+<style>
+/* ================= PAPEL Y TINTA ================= */
+:root {
+  --tinta: #241a12;
+  --tinta-suave: #4a3c2d;
+  --gris: #6d5f4f;
+  --linea: #b9a888;
+  --acento: #7a1f12;
+  --acento-claro: #a8452f;
+  --papel: #f3e9d2;
+  --papel-alto: #f8f1de;
+  --sombra: rgba(36, 26, 18, .5);
+}
+* { box-sizing: border-box; }
+html { background: #3a2f22; }
+body {
+  margin: 0;
+  padding: 26px 14px 70px;
+  color: var(--tinta);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.62;
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(120,90,50,.10), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(90,60,30,.14), transparent 50%),
+    linear-gradient(180deg, #efe4c9 0%, #f5ecd9 45%, #eee0c0 100%);
+  background-attachment: fixed;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    radial-gradient(circle at 12% 30%, rgba(140,100,60,.10) 0 60px, transparent 61px),
+    radial-gradient(circle at 88% 70%, rgba(120,90,50,.09) 0 90px, transparent 91px),
+    radial-gradient(circle at 60% 15%, rgba(150,110,70,.07) 0 50px, transparent 51px),
+    repeating-linear-gradient(0deg, rgba(120,95,60,.035) 0 1px, transparent 1px 3px);
+}
+a { color: var(--acento); }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+.salto {
+  position: absolute; left: -9999px; top: 0; z-index: 20;
+  background: var(--tinta); color: var(--papel); padding: 10px 16px;
+}
+.salto:focus { left: 8px; top: 8px; }
+
+/* ================= HOJA ================= */
+.hoja {
+  position: relative; z-index: 1;
+  max-width: 1180px; margin: 0 auto;
+  container: hoja / inline-size;
+  background:
+    linear-gradient(180deg, rgba(255,250,235,.65), rgba(240,228,200,.55)),
+    var(--papel);
+  padding: 0 clamp(16px, 4vw, 56px) 56px;
+  box-shadow: 0 0 0 1px #c9b795, 0 14px 40px var(--sombra);
+  border-top: 8px solid var(--tinta);
+}
+/* cinta superior de la edicion */
+.cinta {
+  background: var(--tinta); color: var(--papel);
+  margin: 0 calc(-1 * clamp(16px, 4vw, 56px)) 0;
+  padding: 6px clamp(16px, 4vw, 56px);
+  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.cinta .marca { color: #e9c98a; }
+
+/* ================= CABECERA ================= */
+.cabecera { text-align: center; padding-top: 26px; }
+.antetitulo {
+  font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+  color: var(--gris); border-bottom: 1px solid var(--linea);
+  padding-bottom: 8px; margin-bottom: 12px;
+}
+.masthead { display: flex; align-items: center; justify-content: center; gap: clamp(10px, 3vw, 26px); }
+.masthead .flor { color: var(--acento); font-size: clamp(20px, 3vw, 34px); }
+.cabecera h1 {
+  font-family: "Old English Text MT", "UnifrakturMaguntia", Georgia, serif;
+  font-size: clamp(40px, 8.5vw, 92px);
+  margin: 4px 0 2px; font-weight: 700;
+  letter-spacing: 2px; line-height: 1;
+}
+.lema { font-style: italic; color: var(--gris); font-size: 15px; }
+.regla-doble { border: none; border-top: 3px double var(--tinta); margin: 14px 0 0; }
+.linea-fecha {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+  font-size: 11.5px; color: var(--tinta-suave);
+  border-bottom: 1px solid var(--tinta);
+  padding: 7px 2px; text-transform: uppercase; letter-spacing: 2px;
+}
+
+/* ================= SUMARIO (sticky) ================= */
+.sumario {
+  position: sticky; top: 0; z-index: 6;
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 4px clamp(12px, 3vw, 30px);
+  background: var(--papel-alto);
+  border-bottom: 1px solid var(--tinta);
+  box-shadow: 0 6px 12px -10px rgba(36,26,18,.6);
+  padding: 9px 6px; margin: 0 -4px;
+}
+.sumario a {
+  display: inline-flex; align-items: baseline; gap: 7px;
+  text-decoration: none; color: var(--tinta);
+  font-size: 13px; letter-spacing: 1.6px; text-transform: uppercase;
+  padding: 3px 6px; border-radius: 2px;
+}
+.sumario a .num {
+  font-family: "Old English Text MT", Georgia, serif;
+  color: var(--acento); font-size: 15px;
+}
+.sumario a .punto { color: var(--gris); font-size: 11px; }
+.sumario a:hover { background: rgba(122,31,18,.09); color: var(--acento); }
+
+/* ================= PORTADA ================= */
+.portada {
+  display: grid; grid-template-columns: 1.65fr 1fr; gap: clamp(20px, 3vw, 34px);
+  padding: 26px 0; border-bottom: 3px double var(--tinta);
+}
+.noticia { container-type: inline-size; }
+.noticia h3 { margin: 6px 0 8px; line-height: 1.18; font-size: 20px; font-weight: 700; }
+.noticia h3 a { color: inherit; text-decoration: none; }
+.noticia h3 a:hover { color: var(--acento); text-decoration: underline; text-underline-offset: 3px; }
+.resumen { margin: 0 0 8px; font-size: 15.5px; text-align: justify; hyphens: auto; }
+.destacada h3 {
+  font-size: clamp(28px, 4vw, 46px); font-weight: 900;
+  letter-spacing: -.5px; margin-top: 10px;
+}
+.destacada .resumen::first-letter {
+  font-family: "Old English Text MT", Georgia, serif;
+  color: var(--acento); float: left;
+  font-size: 3.1em; line-height: .76; padding: 8px 12px 0 0;
+}
+.destacada .resumen { font-size: 17.5px; }
+.destacada .resumen { columns: 2; column-gap: 28px; column-rule: 1px solid var(--linea); }
+
+/* tarjetas laterales de la portada (foto flotando a la izquierda) */
+.nota { container-type: inline-size; }
+@container (inline-size > 320px) {
+  /* la foto flota a la izquierda y el texto la rodea (salvo la portada,
+     que conserva la foto grande arriba) */
+  .nota > .foto, .noticia.has-foto:not(.destacada) > .foto {
+    float: left; width: 44%;
+    margin: .3rem 1rem .4rem 0;
+  }
+  .nota::after, .noticia.has-foto:not(.destacada)::after {
+    content: ""; display: block; clear: both;
+  }
+}
+.secundarias .noticia { padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px dotted var(--linea); }
+.secundarias .noticia:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+.secundarias .noticia h3 { font-size: 19px; }
+.secundarias .resumen { font-size: 14.5px; }
+
+/* ================= FOTOS VINTAGE ================= */
+.foto { position: relative; margin: 0 0 8px; --ar: 16 / 9; }
+.foto img {
+  display: block; width: 100%; aspect-ratio: var(--ar);
+  object-fit: cover; border: 1px solid var(--tinta);
+  filter: sepia(.5) contrast(1.08) brightness(.97) saturate(.75);
+  box-shadow: 0 2px 0 rgba(36,26,18,.25);
+}
+.foto::after {
+  content: ""; position: absolute; inset-inline: 0; top: 0;
+  aspect-ratio: var(--ar); pointer-events: none;
+  background-image: radial-gradient(rgba(40,25,10,.30) .8px, transparent 1.1px);
+  background-size: 3px 3px; mix-blend-mode: multiply; opacity: .3;
+}
+.nota .foto { --ar: 4 / 3; }
+.foto figcaption {
+  font-size: 11px; font-style: italic; color: var(--gris);
+  text-align: right; padding-top: 3px;
+}
+.ornamento {
+  display: flex; align-items: center; gap: 12px; justify-content: center;
+  color: var(--gris); font-size: 20px; margin-bottom: 8px;
+  background: repeating-linear-gradient(-45deg, rgba(120,95,60,.07) 0 6px, transparent 6px 12px);
+  border: 1px dashed var(--linea); padding: 16px 12px;
+}
+.ornamento .grieta { flex: 1; border-top: 1px solid var(--linea); }
+
+/* ================= CUERPO: columnas + rail ================= */
+.cuerpo {
+  display: grid; grid-template-columns: minmax(0, 1fr) 268px;
+  gap: clamp(22px, 3vw, 40px);
+  align-items: start;
+}
+.seccion { scroll-margin-top: 74px; padding: 30px 0 10px; }
+.tit-seccion {
+  display: flex; align-items: center; gap: 16px;
+  margin: 0 0 22px; font-weight: 400;
+}
+.tit-seccion .lado { flex: 1; border-top: 3px double var(--tinta); }
+.tit-seccion .rotulo {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: "Old English Text MT", Georgia, serif;
+  font-size: clamp(21px, 2.6vw, 30px); letter-spacing: 3px;
+  text-align: center;
+}
+.tit-seccion .num {
+  font-size: 13px; letter-spacing: 2px; color: var(--papel);
+  background: var(--tinta); padding: 3px 8px; border-radius: 2px;
+  font-family: Georgia, serif;
+}
+.tit-seccion .icono { font-size: .7em; }
+.tit-seccion .cuenta {
+  font-family: Georgia, serif; font-size: 11px; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--gris);
+  border: 1px solid var(--linea); padding: 2px 7px; border-radius: 2px;
+}
+.rejilla {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  column-gap: clamp(20px, 3vw, 34px); row-gap: 0;
+}
+.rejilla .noticia { border-top: 1px solid var(--linea); padding: 18px 0; }
+.rejilla .noticia:first-child { border-top: 3px double var(--tinta); }
+/* noticia sin foto: fondo de papel y ornamento, nunca hueco */
+.rejilla .noticia:not(.has-foto) {
+  background: linear-gradient(180deg, rgba(122,31,18,.035), transparent 70%);
+  padding-inline: 14px; margin-inline: -14px;
+}
+
+/* etiqueta "por que importa" */
+.porque {
+  font-size: 14px; background: rgba(122,31,18,.06);
+  border-left: 4px solid var(--acento); padding: 9px 13px;
+  margin: 10px 0; font-style: italic; color: var(--tinta-suave);
+}
+.porque .etiqueta {
+  display: block; font-style: normal; font-size: 10.5px;
+  letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--acento); font-weight: bold; margin-bottom: 3px;
+}
+.fuente {
+  font-size: 11px; color: var(--gris); text-transform: uppercase;
+  letter-spacing: 1.5px; margin: 10px 0 0;
+  border-top: 1px dotted var(--linea); padding-top: 6px;
+  font-family: Georgia, serif;
+}
+.fuente a { color: var(--acento); font-weight: bold; text-decoration: none; }
+.fuente a:hover { text-decoration: underline; }
+.fecha { float: right; }
+
+/* ================= RAIL LATERAL ================= */
+.rail { position: sticky; top: 66px; display: grid; gap: 16px; }
+.caja {
+  border: 1px solid var(--tinta); background: var(--papel-alto);
+  padding: 14px 15px 16px; box-shadow: 3px 3px 0 rgba(36,26,18,.14);
+  container-type: inline-size;
+}
+.caja h3 {
+  margin: 0 0 10px; font-family: "Old English Text MT", Georgia, serif;
+  font-size: 17px; letter-spacing: 2px; text-align: center;
+  border-bottom: 3px double var(--tinta); padding-bottom: 7px;
+}
+.caja p { margin: 0 0 9px; font-size: 13.5px; }
+.lista-cifras { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.lista-cifras li { display: flex; align-items: baseline; gap: 9px; }
+.lista-cifras strong {
+  font-family: "Old English Text MT", Georgia, serif;
+  font-size: 30px; color: var(--acento); line-height: 1;
+}
+.lista-cifras span { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gris); }
+.lista-fuentes { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.lista-fuentes li {
+  display: flex; justify-content: space-between; gap: 8px;
+  padding: 4px 0; border-bottom: 1px dotted var(--linea);
+}
+.lista-fuentes li:last-child { border-bottom: none; }
+.lista-fuentes b { color: var(--acento); }
+
+/* ================= CIERRE Y PIE ================= */
+.cierre {
+  margin-top: 30px; padding: 24px clamp(18px, 4vw, 36px);
+  border: 3px double var(--tinta); background: rgba(122,31,18,.045);
+}
+.cierre h2 {
+  font-family: "Old English Text MT", Georgia, serif;
+  font-size: 25px; letter-spacing: 2px; margin-top: 0; text-align: center;
+}
+.cierre .mano { font-style: italic; font-size: 17.5px; text-align: justify; }
+.cierre .firma { text-align: right; font-style: italic; color: var(--gris); margin-bottom: 0; }
+.pie {
+  margin-top: 36px; padding-top: 16px; border-top: 3px double var(--tinta);
+  text-align: center; font-size: 11px; color: var(--gris);
+  text-transform: uppercase; letter-spacing: 3px;
+}
+.pie .flor { font-size: 20px; display: block; margin-bottom: 6px; color: var(--tinta); }
+.pie p { margin: 4px 0; }
+
+/* ================= ADAPTACION AL ANCHO (consultas de contenedor) ================= */
+@container hoja (max-width: 900px) {
+  .cuerpo { grid-template-columns: minmax(0, 1fr); }
+  .rail { position: static; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .portada { grid-template-columns: minmax(0, 1fr); }
+  .destacada .resumen { columns: 1; }
+}
+@container hoja (max-width: 560px) {
+  .linea-fecha { justify-content: center; text-align: center; }
+  .cinta { justify-content: center; text-align: center; }
+}
+
+/* ================= MOVIMIENTO RESPECTUOSO ================= */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .sumario a, .noticia h3 a, .fuente a { transition: background-color .15s, color .15s; }
+}
+
+/* ================= IMPRESION ================= */
+@media print {
+  html, body { background: #fff; }
+  body { padding: 0; }
+  body::before { display: none; }
+  .hoja { box-shadow: none; border-top-width: 4px; max-width: none; padding-bottom: 0; }
+  .sumario { position: static; box-shadow: none; }
+  .rail { position: static; }
+  .noticia { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<a class="salto" href="#portada">Saltar a las noticias</a>
+<div class="hoja">
+
+  <div class="cinta">
+    <span class="marca">Edición digital</span>
+    <span>Bogotá · Colombia</span>
+    <span>Compuesto automáticamente</span>
+    <span>@@TOTAL@@ noticias</span>
+    <span class="marca">Precio: una lectura</span>
+  </div>
+
+  <header class="cabecera">
+    <div class="antetitulo">Fecho en la ciudad · Año I · Edición semanal</div>
+    <div class="masthead">
+      <span class="flor" aria-hidden="true">❦</span>
+      <h1>@@TITULO@@</h1>
+      <span class="flor" aria-hidden="true">❦</span>
+    </div>
+    <div class="lema">@@BAJADA@@</div>
+    <hr class="regla-doble">
+    <div class="linea-fecha">
+      <span>@@FECHA_LARGA@@</span>
+      <span>Nº @@NUMERO@@ · Año I</span>
+      <span>Últimas noticias del mundo</span>
+    </div>
+  </header>
+
+@@SUMARIO@@
+
+  <main id="portada">
+    <div class="portada">
+      <div class="principal">@@PRINCIPAL@@</div>
+      <div class="secundarias">@@SECUNDARIAS@@</div>
+    </div>
+
+    <div class="cuerpo">
+      <div class="columnas">
+@@SECCIONES@@
+      </div>
+@@RAIL@@
+    </div>
+  </main>
+
+@@CIERRE@@
+
+  <footer class="pie">
+    <span class="flor" aria-hidden="true">❦</span>
+    <p>@@TITULO@@ · Nº @@NUMERO@@ · @@FECHA_LARGA@@</p>
+    <p>Compuesto y publicado el @@GENERADO@@ · Todas las historias enlazan a su fuente original</p>
+    <p>Retícula, columnas y consultas de contenedor según Modern Web Guidance</p>
+  </footer>
+
+</div>
+</body>
+</html>
+"""
+
+
+INDICE_TEMPLATE = """<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atenas — Ediciones</title>
+<style>
+  :root { --tinta: #241a12; --linea: #b9a888; --acento: #7a1f12; --gris: #6d5f4f; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 40px 16px 60px; font-family: Georgia, serif;
+    color: var(--tinta); line-height: 1.6;
+    background: linear-gradient(180deg, #efe4c9, #f5ecd9 45%, #eee0c0);
+    min-height: 100vh;
+  }
+  .hoja {
+    max-width: 720px; margin: 0 auto; background: #f6efdd;
+    padding: 34px clamp(18px, 5vw, 44px) 46px;
+    border-top: 8px solid var(--tinta);
+    box-shadow: 0 0 0 1px #c9b795, 0 14px 40px rgba(0,0,0,.35);
+  }
+  h1 {
+    font-family: "Old English Text MT", Georgia, serif; text-align: center;
+    font-size: clamp(38px, 9vw, 62px); margin: 8px 0 4px; letter-spacing: 2px;
+  }
+  .lema { text-align: center; font-style: italic; color: var(--gris); margin-bottom: 6px; }
+  hr { border: none; border-top: 3px double var(--tinta); margin: 14px 0 22px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { border-bottom: 1px dotted var(--linea); }
+  li:first-child { border-top: 3px double var(--tinta); }
+  a {
+    display: flex; justify-content: space-between; gap: 12px; align-items: baseline;
+    padding: 13px 8px; text-decoration: none; color: var(--tinta);
+    font-size: 17px; letter-spacing: 1px;
+  }
+  a::after { content: "↗"; color: var(--acento); }
+  a:hover { background: rgba(122,31,18,.07); color: var(--acento); }
+  li:first-child a { font-weight: bold; color: var(--acento); }
+  .pie { text-align: center; font-size: 11px; color: var(--gris);
+         text-transform: uppercase; letter-spacing: 3px; margin-top: 26px;
+         border-top: 3px double var(--tinta); padding-top: 14px; }
+</style>
+</head>
+<body>
+  <div class="hoja">
+    <h1>Atenas</h1>
+    <p class="lema">La ciudad de la sabiduría · archivo de ediciones</p>
+    <hr>
+    <ul>@@FILAS@@</ul>
+    <p class="pie">Se actualiza cada día a las 7:00 AM (hora de Bogotá)</p>
+  </div>
+</body>
+</html>
+"""
+
+
+if __name__ == "__main__":
+    main()

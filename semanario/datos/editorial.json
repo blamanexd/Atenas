@@ -1,0 +1,215 @@
+{
+  "titulo": "ATENAS",
+  "bajada": "La ciudad de la sabiduría · edición de prueba",
+  "fecha": "2026-12-12",
+  "numero": "0",
+  "destacados": [
+    {
+      "titulo": "La crisis de Nvidia se profundiza: Jensen Huang rinde testimonio clasificado y el Congreso estalla",
+      "resumen": "El CEO de Nvidia testificó a puerta cerrada por tercero este mes por el caso de desvío de chips hacia China. Legisladores de ambas bancas salieron furiosos y la acción devolvió todo el impulso de su recepción de héroe del 23 de noviembre.",
+      "por_que": "Nvidia es la empresa más valiosa del mundo y el símbolo de la carrera de IA: lo que pase con sus chips define quién gana la guerra tecnológica.",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "fuente": "Wired",
+      "fecha": "10/12/2026",
+      "imagen": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg"
+    },
+    {
+      "titulo": "OpenAI tendría un frenazo importante en sus ingresos",
+      "resumen": "Según reportes, OpenAI se habría quedado corto en la mayoría de sus metas de ingresos en noviembre. Poco después anunció GPT-6.3 Astra, su nuevo modelo, tras la tibia recepción del anterior.",
+      "por_que": "Si la mayor empresa de IA crece más lento de lo prometido, el discurso de 'inversión infinita en IA' se tensiona.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "fuente": "TechCrunch",
+      "fecha": "12/12/2026",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
+    },
+    {
+      "titulo": "Miedos por la financiación de la IA y un Fed duro golpean a las bolsas",
+      "resumen": "La Reserva Federal presiona por más alzas de tasas y el mercado empieza a temblar por el costo de construir la infraestructura de IA. La recomendación del club de CNBC: recortar posiciones y comprar selectivamente las caídas.",
+      "por_que": "El 'castillo de naipes' financiero de la IA ahora depende de que los bancos centrales sigan cooperando.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "fuente": "CNBC",
+      "fecha": "12/12/2026",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108564761-17964039532026-12-04t170423z_1656476398_rc211pawx7g6_rtrmadp_0.jpeg?v=1796404000"
+    }
+  ],
+  "secciones": [
+    {
+      "nombre": "Tecnología e IA",
+      "icono": "🤖",
+      "noticias": [
+        {
+          "titulo": "Ex expertos de seguridad de OpenAI y Anthropic piden al Congreso frenar a sus antiguos empleadores",
+          "resumen": "Ex empleados de seguridad de ambas laboratorios presionan por legislación que ralentice el desarrollo de IA fronteriza, argumentando que la presión competitiva interna ha saboteado los esfuerzos de seguridad.",
+          "por_que": "Los propios creadores de la IA están pidiendo regulación: señal de que algo grave ven en las mesas de decisión.",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "fuente": "TechCrunch",
+          "fecha": "12/12/2026",
+          "imagen": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+        },
+        {
+          "titulo": "WhatsApp lanza alerta de estafas con IA que corre en tu propio celular",
+          "resumen": "La nueva función usa IA local en el dispositivo para detectar posibles estafas, suspender chats y ofrecer alternativas de protección al usuario.",
+          "por_que": "La IA que protege (no solo crea) corre sin enviar tus datos a la nube: buen precedente para privacidad.",
+          "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+          "fuente": "Wired",
+          "fecha": "12/12/2026",
+          "imagen": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg"
+        },
+        {
+          "titulo": "Filtra DNI, teléfono e historial clínica: HM Hospitales avisa de una fuga de datos de pacientes",
+          "resumen": "Uno de los grandes grupos de sanidad privada en España reconoce que datos personales y médicos de pacientes quedaron publicados en internet.",
+          "por_que": "En salud, una filtración no es solo identidad robada: es la información más íntima que existe sobre ti.",
+          "url": "https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet",
+          "fuente": "Xataka",
+          "fecha": "12/12/2026",
+          "imagen": "https://i.blogs.es/5b2159/hm-hospitales/1024_2000.jpeg"
+        },
+        {
+          "titulo": "El detector SynthID de Google ahora también identifica credenciales C2PA en imágenes y video",
+          "resumen": "SynthID Detector amplía su capacidad para reconocer contenido con credenciales C2PA, marcando más casos de medios generados o editados por IA y mostrando cómo se crearon.",
+          "por_que": "Es el avance más concreto contra la desinformación visual: saber qué imagen es real y cuál no.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "fuente": "The Verge",
+          "fecha": "11/12/2026",
+          "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "titulo": "Las nuevas cifras de agua y electricidad de OpenAI se quedan cortas según The Verge",
+          "resumen": "OpenAI midió su impacto ambiental en 'semillas de sésamo' y 'segundos de televisión', en vez del daño real que los centros de datos causan a las comunidades.",
+          "por_que": "La transparencia ambiental de la IA empieza a ser tan importante como la de seguridad.",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "fuente": "The Verge",
+          "fecha": "12/12/2026",
+          "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    },
+    {
+      "nombre": "Datos y analítica",
+      "icono": "📊",
+      "noticias": [
+        {
+          "titulo": "La IA se infiltra en la fertilización in vitro — y nadie sabe si ayuda de verdad",
+          "resumen": "Las herramientas de IA ya transcriben citas, priorizan pacientes y analizan imágenes médicas; ahora entran a ayudar a tener bebés. Su efectividad real sigue sin comprobarse.",
+          "por_que": "Dato clave para analistas: la adopción de IA en salud corre más rápido que la evidencia de su eficacia.",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "fuente": "MIT Technology Review",
+          "fecha": "11/12/2026",
+          "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600"
+        },
+        {
+          "titulo": "El informe que predijo el 'apocalipsis de la IA' para 2030: ¿va por buen camino?",
+          "resumen": "MIT Technology Review revisó el influyente reporte 'AI 2027' y evalúa punto por punto si sus predicciones se están cumpliendo.",
+          "por_que": "Si trabajas con datos de tendencias, es el ejercicio de validación de predicciones más relevante del año.",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "fuente": "MIT Technology Review",
+          "fecha": "09/12/2026",
+          "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600"
+        },
+        {
+          "titulo": "¿Pasa la IA una entrevista de data science pero falla en el trabajo real?",
+          "resumen": "Experimento: la IA rinde excelente con preguntas claras, pero tropieza con solicitudes empresariales ambiguas — justo el 80% del día a día de un analista.",
+          "por_que": "Tu ventaja profesional sigue siendo el contexto: saber qué pregunta hacer cuando el negocio no la define.",
+          "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+          "fuente": "KDnuggets",
+          "fecha": "11/12/2026",
+          "imagen": "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Can-AI-Pass-a-Data-Science-Interview-but-Fail-the-Actual-Job-1.png"
+        },
+        {
+          "titulo": "Benchmarking de LLMs pequeños para clasificación de texto con Scikit-Ollama",
+          "resumen": "Comparativa de Llama 3.2, Qwen 2.5 y Phi-3 en clasificación: exactitud, latencia y modos de fallo, con código listo para usar.",
+          "por_que": "Los modelos locales gratuitos ya alcanzan para tareas de clasificación típicas de analítica.",
+          "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+          "fuente": "KDnuggets",
+          "fecha": "10/12/2026",
+          "imagen": "https://www.kdnuggets.com/wp-content/uploads/kdn-which-small-local-llm-is-best-for-text-classification-feature.webp"
+        }
+      ]
+    },
+    {
+      "nombre": "Ciencia",
+      "icono": "🔬",
+      "noticias": [
+        {
+          "titulo": "Avance en fusión nuclear: nueva teoría para estabilizar el plasma sobrecalentado",
+          "resumen": "Científicos de EPFL desarrollaron una teoría que podría resolver uno de los mayores desafíos de la fusión: mantener estable el plasma lo suficiente para producir energía eficientemente.",
+          "por_que": "Si funciona, es el 'holy grail' energético: la energía del Sol, en la Tierra.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "02/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp"
+        },
+        {
+          "titulo": "2027 'casi seguro' será el año más caliente jamás registrado",
+          "resumen": "El Met Office advierte que el Niño acumulado sobre el cambio climático antropogénico llevará las temperaturas globales a niveles sin precedentes en 2027.",
+          "por_que": "Un año récord de calor afecta agricultura, seguros y mercados de materias primas: dato relevante para tu sección de mercados también.",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC Ciencia",
+          "fecha": "10/12/2026",
+          "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png"
+        },
+        {
+          "titulo": "La IA revela una debilidad oculta en el cáncer de cerebro más mortal",
+          "resumen": "Investigadores descubrieron las reglas que permiten a las células de glioblastoma cambiar de identidad y evadir el tratamiento; manipulando interruptores moleculares, lograron debilitarlas.",
+          "por_que": "Caso de éxito de IA científica: patrones invisibles para el ojo humano, detectados por modelos.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "02/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/brain-cancer-tumor-blood-vessels.webp"
+        },
+        {
+          "titulo": "La NASA publica las primeras imágenes del Universo desde su nuevo telescopio",
+          "resumen": "Las primeras fotos capturadas por el telescopio Nancy Grace Roman de la NASA ya están disponibles para el público.",
+          "por_que": "El sucesor del Hubble arrancó operaciones: nueva era de datos astronómicos abiertos.",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC Ciencia",
+          "fecha": "07/12/2026",
+          "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg"
+        }
+      ]
+    },
+    {
+      "nombre": "Mercados y finanzas",
+      "icono": "💰",
+      "noticias": [
+        {
+          "titulo": "Millones de clientes sin acceso a sus 401(k): caída misteriosa en Principal Financial",
+          "resumen": "Principal Financial apagó sistemas tras detectar 'actividad sospechosa'. Empresas como AmEx y McCormick avisaron a sus empleados de las fallas; no se sabe cuándo se restablecerá el acceso.",
+          "por_que": "Si un proveedor de pensiones cae días, la confianza en la infraestructura financiera se resquebraja.",
+          "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+          "fuente": "CNBC",
+          "fecha": "11/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108569074-1797001823267-108569074-1796995548818-gettyimages-2191898588-PSWAT_DSC03819.jpg?v=1797001834&w=1920&h=1080"
+        },
+        {
+          "titulo": "El Fed se pone duro: Goolsbee ve 'peorando' la inflación y Waller pide más alzas",
+          "resumen": "El presidente de la Fed de Chicago señaló la inflación de servicios y los rubros ligados a la construcción de IA como áreas preocupantes.",
+          "por_que": "Las tasas altas son el freno directo a la euforia de inversión en IA: el dato macro que vigilar.",
+          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+          "fuente": "CNBC",
+          "fecha": "11/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945600"
+        },
+        {
+          "titulo": "El Senado aprueba el presupuesto y evita el cierre del gobierno a último momento",
+          "resumen": "La ley mantendrá el financiamiento en niveles actuales hasta marzo de 2027, evitando un shutdown que se anunciaba por horas.",
+          "por_que": "Estabilidad fiscal temporal: el mercado respira, pero el problema queda pospuesto a 2027.",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+          "fuente": "CNBC",
+          "fecha": "12/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108569455-1797011544517-gettyimages-2309374276-_s019409_yd1clf92.jpeg?v=1797011845&w=1920&h=1080"
+        },
+        {
+          "titulo": "Netflix gana los derechos de los Mundiales 2030 y 2034 por unos 3.800 millones",
+          "resumen": "Netflix se impuso a Amazon, Fox y Univision por los derechos de transmisión en EE.UU. de dos Mundiales de fútbol.",
+          "por_que": "El deporte en directo es el último bastión de la TV tradicional... y ahora es de un streamer.",
+          "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+          "fuente": "CNBC",
+          "fecha": "11/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255000"
+        }
+      ]
+    }
+  ],
+  "cierre": "La semana habló claro: la carrera de IA ya no es solo tecnología, es geopolítica (chips de Nvidia), finanzas (el Fed aprieta) y hasta deporte (Netflix y los Mundiales). Si tuvieras que mirar un solo indicador la próxima semana, sería el caso de Nvidia en el Congreso: de él depende el tono de todo lo demás."
+}

@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ATENAS — 2026-12-12</title>
+<style>
+/* ================= PAPEL Y TINTA ================= */
+:root {
+  --tinta: #241a12;
+  --tinta-suave: #4a3c2d;
+  --gris: #6d5f4f;
+  --linea: #b9a888;
+  --acento: #7a1f12;
+  --acento-claro: #a8452f;
+  --papel: #f3e9d2;
+  --papel-alto: #f8f1de;
+  --sombra: rgba(36, 26, 18, .5);
+}
+* { box-sizing: border-box; }
+html { background: #3a2f22; }
+body {
+  margin: 0;
+  padding: 26px 14px 70px;
+  color: var(--tinta);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.62;
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(120,90,50,.10), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(90,60,30,.14), transparent 50%),
+    linear-gradient(180deg, #efe4c9 0%, #f5ecd9 45%, #eee0c0 100%);
+  background-attachment: fixed;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    radial-gradient(circle at 12% 30%, rgba(140,100,60,.10) 0 60px, transparent 61px),
+    radial-gradient(circle at 88% 70%, rgba(120,90,50,.09) 0 90px, transparent 91px),
+    radial-gradient(circle at 60% 15%, rgba(150,110,70,.07) 0 50px, transparent 51px),
+    repeating-linear-gradient(0deg, rgba(120,95,60,.035) 0 1px, transparent 1px 3px);
+}
+a { color: var(--acento); }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+.salto {
+  position: absolute; left: -9999px; top: 0; z-index: 20;
+  background: var(--tinta); color: var(--papel); padding: 10px 16px;
+}
+.salto:focus { left: 8px; top: 8px; }
+
+/* ================= HOJA ================= */
+.hoja {
+  position: relative; z-index: 1;
+  max-width: 1180px; margin: 0 auto;
+  container: hoja / inline-size;
+  background:
+    linear-gradient(180deg, rgba(255,250,235,.65), rgba(240,228,200,.55)),
+    var(--papel);
+  padding: 0 clamp(16px, 4vw, 56px) 56px;
+  box-shadow: 0 0 0 1px #c9b795, 0 14px 40px var(--sombra);
+  border-top: 8px solid var(--tinta);
+}
+/* cinta superior de la edicion */
+.cinta {
+  background: var(--tinta); color: var(--papel);
+  margin: 0 calc(-1 * clamp(16px, 4vw, 56px)) 0;
+  padding: 6px clamp(16px, 4vw, 56px);
+  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.cinta .marca { color: #e9c98a; }
+
+/* ================= CABECERA ================= */
+.cabecera { text-align: center; padding-top: 26px; }
+.antetitulo {
+  font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+  color: var(--gris); border-bottom: 1px solid var(--linea);
+  padding-bottom: 8px; margin-bottom: 12px;
+}
+.masthead { display: flex; align-items: center; justify-content: center; gap: clamp(10px, 3vw, 26px); }
+.masthead .flor { color: var(--acento); font-size: clamp(20px, 3vw, 34px); }
+.cabecera h1 {
+  font-family: "Old English Text MT", "UnifrakturMaguntia", Georgia, serif;
+  font-size: clamp(40px, 8.5vw, 92px);
+  margin: 4px 0 2px; font-weight: 700;
+  letter-spacing: 2px; line-height: 1;
+}
+.lema { font-style: italic; color: var(--gris); font-size: 15px; }
+.regla-doble { border: none; border-top: 3px double var(--tinta); margin: 14px 0 0; }
+.linea-fecha {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+  font-size: 11.5px; color: var(--tinta-suave);
+  border-bottom: 1px solid var(--tinta);
+  padding: 7px 2px; text-transform: uppercase; letter-spacing: 2px;
+}
+
+/* ================= SUMARIO (sticky) ================= */
+.sumario {
+  position: sticky; top: 0; z-index: 6;
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 4px clamp(12px, 3vw, 30px);
+  background: var(--papel-alto);
+  border-bottom: 1px solid var(--tinta);
+  box-shadow: 0 6px 12px -10px rgba(36,26,18,.6);
+  padding: 9px 6px; margin: 0 -4px;
+}
+.sumario a {
+  display: inline-flex; align-items: baseline; gap: 7px;
+  text-decoration: none; color: var(--tinta);
+  font-size: 13px; letter-spacing: 1.6px; text-transform: uppercase;
+  padding: 3px 6px; border-radius: 2px;
+}
+.sumario a .num {
+  font-family: "Old English Text MT", Georgia, serif;
+  color: var(--acento); font-size: 15px;
+}
+.sumario a .punto { color: var(--gris); font-size: 11px; }
+.sumario a:hover { background: rgba(122,31,18,.09); color: var(--acento); }
+
+/* ================= PORTADA ================= */
+.portada {
+  display: grid; grid-template-columns: 1.65fr 1fr; gap: clamp(20px, 3vw, 34px);
+  padding: 26px 0; border-bottom: 3px double var(--tinta);
+}
+.noticia { container-type: inline-size; }
+.noticia h3 { margin: 6px 0 8px; line-height: 1.18; font-size: 20px; font-weight: 700; }
+.noticia h3 a { color: inherit; text-decoration: none; }
+.noticia h3 a:hover { color: var(--acento); text-decoration: underline; text-underline-offset: 3px; }
+.resumen { margin: 0 0 8px; font-size: 15.5px; text-align: justify; hyphens: auto; }
+.destacada h3 {
+  font-size: clamp(28px, 4vw, 46px); font-weight: 900;
+  letter-spacing: -.5px; margin-top: 10px;
+}
+.destacada .resumen::first-letter {
+  font-family: "Old English Text MT", Georgia, serif;
+  color: var(--acento); float: left;
+  font-size: 3.1em; line-height: .76; padding: 8px 12px 0 0;
+}
+.destacada .resumen { font-size: 17.5px; }
+.destacada .resumen { columns: 2; column-gap: 28px; column-rule: 1px solid var(--linea); }
+
+/* tarjetas laterales de la portada (foto flotando a la izquierda) */
+.nota { container-type: inline-size; }
+@container (inline-size > 320px) {
+  /* la foto flota a la izquierda y el texto la rodea (salvo la portada,
+     que conserva la foto grande arriba) */
+  .nota > .foto, .noticia.has-foto:not(.destacada) > .foto {
+    float: left; width: 44%;
+    margin: .3rem 1rem .4rem 0;
+  }
+  .nota::after, .noticia.has-foto:not(.destacada)::after {
+    content: ""; display: block; clear: both;
+  }
+}
+.secundarias .noticia { padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px dotted var(--linea); }
+.secundarias .noticia:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+.secundarias .noticia h3 { font-size: 19px; }
+.secundarias .resumen { font-size: 14.5px; }
+
+/* ================= FOTOS VINTAGE ================= */
+.foto { position: relative; margin: 0 0 8px; --ar: 16 / 9; }
+.foto img {
+  display: block; width: 100%; aspect-ratio: var(--ar);
+  object-fit: cover; border: 1px solid var(--tinta);
+  filter: sepia(.5) contrast(1.08) brightness(.97) saturate(.75);
+  box-shadow: 0 2px 0 rgba(36,26,18,.25);
+}
+.foto::after {
+  content: ""; position: absolute; inset-inline: 0; top: 0;
+  aspect-ratio: var(--ar); pointer-events: none;
+  background-image: radial-gradient(rgba(40,25,10,.30) .8px, transparent 1.1px);
+  background-size: 3px 3px; mix-blend-mode: multiply; opacity: .3;
+}
+.nota .foto { --ar: 4 / 3; }
+.foto figcaption {
+  font-size: 11px; font-style: italic; color: var(--gris);
+  text-align: right; padding-top: 3px;
+}
+.ornamento {
+  display: flex; align-items: center; gap: 12px; justify-content: center;
+  color: var(--gris); font-size: 20px; margin-bottom: 8px;
+  background: repeating-linear-gradient(-45deg, rgba(120,95,60,.07) 0 6px, transparent 6px 12px);
+  border: 1px dashed var(--linea); padding: 16px 12px;
+}
+.ornamento .grieta { flex: 1; border-top: 1px solid var(--linea); }
+
+/* ================= CUERPO: columnas + rail ================= */
+.cuerpo {
+  display: grid; grid-template-columns: minmax(0, 1fr) 268px;
+  gap: clamp(22px, 3vw, 40px);
+  align-items: start;
+}
+.seccion { scroll-margin-top: 74px; padding: 30px 0 10px; }
+.tit-seccion {
+  display: flex; align-items: center; gap: 16px;
+  margin: 0 0 22px; font-weight: 400;
+}
+.tit-seccion .lado { flex: 1; border-top: 3px double var(--tinta); }
+.tit-seccion .rotulo {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: "Old English Text MT", Georgia, serif;
+  font-size: clamp(21px, 2.6vw, 30px); letter-spacing: 3px;
+  text-align: center;
+}
+.tit-seccion .num {
+  font-size: 13px; letter-spacing: 2px; color: var(--papel);
+  background: var(--tinta); padding: 3px 8px; border-radius: 2px;
+  font-family: Georgia, serif;
+}
+.tit-seccion .icono { font-size: .7em; }
+.tit-seccion .cuenta {
+  font-family: Georgia, serif; font-size: 11px; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--gris);
+  border: 1px solid var(--linea); padding: 2px 7px; border-radius: 2px;
+}
+.rejilla {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  column-gap: clamp(20px, 3vw, 34px); row-gap: 0;
+}
+.rejilla .noticia { border-top: 1px solid var(--linea); padding: 18px 0; }
+.rejilla .noticia:first-child { border-top: 3px double var(--tinta); }
+/* noticia sin foto: fondo de papel y ornamento, nunca hueco */
+.rejilla .noticia:not(.has-foto) {
+  background: linear-gradient(180deg, rgba(122,31,18,.035), transparent 70%);
+  padding-inline: 14px; margin-inline: -14px;
+}
+
+/* etiqueta "por que importa" */
+.porque {
+  font-size: 14px; background: rgba(122,31,18,.06);
+  border-left: 4px solid var(--acento); padding: 9px 13px;
+  margin: 10px 0; font-style: italic; color: var(--tinta-suave);
+}
+.porque .etiqueta {
+  display: block; font-style: normal; font-size: 10.5px;
+  letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--acento); font-weight: bold; margin-bottom: 3px;
+}
+.fuente {
+  font-size: 11px; color: var(--gris); text-transform: uppercase;
+  letter-spacing: 1.5px; margin: 10px 0 0;
+  border-top: 1px dotted var(--linea); padding-top: 6px;
+  font-family: Georgia, serif;
+}
+.fuente a { color: var(--acento); font-weight: bold; text-decoration: none; }
+.fuente a:hover { text-decoration: underline; }
+.fecha { float: right; }
+
+/* ================= RAIL LATERAL ================= */
+.rail { position: sticky; top: 66px; display: grid; gap: 16px; }
+.caja {
+  border: 1px solid var(--tinta); background: var(--papel-alto);
+  padding: 14px 15px 16px; box-shadow: 3px 3px 0 rgba(36,26,18,.14);
+  container-type: inline-size;
+}
+.caja h3 {
+  margin: 0 0 10px; font-family: "Old English Text MT", Georgia, serif;
+  font-size: 17px; letter-spacing: 2px; text-align: center;
+  border-bottom: 3px double var(--tinta); padding-bottom: 7px;
+}
+.caja p { margin: 0 0 9px; font-size: 13.5px; }
+.lista-cifras { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.lista-cifras li { display: flex; align-items: baseline; gap: 9px; }
+.lista-cifras strong {
+  font-family: "Old English Text MT", Georgia, serif;
+  font-size: 30px; color: var(--acento); line-height: 1;
+}
+.lista-cifras span { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gris); }
+.lista-fuentes { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.lista-fuentes li {
+  display: flex; justify-content: space-between; gap: 8px;
+  padding: 4px 0; border-bottom: 1px dotted var(--linea);
+}
+.lista-fuentes li:last-child { border-bottom: none; }
+.lista-fuentes b { color: var(--acento); }
+
+/* ================= CIERRE Y PIE ================= */
+.cierre {
+  margin-top: 30px; padding: 24px clamp(18px, 4vw, 36px);
+  border: 3px double var(--tinta); background: rgba(122,31,18,.045);
+}
+.cierre h2 {
+  font-family: "Old English Text MT", Georgia, serif;
+  font-size: 25px; letter-spacing: 2px; margin-top: 0; text-align: center;
+}
+.cierre .mano { font-style: italic; font-size: 17.5px; text-align: justify; }
+.cierre .firma { text-align: right; font-style: italic; color: var(--gris); margin-bottom: 0; }
+.pie {
+  margin-top: 36px; padding-top: 16px; border-top: 3px double var(--tinta);
+  text-align: center; font-size: 11px; color: var(--gris);
+  text-transform: uppercase; letter-spacing: 3px;
+}
+.pie .flor { font-size: 20px; display: block; margin-bottom: 6px; color: var(--tinta); }
+.pie p { margin: 4px 0; }
+
+/* ================= ADAPTACION AL ANCHO (consultas de contenedor) ================= */
+@container hoja (max-width: 900px) {
+  .cuerpo { grid-template-columns: minmax(0, 1fr); }
+  .rail { position: static; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .portada { grid-template-columns: minmax(0, 1fr); }
+  .destacada .resumen { columns: 1; }
+}
+@container hoja (max-width: 560px) {
+  .linea-fecha { justify-content: center; text-align: center; }
+  .cinta { justify-content: center; text-align: center; }
+}
+
+/* ================= MOVIMIENTO RESPECTUOSO ================= */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .sumario a, .noticia h3 a, .fuente a { transition: background-color .15s, color .15s; }
+}
+
+/* ================= IMPRESION ================= */
+@media print {
+  html, body { background: #fff; }
+  body { padding: 0; }
+  body::before { display: none; }
+  .hoja { box-shadow: none; border-top-width: 4px; max-width: none; padding-bottom: 0; }
+  .sumario { position: static; box-shadow: none; }
+  .rail { position: static; }
+  .noticia { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<a class="salto" href="#portada">Saltar a las noticias</a>
+<div class="hoja">
+
+  <div class="cinta">
+    <span class="marca">Edición digital</span>
+    <span>Bogotá · Colombia</span>
+    <span>Compuesto automáticamente</span>
+    <span>20 noticias</span>
+    <span class="marca">Precio: una lectura</span>
+  </div>
+
+  <header class="cabecera">
+    <div class="antetitulo">Fecho en la ciudad · Año I · Edición semanal</div>
+    <div class="masthead">
+      <span class="flor" aria-hidden="true">❦</span>
+      <h1>ATENAS</h1>
+      <span class="flor" aria-hidden="true">❦</span>
+    </div>
+    <div class="lema">La ciudad de la sabiduría · edición de prueba</div>
+    <hr class="regla-doble">
+    <div class="linea-fecha">
+      <span>sábado, 12 de diciembre de 2026</span>
+      <span>Nº 0 · Año I</span>
+      <span>Últimas noticias del mundo</span>
+    </div>
+  </header>
+
+<nav class="sumario" aria-label="Sumario de la edición"><a href="#seccion-1"><span class="num">I</span>Tecnología e IA<span class="punto">🤖</span></a><a href="#seccion-2"><span class="num">II</span>Datos y analítica<span class="punto">📊</span></a><a href="#seccion-3"><span class="num">III</span>Ciencia<span class="punto">🔬</span></a><a href="#seccion-4"><span class="num">IV</span>Mercados y finanzas<span class="punto">💰</span></a></nav>
+
+  <main id="portada">
+    <div class="portada">
+      <div class="principal">
+      <article class="noticia destacada has-foto">
+        <figure class="foto"><img src="imagenes/010a4c5250ddd3d7.jpg" alt="La crisis de Nvidia se profundiza: Jensen Huang rinde testimonio clasificado y el Congreso estalla" loading="lazy"><figcaption>Foto: Wired</figcaption></figure>
+        <h3><a href="https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/" target="_blank" rel="noopener">La crisis de Nvidia se profundiza: Jensen Huang rinde testimonio clasificado y el Congreso estalla</a></h3>
+        <p class="resumen">El CEO de Nvidia testificó a puerta cerrada por tercero este mes por el caso de desvío de chips hacia China. Legisladores de ambas bancas salieron furiosos y la acción devolvió todo el impulso de su recepción de héroe del 23 de noviembre.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Nvidia es la empresa más valiosa del mundo y el símbolo de la carrera de IA: lo que pase con sus chips define quién gana la guerra tecnológica.</p>
+        <footer class="fuente">Wired · <a href="https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">10/12/2026</span></footer>
+      </article></div>
+      <div class="secundarias">
+      <article class="noticia nota has-foto">
+        <figure class="foto"><img src="imagenes/79ffe62006a3d247.jpg" alt="OpenAI tendría un frenazo importante en sus ingresos" loading="lazy"><figcaption>Foto: TechCrunch</figcaption></figure>
+        <h3><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">OpenAI tendría un frenazo importante en sus ingresos</a></h3>
+        <p class="resumen">Según reportes, OpenAI se habría quedado corto en la mayoría de sus metas de ingresos en noviembre. Poco después anunció GPT-6.3 Astra, su nuevo modelo, tras la tibia recepción del anterior.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Si la mayor empresa de IA crece más lento de lo prometido, el discurso de 'inversión infinita en IA' se tensiona.</p>
+        <footer class="fuente">TechCrunch · <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">12/12/2026</span></footer>
+      </article>
+
+      <article class="noticia nota has-foto">
+        <figure class="foto"><img src="imagenes/9ada9b5615a6cc75.jpg" alt="Miedos por la financiación de la IA y un Fed duro golpean a las bolsas" loading="lazy"><figcaption>Foto: CNBC</figcaption></figure>
+        <h3><a href="https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html" target="_blank" rel="noopener">Miedos por la financiación de la IA y un Fed duro golpean a las bolsas</a></h3>
+        <p class="resumen">La Reserva Federal presiona por más alzas de tasas y el mercado empieza a temblar por el costo de construir la infraestructura de IA. La recomendación del club de CNBC: recortar posiciones y comprar selectivamente las caídas.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>El 'castillo de naipes' financiero de la IA ahora depende de que los bancos centrales sigan cooperando.</p>
+        <footer class="fuente">CNBC · <a href="https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">12/12/2026</span></footer>
+      </article></div>
+    </div>
+
+    <div class="cuerpo">
+      <div class="columnas">
+
+    <section class="seccion" id="seccion-1">
+      <h2 class="tit-seccion">
+        <span class="lado"></span>
+        <span class="rotulo"><span class="num">I</span>
+        <span class="icono">🤖</span> Tecnología e IA
+        <span class="cuenta">5 noticias</span></span>
+        <span class="lado"></span>
+      </h2>
+      <div class="rejilla">
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/9a860b2e5f52dec4.jpg" alt="Ex expertos de seguridad de OpenAI y Anthropic piden al Congreso frenar a sus antiguos empleadores" loading="lazy"><figcaption>Foto: TechCrunch</figcaption></figure>
+        <h3><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">Ex expertos de seguridad de OpenAI y Anthropic piden al Congreso frenar a sus antiguos empleadores</a></h3>
+        <p class="resumen">Ex empleados de seguridad de ambas laboratorios presionan por legislación que ralentice el desarrollo de IA fronteriza, argumentando que la presión competitiva interna ha saboteado los esfuerzos de seguridad.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Los propios creadores de la IA están pidiendo regulación: señal de que algo grave ven en las mesas de decisión.</p>
+        <footer class="fuente">TechCrunch · <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">12/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/8ccce8d014ea5bbf.jpg" alt="WhatsApp lanza alerta de estafas con IA que corre en tu propio celular" loading="lazy"><figcaption>Foto: Wired</figcaption></figure>
+        <h3><a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank" rel="noopener">WhatsApp lanza alerta de estafas con IA que corre en tu propio celular</a></h3>
+        <p class="resumen">La nueva función usa IA local en el dispositivo para detectar posibles estafas, suspender chats y ofrecer alternativas de protección al usuario.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>La IA que protege (no solo crea) corre sin enviar tus datos a la nube: buen precedente para privacidad.</p>
+        <footer class="fuente">Wired · <a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">12/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/057d0752957392be.jpg" alt="Filtra DNI, teléfono e historial clínica: HM Hospitales avisa de una fuga de datos de pacientes" loading="lazy"><figcaption>Foto: Xataka</figcaption></figure>
+        <h3><a href="https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet" target="_blank" rel="noopener">Filtra DNI, teléfono e historial clínica: HM Hospitales avisa de una fuga de datos de pacientes</a></h3>
+        <p class="resumen">Uno de los grandes grupos de sanidad privada en España reconoce que datos personales y médicos de pacientes quedaron publicados en internet.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>En salud, una filtración no es solo identidad robada: es la información más íntima que existe sobre ti.</p>
+        <footer class="fuente">Xataka · <a href="https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">12/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/051a70680238d145.jpg" alt="El detector SynthID de Google ahora también identifica credenciales C2PA en imágenes y video" loading="lazy"><figcaption>Foto: The Verge</figcaption></figure>
+        <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener">El detector SynthID de Google ahora también identifica credenciales C2PA en imágenes y video</a></h3>
+        <p class="resumen">SynthID Detector amplía su capacidad para reconocer contenido con credenciales C2PA, marcando más casos de medios generados o editados por IA y mostrando cómo se crearon.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Es el avance más concreto contra la desinformación visual: saber qué imagen es real y cuál no.</p>
+        <footer class="fuente">The Verge · <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">11/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/a19a3c9e3c84a3ef.jpg" alt="Las nuevas cifras de agua y electricidad de OpenAI se quedan cortas según The Verge" loading="lazy"><figcaption>Foto: The Verge</figcaption></figure>
+        <h3><a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener">Las nuevas cifras de agua y electricidad de OpenAI se quedan cortas según The Verge</a></h3>
+        <p class="resumen">OpenAI midió su impacto ambiental en 'semillas de sésamo' y 'segundos de televisión', en vez del daño real que los centros de datos causan a las comunidades.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>La transparencia ambiental de la IA empieza a ser tan importante como la de seguridad.</p>
+        <footer class="fuente">The Verge · <a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">12/12/2026</span></footer>
+      </article></div>
+    </section>
+
+    <section class="seccion" id="seccion-2">
+      <h2 class="tit-seccion">
+        <span class="lado"></span>
+        <span class="rotulo"><span class="num">II</span>
+        <span class="icono">📊</span> Datos y analítica
+        <span class="cuenta">4 noticias</span></span>
+        <span class="lado"></span>
+      </h2>
+      <div class="rejilla">
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/4119f565691948f9.jpg" alt="La IA se infiltra en la fertilización in vitro — y nadie sabe si ayuda de verdad" loading="lazy"><figcaption>Foto: MIT Technology Review</figcaption></figure>
+        <h3><a href="https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/" target="_blank" rel="noopener">La IA se infiltra en la fertilización in vitro — y nadie sabe si ayuda de verdad</a></h3>
+        <p class="resumen">Las herramientas de IA ya transcriben citas, priorizan pacientes y analizan imágenes médicas; ahora entran a ayudar a tener bebés. Su efectividad real sigue sin comprobarse.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Dato clave para analistas: la adopción de IA en salud corre más rápido que la evidencia de su eficacia.</p>
+        <footer class="fuente">MIT Technology Review · <a href="https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">11/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/c2f8dc572635a15b.jpg" alt="El informe que predijo el 'apocalipsis de la IA' para 2030: ¿va por buen camino?" loading="lazy"><figcaption>Foto: MIT Technology Review</figcaption></figure>
+        <h3><a href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/" target="_blank" rel="noopener">El informe que predijo el 'apocalipsis de la IA' para 2030: ¿va por buen camino?</a></h3>
+        <p class="resumen">MIT Technology Review revisó el influyente reporte 'AI 2027' y evalúa punto por punto si sus predicciones se están cumpliendo.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Si trabajas con datos de tendencias, es el ejercicio de validación de predicciones más relevante del año.</p>
+        <footer class="fuente">MIT Technology Review · <a href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">09/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/2379798b87446106.png" alt="¿Pasa la IA una entrevista de data science pero falla en el trabajo real?" loading="lazy"><figcaption>Foto: KDnuggets</figcaption></figure>
+        <h3><a href="https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job" target="_blank" rel="noopener">¿Pasa la IA una entrevista de data science pero falla en el trabajo real?</a></h3>
+        <p class="resumen">Experimento: la IA rinde excelente con preguntas claras, pero tropieza con solicitudes empresariales ambiguas — justo el 80% del día a día de un analista.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Tu ventaja profesional sigue siendo el contexto: saber qué pregunta hacer cuando el negocio no la define.</p>
+        <footer class="fuente">KDnuggets · <a href="https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">11/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/10afb4b5a8235b1e.webp" alt="Benchmarking de LLMs pequeños para clasificación de texto con Scikit-Ollama" loading="lazy"><figcaption>Foto: KDnuggets</figcaption></figure>
+        <h3><a href="https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama" target="_blank" rel="noopener">Benchmarking de LLMs pequeños para clasificación de texto con Scikit-Ollama</a></h3>
+        <p class="resumen">Comparativa de Llama 3.2, Qwen 2.5 y Phi-3 en clasificación: exactitud, latencia y modos de fallo, con código listo para usar.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Los modelos locales gratuitos ya alcanzan para tareas de clasificación típicas de analítica.</p>
+        <footer class="fuente">KDnuggets · <a href="https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">10/12/2026</span></footer>
+      </article></div>
+    </section>
+
+    <section class="seccion" id="seccion-3">
+      <h2 class="tit-seccion">
+        <span class="lado"></span>
+        <span class="rotulo"><span class="num">III</span>
+        <span class="icono">🔬</span> Ciencia
+        <span class="cuenta">4 noticias</span></span>
+        <span class="lado"></span>
+      </h2>
+      <div class="rejilla">
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/69a551f7640d45a5.webp" alt="Avance en fusión nuclear: nueva teoría para estabilizar el plasma sobrecalentado" loading="lazy"><figcaption>Foto: ScienceDaily</figcaption></figure>
+        <h3><a href="https://www.sciencedaily.com/releases/2026/12/261202080914.htm" target="_blank" rel="noopener">Avance en fusión nuclear: nueva teoría para estabilizar el plasma sobrecalentado</a></h3>
+        <p class="resumen">Científicos de EPFL desarrollaron una teoría que podría resolver uno de los mayores desafíos de la fusión: mantener estable el plasma lo suficiente para producir energía eficientemente.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Si funciona, es el 'holy grail' energético: la energía del Sol, en la Tierra.</p>
+        <footer class="fuente">ScienceDaily · <a href="https://www.sciencedaily.com/releases/2026/12/261202080914.htm" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">02/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/53d63558e7988e1d.png" alt="2027 'casi seguro' será el año más caliente jamás registrado" loading="lazy"><figcaption>Foto: BBC Ciencia</figcaption></figure>
+        <h3><a href="https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">2027 'casi seguro' será el año más caliente jamás registrado</a></h3>
+        <p class="resumen">El Met Office advierte que el Niño acumulado sobre el cambio climático antropogénico llevará las temperaturas globales a niveles sin precedentes en 2027.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Un año récord de calor afecta agricultura, seguros y mercados de materias primas: dato relevante para tu sección de mercados también.</p>
+        <footer class="fuente">BBC Ciencia · <a href="https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">10/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/fefbcf46065ae698.webp" alt="La IA revela una debilidad oculta en el cáncer de cerebro más mortal" loading="lazy"><figcaption>Foto: ScienceDaily</figcaption></figure>
+        <h3><a href="https://www.sciencedaily.com/releases/2026/12/261202080923.htm" target="_blank" rel="noopener">La IA revela una debilidad oculta en el cáncer de cerebro más mortal</a></h3>
+        <p class="resumen">Investigadores descubrieron las reglas que permiten a las células de glioblastoma cambiar de identidad y evadir el tratamiento; manipulando interruptores moleculares, lograron debilitarlas.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Caso de éxito de IA científica: patrones invisibles para el ojo humano, detectados por modelos.</p>
+        <footer class="fuente">ScienceDaily · <a href="https://www.sciencedaily.com/releases/2026/12/261202080923.htm" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">02/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/1923ba0d36b4b097.jpg" alt="La NASA publica las primeras imágenes del Universo desde su nuevo telescopio" loading="lazy"><figcaption>Foto: BBC Ciencia</figcaption></figure>
+        <h3><a href="https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">La NASA publica las primeras imágenes del Universo desde su nuevo telescopio</a></h3>
+        <p class="resumen">Las primeras fotos capturadas por el telescopio Nancy Grace Roman de la NASA ya están disponibles para el público.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>El sucesor del Hubble arrancó operaciones: nueva era de datos astronómicos abiertos.</p>
+        <footer class="fuente">BBC Ciencia · <a href="https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">07/12/2026</span></footer>
+      </article></div>
+    </section>
+
+    <section class="seccion" id="seccion-4">
+      <h2 class="tit-seccion">
+        <span class="lado"></span>
+        <span class="rotulo"><span class="num">IV</span>
+        <span class="icono">💰</span> Mercados y finanzas
+        <span class="cuenta">4 noticias</span></span>
+        <span class="lado"></span>
+      </h2>
+      <div class="rejilla">
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/f3f281be129d81f3.jpg" alt="Millones de clientes sin acceso a sus 401(k): caída misteriosa en Principal Financial" loading="lazy"><figcaption>Foto: CNBC</figcaption></figure>
+        <h3><a href="https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html" target="_blank" rel="noopener">Millones de clientes sin acceso a sus 401(k): caída misteriosa en Principal Financial</a></h3>
+        <p class="resumen">Principal Financial apagó sistemas tras detectar 'actividad sospechosa'. Empresas como AmEx y McCormick avisaron a sus empleados de las fallas; no se sabe cuándo se restablecerá el acceso.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Si un proveedor de pensiones cae días, la confianza en la infraestructura financiera se resquebraja.</p>
+        <footer class="fuente">CNBC · <a href="https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">11/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/1f5552ece4cfd5cc.jpg" alt="El Fed se pone duro: Goolsbee ve 'peorando' la inflación y Waller pide más alzas" loading="lazy"><figcaption>Foto: CNBC</figcaption></figure>
+        <h3><a href="https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html" target="_blank" rel="noopener">El Fed se pone duro: Goolsbee ve 'peorando' la inflación y Waller pide más alzas</a></h3>
+        <p class="resumen">El presidente de la Fed de Chicago señaló la inflación de servicios y los rubros ligados a la construcción de IA como áreas preocupantes.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Las tasas altas son el freno directo a la euforia de inversión en IA: el dato macro que vigilar.</p>
+        <footer class="fuente">CNBC · <a href="https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">11/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/0cef5e48a5044401.jpg" alt="El Senado aprueba el presupuesto y evita el cierre del gobierno a último momento" loading="lazy"><figcaption>Foto: CNBC</figcaption></figure>
+        <h3><a href="https://www.cnbc.com/2026/12/11/government-shutdown-senate.html" target="_blank" rel="noopener">El Senado aprueba el presupuesto y evita el cierre del gobierno a último momento</a></h3>
+        <p class="resumen">La ley mantendrá el financiamiento en niveles actuales hasta marzo de 2027, evitando un shutdown que se anunciaba por horas.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>Estabilidad fiscal temporal: el mercado respira, pero el problema queda pospuesto a 2027.</p>
+        <footer class="fuente">CNBC · <a href="https://www.cnbc.com/2026/12/11/government-shutdown-senate.html" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">12/12/2026</span></footer>
+      </article>
+
+      <article class="noticia has-foto">
+        <figure class="foto"><img src="imagenes/a9955a806886f5de.jpg" alt="Netflix gana los derechos de los Mundiales 2030 y 2034 por unos 3.800 millones" loading="lazy"><figcaption>Foto: CNBC</figcaption></figure>
+        <h3><a href="https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html" target="_blank" rel="noopener">Netflix gana los derechos de los Mundiales 2030 y 2034 por unos 3.800 millones</a></h3>
+        <p class="resumen">Netflix se impuso a Amazon, Fox y Univision por los derechos de transmisión en EE.UU. de dos Mundiales de fútbol.</p>
+        <p class="porque"><span class="etiqueta">Por qué importa</span>El deporte en directo es el último bastión de la TV tradicional... y ahora es de un streamer.</p>
+        <footer class="fuente">CNBC · <a href="https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html" target="_blank" rel="noopener">Ver fuente ↗</a><span class="fecha">11/12/2026</span></footer>
+      </article></div>
+    </section>
+      </div>
+<aside class="rail"><div class="caja cifras"><h3>En cifras</h3><ul class='lista-cifras'><li><strong>20</strong><span>noticias</span></li><li><strong>9</strong><span>fuentes</span></li><li><strong>20</strong><span>fotografías</span></li></ul></div><div class="caja fuentes"><h3>Fuentes de la semana</h3><ul class='lista-fuentes'><li><span>CNBC</span><b>5</b></li><li><span>Wired</span><b>2</b></li><li><span>TechCrunch</span><b>2</b></li><li><span>The Verge</span><b>2</b></li><li><span>MIT Technology Review</span><b>2</b></li><li><span>KDnuggets</span><b>2</b></li><li><span>ScienceDaily</span><b>2</b></li><li><span>BBC Ciencia</span><b>2</b></li><li><span>Xataka</span><b>1</b></li></ul></div></aside>
+    </div>
+  </main>
+
+
+    <section class="cierre">
+      <h2>✎ El cierre del editor</h2>
+      <p class="mano">La semana habló claro: la carrera de IA ya no es solo tecnología, es geopolítica (chips de Nvidia), finanzas (el Fed aprieta) y hasta deporte (Netflix y los Mundiales). Si tuvieras que mirar un solo indicador la próxima semana, sería el caso de Nvidia en el Congreso: de él depende el tono de todo lo demás.</p>
+      <p class="firma">— El Editor</p>
+    </section>
+
+  <footer class="pie">
+    <span class="flor" aria-hidden="true">❦</span>
+    <p>ATENAS · Nº 0 · sábado, 12 de diciembre de 2026</p>
+    <p>Compuesto y publicado el 12/12/2026 15:19 · Todas las historias enlazan a su fuente original</p>
+    <p>Retícula, columnas y consultas de contenedor según Modern Web Guidance</p>
+  </footer>
+
+</div>
+</body>
+</html>
