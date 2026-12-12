@@ -29,6 +29,8 @@ TZ_BOGOTA = timezone(timedelta(hours=-5))
 MODELOS = [os.environ.get("GEMINI_MODEL", ""), "gemini-2.5-flash", "gemini-2.0-flash"]
 URL_BASE = ("https://generativelanguage.googleapis.com/v1beta/models/"
             "%s:generateContent?key=%s")
+URL_LISTA = ("https://generativelanguage.googleapis.com/v1beta/models"
+             "?key=%s&pageSize=200")
 
 SECCIONES = ["Tecnología e IA", "Datos y analítica", "Ciencia", "Mercados y finanzas"]
 ICONOS = {"Tecnología e IA": "\U0001f916",
@@ -64,11 +66,48 @@ def armar_bloque(items, hoy):
     return "\n".join(lineas)
 
 
+def listar_modelos(clave):
+    """Pregunta a la API qué modelos existen hoy (los nombres cambian)."""
+    req = urllib.request.Request(URL_LISTA % clave,
+                                 headers={"User-Agent": "semanario/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            datos = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        cuerpo = ""
+        try:
+            cuerpo = e.read().decode("utf-8", "replace")[:300]
+        except Exception:
+            pass
+        print("  !! la API rechazo listar modelos: HTTP %s %s" % (e.code, cuerpo))
+        return []
+    except Exception as e:
+        print("  !! no se pudo listar modelos: %s" % e)
+        return []
+    nombres = []
+    for m in datos.get("models", []):
+        if "generateContent" in m.get("supportedGenerationMethods", []):
+            nombres.append(m.get("name", "").split("/")[-1])
+    return nombres
+
+
+def candidatos_modelo(clave):
+    """Lista de modelos a probar, empezando por los más recientes."""
+    descubiertos = listar_modelos(clave)
+    if descubiertos:
+        print("  modelos disponibles: %s" % ", ".join(sorted(descubiertos)[:15]))
+    flash = sorted((m for m in descubiertos if "flash" in m), reverse=True)
+    otros = sorted((m for m in descubiertos if "flash" not in m), reverse=True)
+    lista = []
+    for m in [os.environ.get("GEMINI_MODEL", "").strip()] + flash + otros + MODELOS:
+        if m and m not in lista:
+            lista.append(m)
+    return lista
+
+
 def pedir_a_ia(clave, prompt, fecha_txt):
-    ultimo_error = None
-    for modelo in MODELOS:
-        if not modelo:
-            continue
+    errores = []
+    for modelo in candidatos_modelo(clave)[:8]:
         cuerpo = json.dumps({
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
@@ -82,15 +121,23 @@ def pedir_a_ia(clave, prompt, fecha_txt):
             url, data=cuerpo,
             headers={"Content-Type": "application/json", "User-Agent": "semanario/1.0"})
         try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
+            with urllib.request.urlopen(req, timeout=180) as resp:
                 datos = json.loads(resp.read().decode("utf-8"))
             texto = datos["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(texto), modelo
-        except (urllib.error.HTTPError, urllib.error.URLError, KeyError,
-                IndexError, json.JSONDecodeError) as e:
-            ultimo_error = "%s -> %s" % (modelo, e)
+        except urllib.error.HTTPError as e:
+            detalle = ""
+            try:
+                detalle = e.read().decode("utf-8", "replace")[:300]
+            except Exception:
+                pass
+            errores.append("%s -> HTTP %s %s" % (modelo, e.code, detalle))
+            print("  !! fallo con %s: HTTP %s %s" % (modelo, e.code, detalle))
+        except (urllib.error.URLError, KeyError, IndexError,
+                json.JSONDecodeError, ValueError) as e:
+            errores.append("%s -> %s" % (modelo, e))
             print("  !! fallo con %s: %s" % (modelo, e))
-    raise RuntimeError("Ningun modelo respondio: %s" % ultimo_error)
+    raise RuntimeError("Ningun modelo respondio: %s" % " | ".join(errores))
 
 
 def validar(ed):
