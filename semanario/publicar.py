@@ -631,9 +631,32 @@ a { color: var(--acento); }
 .control-letra button:hover { background: rgba(122,31,18,.09); color: var(--acento); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
+/* ================= BOTONES DE LA APP ================= */
+.app-descarga {
+  display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+  margin: 16px 0 4px;
+}
+.btn-app {
+  font-family: Georgia, serif; font-weight: 700; font-size: .95rem; letter-spacing: .5px;
+  min-height: 44px; padding: 10px 18px;
+  color: var(--papel, #f3e9d2); background: var(--tinta);
+  border: 1px solid var(--tinta); border-radius: 2px;
+  text-decoration: none; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px;
+  box-shadow: 3px 3px 0 rgba(36,26,18,.35);
+}
+.btn-app:hover { background: var(--acento); }
+.btn-app.rec { outline: 2px solid var(--acento); outline-offset: 2px; }
+.app-ios-info {
+  max-width: 640px; margin: 10px auto 4px; padding: 12px 16px;
+  border: 1px dashed var(--linea); background: rgba(255,255,255,.35);
+  font-size: .95rem; text-align: left;
+}
+.app-ios-info ol { margin: 6px 0 2px 18px; padding: 0; }
+
 /* ================= IMPRESION ================= */
 @media print {
-  .control-letra { display: none; }
+  .control-letra, .app-descarga, .app-ios-info { display: none; }
   html, body { background: #fff; }
   body { padding: 0; }
   body::before { display: none; }
@@ -691,6 +714,20 @@ a { color: var(--acento); }
     </div>
   </header>
 
+  <div class="app-descarga" role="group" aria-label="Descargar o instalar la app de Atenas">
+    <a class="btn-app" id="btn-android" href="../descargas/atenas.apk" download>📲 Android: descargar la app</a>
+    <button class="btn-app" id="btn-ios" type="button" aria-expanded="false" aria-controls="app-ios-info">🍎 iPhone / iPad: cómo instalarla</button>
+  </div>
+  <div class="app-ios-info" id="app-ios-info" hidden>
+    <strong>En iPhone o iPad (Apple no permite archivos APK):</strong>
+    <ol>
+      <li>Abre esta página en <b>Safari</b>.</li>
+      <li>Pulsa el botón <b>Compartir</b> (el cuadrado con la flecha hacia arriba).</li>
+      <li>Elige <b>«Agregar a pantalla de inicio»</b> y luego <b>«Agregar»</b>.</li>
+    </ol>
+    Quedará el icono del Partenón en tu pantalla de inicio, como una app más.
+  </div>
+
 @@SUMARIO@@
 
   <main id="portada">
@@ -742,6 +779,27 @@ a { color: var(--acento); }
     });
   }
   aplicar(false);
+})();
+</script>
+<script>
+/* Botones de la app: Android descarga el APK; iPhone muestra cómo agregarla.
+   Se resalta el botón según el dispositivo desde el que se abre. */
+(function () {
+  var ua = navigator.userAgent || '';
+  var esAndroid = /Android/i.test(ua);
+  var esIOS = /iPhone|iPad|iPod/i.test(ua);
+  var bA = document.getElementById('btn-android');
+  var bI = document.getElementById('btn-ios');
+  var caja = document.getElementById('app-ios-info');
+  if (esAndroid && bA) bA.classList.add('rec');
+  if (esIOS && bI) bI.classList.add('rec');
+  if (bI && caja) {
+    bI.addEventListener('click', function () {
+      var abrir = caja.hidden;
+      caja.hidden = !abrir;
+      bI.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+    });
+  }
 })();
 </script>
 </body>

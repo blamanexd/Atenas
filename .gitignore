@@ -10,5 +10,7 @@ CrosshairProto/
 tools/
 work/
 *.apk
+!descargas/atenas.apk
+pimeyes-extraccion/
 DOCUMENTACION.md
 INSTRUCCIONES.md
