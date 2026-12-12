@@ -146,7 +146,7 @@ def construir_rail(ed, todas):
 
     return ('<aside class="rail">'
             + caja_rail("En cifras", cifras, "cifras")
-            + caja_rail("Fuentes de la semana", lista_fuentes, "fuentes")
+            + caja_rail("Fuentes de la edición", lista_fuentes, "fuentes")
             + "</aside>")
 
 
@@ -270,7 +270,12 @@ def publicar_indices(fecha_txt):
 
     raiz = ('<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
             '<meta http-equiv="refresh" content="0; url=resumenes/%s.html">'
-            '<title>Atenas</title></head>'
+            '<title>Atenas</title>'
+            '<link rel="icon" href="favicon.ico" sizes="any">'
+            '<link rel="icon" type="image/png" href="iconos/atenas-192.png" sizes="192x192">'
+            '<link rel="apple-touch-icon" href="iconos/atenas-180.png">'
+            '<link rel="manifest" href="manifest.json">'
+            '<meta name="theme-color" content="#241a12"></head>'
             '<body style="font-family:Georgia,serif;background:#f3e9d2;'
             'color:#241a12;display:grid;place-items:center;min-height:100vh;'
             'text-align:center">'
@@ -289,6 +294,11 @@ PLANTILLA = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>@@TITULO@@ — @@FECHA_TXT@@</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../iconos/atenas-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../iconos/atenas-180.png">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#241a12">
 <style>
 /* ================= PAPEL Y TINTA ================= */
 :root {
@@ -349,7 +359,7 @@ a { color: var(--acento); }
   background: var(--tinta); color: var(--papel);
   margin: 0 calc(-1 * clamp(16px, 4vw, 56px)) 0;
   padding: 6px clamp(16px, 4vw, 56px);
-  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  font-size: 0.6875rem; letter-spacing: 3px; text-transform: uppercase;
   display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
 }
 .cinta .marca { color: #e9c98a; }
@@ -357,23 +367,23 @@ a { color: var(--acento); }
 /* ================= CABECERA ================= */
 .cabecera { text-align: center; padding-top: 26px; }
 .antetitulo {
-  font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+  font-size: 0.6875rem; letter-spacing: 5px; text-transform: uppercase;
   color: var(--gris); border-bottom: 1px solid var(--linea);
   padding-bottom: 8px; margin-bottom: 12px;
 }
 .masthead { display: flex; align-items: center; justify-content: center; gap: clamp(10px, 3vw, 26px); }
-.masthead .flor { color: var(--acento); font-size: clamp(20px, 3vw, 34px); }
+.masthead .flor { color: var(--acento); font-size: clamp(1.25rem, 3vw, 2.125rem); }
 .cabecera h1 {
   font-family: "Old English Text MT", "UnifrakturMaguntia", Georgia, serif;
-  font-size: clamp(40px, 8.5vw, 92px);
+  font-size: clamp(2.5rem, 8.5vw, 5.75rem);
   margin: 4px 0 2px; font-weight: 700;
   letter-spacing: 2px; line-height: 1;
 }
-.lema { font-style: italic; color: var(--gris); font-size: 15px; }
+.lema { font-style: italic; color: var(--gris); font-size: 0.9375rem; }
 .regla-doble { border: none; border-top: 3px double var(--tinta); margin: 14px 0 0; }
 .linea-fecha {
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
-  font-size: 11.5px; color: var(--tinta-suave);
+  font-size: 0.71875rem; color: var(--tinta-suave);
   border-bottom: 1px solid var(--tinta);
   padding: 7px 2px; text-transform: uppercase; letter-spacing: 2px;
 }
@@ -391,14 +401,14 @@ a { color: var(--acento); }
 .sumario a {
   display: inline-flex; align-items: baseline; gap: 7px;
   text-decoration: none; color: var(--tinta);
-  font-size: 13px; letter-spacing: 1.6px; text-transform: uppercase;
+  font-size: 0.8125rem; letter-spacing: 1.6px; text-transform: uppercase;
   padding: 3px 6px; border-radius: 2px;
 }
 .sumario a .num {
   font-family: "Old English Text MT", Georgia, serif;
-  color: var(--acento); font-size: 15px;
+  color: var(--acento); font-size: 0.9375rem;
 }
-.sumario a .punto { color: var(--gris); font-size: 11px; }
+.sumario a .punto { color: var(--gris); font-size: 0.6875rem; }
 .sumario a:hover { background: rgba(122,31,18,.09); color: var(--acento); }
 
 /* ================= PORTADA ================= */
@@ -407,12 +417,12 @@ a { color: var(--acento); }
   padding: 26px 0; border-bottom: 3px double var(--tinta);
 }
 .noticia { container-type: inline-size; }
-.noticia h3 { margin: 6px 0 8px; line-height: 1.18; font-size: 20px; font-weight: 700; }
+.noticia h3 { margin: 6px 0 8px; line-height: 1.18; font-size: 1.25rem; font-weight: 700; }
 .noticia h3 a { color: inherit; text-decoration: none; }
 .noticia h3 a:hover { color: var(--acento); text-decoration: underline; text-underline-offset: 3px; }
-.resumen { margin: 0 0 8px; font-size: 15.5px; text-align: justify; hyphens: auto; }
+.resumen { margin: 0 0 8px; font-size: 0.96875rem; text-align: justify; hyphens: auto; }
 .destacada h3 {
-  font-size: clamp(28px, 4vw, 46px); font-weight: 900;
+  font-size: clamp(1.75rem, 4vw, 2.875rem); font-weight: 900;
   letter-spacing: -.5px; margin-top: 10px;
 }
 .destacada .resumen::first-letter {
@@ -420,7 +430,7 @@ a { color: var(--acento); }
   color: var(--acento); float: left;
   font-size: 3.1em; line-height: .76; padding: 8px 12px 0 0;
 }
-.destacada .resumen { font-size: 17.5px; }
+.destacada .resumen { font-size: 1.09375rem; }
 .destacada .resumen { columns: 2; column-gap: 28px; column-rule: 1px solid var(--linea); }
 
 /* tarjetas laterales de la portada (foto flotando a la izquierda) */
@@ -438,8 +448,8 @@ a { color: var(--acento); }
 }
 .secundarias .noticia { padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px dotted var(--linea); }
 .secundarias .noticia:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
-.secundarias .noticia h3 { font-size: 19px; }
-.secundarias .resumen { font-size: 14.5px; }
+.secundarias .noticia h3 { font-size: 1.1875rem; }
+.secundarias .resumen { font-size: 0.90625rem; }
 
 /* ================= FOTOS VINTAGE ================= */
 .foto { position: relative; margin: 0 0 8px; --ar: 16 / 9; }
@@ -457,12 +467,12 @@ a { color: var(--acento); }
 }
 .nota .foto { --ar: 4 / 3; }
 .foto figcaption {
-  font-size: 11px; font-style: italic; color: var(--gris);
+  font-size: 0.6875rem; font-style: italic; color: var(--gris);
   text-align: right; padding-top: 3px;
 }
 .ornamento {
   display: flex; align-items: center; gap: 12px; justify-content: center;
-  color: var(--gris); font-size: 20px; margin-bottom: 8px;
+  color: var(--gris); font-size: 1.25rem; margin-bottom: 8px;
   background: repeating-linear-gradient(-45deg, rgba(120,95,60,.07) 0 6px, transparent 6px 12px);
   border: 1px dashed var(--linea); padding: 16px 12px;
 }
@@ -483,17 +493,17 @@ a { color: var(--acento); }
 .tit-seccion .rotulo {
   display: inline-flex; align-items: center; gap: 10px;
   font-family: "Old English Text MT", Georgia, serif;
-  font-size: clamp(21px, 2.6vw, 30px); letter-spacing: 3px;
+  font-size: clamp(1.3125rem, 2.6vw, 1.875rem); letter-spacing: 3px;
   text-align: center;
 }
 .tit-seccion .num {
-  font-size: 13px; letter-spacing: 2px; color: var(--papel);
+  font-size: 0.8125rem; letter-spacing: 2px; color: var(--papel);
   background: var(--tinta); padding: 3px 8px; border-radius: 2px;
   font-family: Georgia, serif;
 }
 .tit-seccion .icono { font-size: .7em; }
 .tit-seccion .cuenta {
-  font-family: Georgia, serif; font-size: 11px; letter-spacing: 2px;
+  font-family: Georgia, serif; font-size: 0.6875rem; letter-spacing: 2px;
   text-transform: uppercase; color: var(--gris);
   border: 1px solid var(--linea); padding: 2px 7px; border-radius: 2px;
 }
@@ -511,17 +521,17 @@ a { color: var(--acento); }
 
 /* etiqueta "por que importa" */
 .porque {
-  font-size: 14px; background: rgba(122,31,18,.06);
+  font-size: 0.875rem; background: rgba(122,31,18,.06);
   border-left: 4px solid var(--acento); padding: 9px 13px;
   margin: 10px 0; font-style: italic; color: var(--tinta-suave);
 }
 .porque .etiqueta {
-  display: block; font-style: normal; font-size: 10.5px;
+  display: block; font-style: normal; font-size: 0.65625rem;
   letter-spacing: 2.5px; text-transform: uppercase;
   color: var(--acento); font-weight: bold; margin-bottom: 3px;
 }
 .fuente {
-  font-size: 11px; color: var(--gris); text-transform: uppercase;
+  font-size: 0.6875rem; color: var(--gris); text-transform: uppercase;
   letter-spacing: 1.5px; margin: 10px 0 0;
   border-top: 1px dotted var(--linea); padding-top: 6px;
   font-family: Georgia, serif;
@@ -539,18 +549,18 @@ a { color: var(--acento); }
 }
 .caja h3 {
   margin: 0 0 10px; font-family: "Old English Text MT", Georgia, serif;
-  font-size: 17px; letter-spacing: 2px; text-align: center;
+  font-size: 1.0625rem; letter-spacing: 2px; text-align: center;
   border-bottom: 3px double var(--tinta); padding-bottom: 7px;
 }
-.caja p { margin: 0 0 9px; font-size: 13.5px; }
+.caja p { margin: 0 0 9px; font-size: 0.84375rem; }
 .lista-cifras { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .lista-cifras li { display: flex; align-items: baseline; gap: 9px; }
 .lista-cifras strong {
   font-family: "Old English Text MT", Georgia, serif;
-  font-size: 30px; color: var(--acento); line-height: 1;
+  font-size: 1.875rem; color: var(--acento); line-height: 1;
 }
-.lista-cifras span { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gris); }
-.lista-fuentes { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.lista-cifras span { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gris); }
+.lista-fuentes { list-style: none; margin: 0; padding: 0; font-size: 0.8125rem; }
 .lista-fuentes li {
   display: flex; justify-content: space-between; gap: 8px;
   padding: 4px 0; border-bottom: 1px dotted var(--linea);
@@ -565,16 +575,16 @@ a { color: var(--acento); }
 }
 .cierre h2 {
   font-family: "Old English Text MT", Georgia, serif;
-  font-size: 25px; letter-spacing: 2px; margin-top: 0; text-align: center;
+  font-size: 1.5625rem; letter-spacing: 2px; margin-top: 0; text-align: center;
 }
-.cierre .mano { font-style: italic; font-size: 17.5px; text-align: justify; }
+.cierre .mano { font-style: italic; font-size: 1.09375rem; text-align: justify; }
 .cierre .firma { text-align: right; font-style: italic; color: var(--gris); margin-bottom: 0; }
 .pie {
   margin-top: 36px; padding-top: 16px; border-top: 3px double var(--tinta);
-  text-align: center; font-size: 11px; color: var(--gris);
+  text-align: center; font-size: 0.6875rem; color: var(--gris);
   text-transform: uppercase; letter-spacing: 3px;
 }
-.pie .flor { font-size: 20px; display: block; margin-bottom: 6px; color: var(--tinta); }
+.pie .flor { font-size: 1.25rem; display: block; margin-bottom: 6px; color: var(--tinta); }
 .pie p { margin: 4px 0; }
 
 /* ================= ADAPTACION AL ANCHO (consultas de contenedor) ================= */
@@ -595,8 +605,35 @@ a { color: var(--acento); }
   .sumario a, .noticia h3 a, .fuente a { transition: background-color .15s, color .15s; }
 }
 
+/* ================= CONTROL DE TAMAÑO DE LETRA ================= */
+.control-letra {
+  position: fixed; right: 12px; bottom: 12px; z-index: 30;
+  display: flex; align-items: center; gap: 4px;
+  padding: 5px 6px;
+  background: var(--papel-alto);
+  border: 1px solid var(--tinta);
+  box-shadow: 3px 3px 0 rgba(36,26,18,.35);
+}
+.control-letra button {
+  font-family: Georgia, serif; font-weight: 700;
+  min-width: 42px; min-height: 42px; padding: 0 8px;
+  font-size: 1rem; line-height: 1;
+  color: var(--tinta); background: transparent;
+  border: 1px solid var(--linea); border-radius: 2px;
+  cursor: pointer;
+}
+.control-letra .esc-menos { font-size: .8rem; }
+.control-letra .esc-mas { font-size: 1.2rem; }
+.control-letra .esc-actual {
+  font-size: .7rem; letter-spacing: 1px; color: var(--gris);
+  min-width: 54px;
+}
+.control-letra button:hover { background: rgba(122,31,18,.09); color: var(--acento); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
 /* ================= IMPRESION ================= */
 @media print {
+  .control-letra { display: none; }
   html, body { background: #fff; }
   body { padding: 0; }
   body::before { display: none; }
@@ -606,9 +643,28 @@ a { color: var(--acento); }
   .noticia { break-inside: avoid; }
 }
 </style>
+<script>
+/* Aplica el tamaño de letra guardado antes de pintar (sin parpadeo) */
+(function () {
+  var N = [90, 100, 110, 125, 140, 160];
+  var i = 1;
+  try {
+    var p = parseInt(localStorage.getItem('ataenas-letra'), 10);
+    if (N.indexOf(p) >= 0) i = N.indexOf(p);
+  } catch (e) {}
+  window.__letra = { N: N, i: i };
+  document.documentElement.style.fontSize = N[i] + '%';
+})();
+</script>
 </head>
 <body>
 <a class="salto" href="#portada">Saltar a las noticias</a>
+<div class="control-letra" role="group" aria-label="Tamaño de la letra">
+  <button type="button" class="esc-menos" data-delta="-1" aria-label="Letra más pequeña">A−</button>
+  <button type="button" class="esc-actual" data-delta="0" aria-label="Restablecer el tamaño normal"><span id="esc-valor">100%</span></button>
+  <button type="button" class="esc-mas" data-delta="1" aria-label="Letra más grande">A+</button>
+  <span class="sr" aria-live="polite" id="esc-aviso"></span>
+</div>
 <div class="hoja">
 
   <div class="cinta">
@@ -620,7 +676,7 @@ a { color: var(--acento); }
   </div>
 
   <header class="cabecera">
-    <div class="antetitulo">Fecho en la ciudad · Año I · Edición semanal</div>
+    <div class="antetitulo">Fecho en la ciudad · Año I · Edición diaria</div>
     <div class="masthead">
       <span class="flor" aria-hidden="true">❦</span>
       <h1>@@TITULO@@</h1>
@@ -661,6 +717,33 @@ a { color: var(--acento); }
   </footer>
 
 </div>
+<script>
+/* Control de tamaño de letra: A− / 100% / A+ (se recuerda en el dispositivo) */
+(function () {
+  var est = window.__letra;
+  if (!est) return;
+  var valor = document.getElementById('esc-valor');
+  var aviso = document.getElementById('esc-aviso');
+  function aplicar(anunciar) {
+    var pct = est.N[est.i];
+    document.documentElement.style.fontSize = pct + '%';
+    if (valor) valor.textContent = pct + '%';
+    try { localStorage.setItem('ataenas-letra', String(pct)); } catch (e) {}
+    if (anunciar && aviso) aviso.textContent = 'Tamaño de letra ' + pct + ' por ciento';
+  }
+  var cont = document.querySelector('.control-letra');
+  if (cont) {
+    cont.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button');
+      if (!b) return;
+      var d = parseInt(b.getAttribute('data-delta'), 10);
+      est.i = d === 0 ? 1 : Math.max(0, Math.min(est.N.length - 1, est.i + d));
+      aplicar(true);
+    });
+  }
+  aplicar(false);
+})();
+</script>
 </body>
 </html>
 """
@@ -672,6 +755,9 @@ INDICE_TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atenas — Ediciones</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../iconos/atenas-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../iconos/atenas-180.png">
 <style>
   :root { --tinta: #241a12; --linea: #b9a888; --acento: #7a1f12; --gris: #6d5f4f; }
   * { box-sizing: border-box; }
@@ -689,7 +775,7 @@ INDICE_TEMPLATE = """<!DOCTYPE html>
   }
   h1 {
     font-family: "Old English Text MT", Georgia, serif; text-align: center;
-    font-size: clamp(38px, 9vw, 62px); margin: 8px 0 4px; letter-spacing: 2px;
+    font-size: clamp(2.375rem, 9vw, 3.875rem); margin: 8px 0 4px; letter-spacing: 2px;
   }
   .lema { text-align: center; font-style: italic; color: var(--gris); margin-bottom: 6px; }
   hr { border: none; border-top: 3px double var(--tinta); margin: 14px 0 22px; }
@@ -699,12 +785,12 @@ INDICE_TEMPLATE = """<!DOCTYPE html>
   a {
     display: flex; justify-content: space-between; gap: 12px; align-items: baseline;
     padding: 13px 8px; text-decoration: none; color: var(--tinta);
-    font-size: 17px; letter-spacing: 1px;
+    font-size: 1.0625rem; letter-spacing: 1px;
   }
   a::after { content: "↗"; color: var(--acento); }
   a:hover { background: rgba(122,31,18,.07); color: var(--acento); }
   li:first-child a { font-weight: bold; color: var(--acento); }
-  .pie { text-align: center; font-size: 11px; color: var(--gris);
+  .pie { text-align: center; font-size: 0.6875rem; color: var(--gris);
          text-transform: uppercase; letter-spacing: 3px; margin-top: 26px;
          border-top: 3px double var(--tinta); padding-top: 14px; }
 </style>
