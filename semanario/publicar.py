@@ -735,7 +735,7 @@ a { color: var(--acento); }
   </div>
 
   <header class="cabecera">
-    <div class="antetitulo">Fecho en la ciudad · Año I · Edición diaria</div>
+    <div class="antetitulo">Hecho en Medellín · Año I · Edición diaria</div>
     <div class="masthead">
       <span class="flor" aria-hidden="true">❦</span>
       <h1>@@TITULO@@</h1>
