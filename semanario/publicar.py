@@ -14,6 +14,7 @@ Uso:  python publicar.py
 import hashlib
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 from datetime import datetime
@@ -36,6 +37,16 @@ def esc(texto):
             .replace("<", "&lt;")
             .replace(">", "&gt;")
             .replace('"', "&quot;"))
+
+
+RE_EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]+")
+
+
+def sin_emojis(texto):
+    """Quita emojis y símbolos decorativos de titulares y nombres de sección
+    (el periódico va en serio, sin adornos de colores)."""
+    limpio = RE_EMOJI.sub("", str(texto or ""))
+    return re.sub(r"\s+", " ", limpio).strip()
 
 
 def descargar_imagenes(noticias):
@@ -90,7 +101,7 @@ def bloque_imagen(n, eager=False):
             cap = '<figcaption>Foto: %s</figcaption>' % esc(n["fuente"])
         prio = ' loading="eager" fetchpriority="high"' if eager else ' loading="lazy"'
         return ('<figure class="foto"><img src="%s" alt="%s"%s>%s</figure>'
-                % (esc(img), esc(n["titulo"]), prio, cap))
+                % (esc(img), esc(sin_emojis(n["titulo"])), prio, cap))
     return ('<div class="ornamento" aria-hidden="true">'
             '<span class="grieta"></span>❦<span class="grieta"></span></div>')
 
@@ -114,7 +125,7 @@ def tarjeta_noticia(n, clase=""):
         <p class="resumen">%s</p>
         %s
         <footer class="fuente">%s · <a href="%s" target="_blank" rel="noopener">Ver fuente ↗</a>%s</footer>
-      </article>""" % (clase, bloque_imagen(n), esc(n["url"]), esc(n["titulo"]),
+      </article>""" % (clase, bloque_imagen(n), esc(n["url"]), esc(sin_emojis(n["titulo"])),
                        esc(n.get("resumen", "")), porque,
                        esc(n.get("fuente", "")), esc(n["url"]), fecha)
 
@@ -185,9 +196,8 @@ def main():
     for i, s in enumerate(secciones, 1):
         num = ROMANOS[i - 1] if i <= len(ROMANOS) else str(i)
         items_sumario.append(
-            '<a href="#seccion-%d"><span class="num">%s</span>%s'
-            '<span class="punto">%s</span></a>'
-            % (i, num, esc(s["nombre"]), esc(s.get("icono", "❦"))))
+            '<a href="#seccion-%d"><span class="num">%s</span>%s</a>'
+            % (i, num, esc(sin_emojis(s["nombre"]))))
     sumario = '<nav class="sumario" aria-label="Sumario de la edición">%s</nav>' % "".join(items_sumario)
 
     # --- Secciones ------------------------------------------------------
@@ -200,14 +210,12 @@ def main():
     <section class="seccion" id="seccion-%d">
       <h2 class="tit-seccion">
         <span class="lado"></span>
-        <span class="rotulo"><span class="num">%s</span>
-        <span class="icono">%s</span> %s
+        <span class="rotulo"><span class="num">%s</span> %s
         <span class="cuenta">%s</span></span>
         <span class="lado"></span>
       </h2>
       <div class="rejilla">%s</div>
-    </section>""" % (i, num, esc(s.get("icono", "❦")), esc(s["nombre"]),
-                     contador, noticias))
+    </section>""" % (i, num, esc(sin_emojis(s["nombre"])), contador, noticias))
     secciones_html = "\n".join(bloques_seccion)
 
     # --- Cierre del editor ---------------------------------------------
@@ -692,7 +700,7 @@ a { color: var(--acento); }
 
   <div class="cinta">
     <span class="marca">Edición digital</span>
-    <span>Bogotá · Colombia</span>
+    <span>Medellín · Colombia</span>
     <span>Compuesto automáticamente</span>
     <span>@@TOTAL@@ noticias</span>
     <span class="marca">Precio: una lectura</span>
@@ -715,8 +723,8 @@ a { color: var(--acento); }
   </header>
 
   <div class="app-descarga" role="group" aria-label="Descargar o instalar la app de Atenas">
-    <a class="btn-app" id="btn-android" href="../descargas/atenas.apk" download>📲 Android: descargar la app</a>
-    <button class="btn-app" id="btn-ios" type="button" aria-expanded="false" aria-controls="app-ios-info">🍎 iPhone / iPad: cómo instalarla</button>
+    <a class="btn-app" id="btn-android" href="../descargas/atenas.apk" download>Android: descargar la app</a>
+    <button class="btn-app" id="btn-ios" type="button" aria-expanded="false" aria-controls="app-ios-info">iPhone / iPad: cómo instalarla</button>
   </div>
   <div class="app-ios-info" id="app-ios-info" hidden>
     <strong>En iPhone o iPad (Apple no permite archivos APK):</strong>
@@ -859,7 +867,7 @@ INDICE_TEMPLATE = """<!DOCTYPE html>
     <p class="lema">La ciudad de la sabiduría · archivo de ediciones</p>
     <hr>
     <ul>@@FILAS@@</ul>
-    <p class="pie">Se actualiza cada día a las 7:00 AM (hora de Bogotá)</p>
+    <p class="pie">Se actualiza cada día a las 7:00 AM (hora de Medellín)</p>
   </div>
 </body>
 </html>
