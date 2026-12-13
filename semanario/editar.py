@@ -149,6 +149,26 @@ def validar(ed):
         if not s.get("nombre"):
             continue
         s["noticias"] = [n for n in (s.get("noticias") or []) if n.get("titulo")][:5]
+
+    # Candado: una noticia no puede salir dos veces (ni en destacados y
+    # secciones a la vez) aunque la IA lo intente. Se conserva la 1a aparicion.
+    vistos = set()
+
+    def sin_repetir(lista):
+        limpias = []
+        for n in lista:
+            enlace = (n.get("url") or "").strip().lower()
+            clave = enlace or (n.get("titulo") or "").strip().lower()
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            limpias.append(n)
+        return limpias
+
+    salida["destacados"] = sin_repetir(salida["destacados"])
+    for s in (salida.get("secciones") or []):
+        s["noticias"] = sin_repetir(s["noticias"])
+
     salida["secciones"] = [s for s in (salida.get("secciones") or [])
                            if s.get("nombre") and s.get("noticias")]
     return salida
@@ -322,6 +342,12 @@ REGLAS:
    Son fijos: no los cambies ni los traduzcas.
 9. NO repitas noticias de la lista "YA PUBLICADO": ni la misma historia con otro título.
    Busca ángulos nuevos y, si todo lo útil ya salió, escribe menos noticias.
+10. FIDELIDAD: no agregues información que no esté en el titular o el resumen de la noticia
+    original. Prohibido generalizar a "el mercado" lo que le pasó a una sola empresa,
+    atribuir causas que la fuente no dice, o presentar como logro lo que la fuente
+    describe como pendiente o posible (ej.: no digas "revoluciona la producción a
+    gran escala" si aún falta desarrollarla). El "por qué importa" debe nacer de
+    lo que la fuente realmente dice.
 %s
 TITULARES DEL DÍA:
 %s
