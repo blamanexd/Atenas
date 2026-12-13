@@ -27,6 +27,7 @@ IMAGENES_DIR = os.path.join(SALIDA_DIR, "imagenes")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Semanal/1.0"
 
 ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+VERSION = "1.0"  # version publica de Atenas (se muestra en el pie de cada edicion)
 
 
 # ------------------------------------------------------------------ utilidades
@@ -255,6 +256,7 @@ def main():
     html = PLANTILLA
     reemplazos = {
         "TITULO": esc(ed.get("titulo", "Atenas")),
+        "VERSION": VERSION,
         "BAJADA": esc(ed.get("bajada", "La ciudad de la sabiduría")),
         "FECHA_TXT": esc(fecha_txt),
         "FECHA_LARGA": esc(fecha_larga),
@@ -812,7 +814,7 @@ a { color: var(--acento); }
 
   <footer class="pie">
     <span class="flor" aria-hidden="true">❦</span>
-    <p>@@TITULO@@ · Nº @@NUMERO@@ · @@FECHA_LARGA@@</p>
+    <p>@@TITULO@@ v@@VERSION@@ · Nº @@NUMERO@@ · @@FECHA_LARGA@@</p>
     <p>Compuesto y publicado el @@GENERADO@@ · Todas las historias enlazan a su fuente original</p>
     <p>Retícula, columnas y consultas de contenedor según Modern Web Guidance</p>
   </footer>
