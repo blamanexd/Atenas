@@ -619,6 +619,8 @@ a { color: var(--acento); }
 }
 .pie .flor { font-size: 1.25rem; display: block; margin-bottom: 6px; color: var(--tinta); }
 .pie p { margin: 4px 0; }
+.pie a { color: var(--gris); text-decoration: none; border-bottom: 1px solid var(--linea); padding-bottom: 1px; }
+.pie a:hover { color: var(--acento); border-bottom-color: var(--acento); }
 
 /* ================= ADAPTACION AL ANCHO (consultas de contenedor) ================= */
 @container hoja (max-width: 900px) {
@@ -816,6 +818,7 @@ a { color: var(--acento); }
     <span class="flor" aria-hidden="true">❦</span>
     <p>@@TITULO@@ v@@VERSION@@ · Nº @@NUMERO@@ · @@FECHA_LARGA@@</p>
     <p>Compuesto y publicado el @@GENERADO@@ · Todas las historias enlazan a su fuente original</p>
+    <p><a href="../acerca.html">Acerca de Atenas · qué es y cómo funciona</a></p>
     <p>Retícula, columnas y consultas de contenedor según Modern Web Guidance</p>
   </footer>
 
@@ -921,6 +924,8 @@ INDICE_TEMPLATE = """<!DOCTYPE html>
   .pie { text-align: center; font-size: 0.6875rem; color: var(--gris);
          text-transform: uppercase; letter-spacing: 3px; margin-top: 26px;
          border-top: 3px double var(--tinta); padding-top: 14px; }
+  .pie a { color: var(--gris); text-decoration: none; border-bottom: 1px solid var(--linea); }
+  .pie a:hover { color: var(--acento); border-bottom-color: var(--acento); }
 </style>
 </head>
 <body>
@@ -929,7 +934,8 @@ INDICE_TEMPLATE = """<!DOCTYPE html>
     <p class="lema">La ciudad de la sabiduría · archivo de ediciones</p>
     <hr>
     <ul>@@FILAS@@</ul>
-    <p class="pie">Se actualiza cada día a las 7:00 AM (hora de Medellín)</p>
+    <p class="pie">Se actualiza cada día a las 7:00 AM (hora de Medellín) ·
+      <a href="../acerca.html">Acerca de Atenas</a></p>
   </div>
 </body>
 </html>
