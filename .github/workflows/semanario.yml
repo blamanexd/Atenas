@@ -4,7 +4,16 @@ name: Publicar Atenas
 on:
   schedule:
     - cron: '0 12 * * *'
-  workflow_dispatch: {}
+    # Red de seguridad: GitHub puede saltarse una ejecución programada sin
+    # avisar. A las 12:30 UTC (7:30 AM Colombia) se reintenta, y el candado
+    # del primer paso no publica nada si la edición de hoy ya existe.
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Regenerar aunque la edición de hoy ya exista'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,26 +29,47 @@ jobs:
       - name: Descargar el código
         uses: actions/checkout@v4
 
+      - name: 'Paso 0 · ¿Ya salió la edición de hoy?'
+        id: hoy
+        run: |
+          fecha=$(TZ=America/Bogota date +%F)
+          echo "fecha=$fecha" >> "$GITHUB_OUTPUT"
+          forzar="${{ inputs.forzar }}"
+          if [ "$forzar" != "true" ] && curl -fsS -o /dev/null \
+              "https://blamanexd.github.io/Atenas/resumenes/$fecha.html"; then
+            echo "existe=true" >> "$GITHUB_OUTPUT"
+            echo "La edición $fecha ya está publicada: se omite esta ejecución."
+            echo "Para regenerarla de todas formas, ejecútalo a mano con «forzar» activado."
+          else
+            echo "existe=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Preparar Python
+        if: steps.hoy.outputs.existe != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: 'Paso 1 · Recolectar titulares de las 10 fuentes'
+        if: steps.hoy.outputs.existe != 'true'
         run: python semanario/recolectar.py
 
       - name: 'Paso 2 · Redactar la edición con IA (español)'
+        if: steps.hoy.outputs.existe != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python semanario/editar.py
 
       - name: 'Paso 3 · Componer el periódico con sus fotos'
+        if: steps.hoy.outputs.existe != 'true'
         run: python semanario/publicar.py
 
       - name: 'Paso 4 · Archivar (conservar 14 ediciones)'
+        if: steps.hoy.outputs.existe != 'true'
         run: python semanario/limpiar.py 14
 
       - name: 'Paso 5 · Publicar en internet'
+        if: steps.hoy.outputs.existe != 'true'
         run: |
           git config user.name "Atenas"
           git config user.email "semanario@users.noreply.github.com"
