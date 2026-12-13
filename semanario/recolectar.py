@@ -17,6 +17,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 BASE = os.path.dirname(os.path.abspath(__file__))
+PROYECTO = os.path.dirname(BASE)
 FUENTES = os.path.join(BASE, "fuentes.json")
 DATOS = os.path.join(BASE, "datos")
 SALIDA = os.path.join(DATOS, "bruto.json")
@@ -24,6 +25,9 @@ SALIDA = os.path.join(DATOS, "bruto.json")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Semanal/1.0"
 TIMEOUT = 20
 OG_POR_FUENTE = 12   # máximo de páginas a consultar por fuente sin imagen
+SITIO = "https://blamanexd.github.io/Atenas"
+HISTORIAL_DIAS = 7      # ventana que se mira hacia atrás (cubre el corte de fechas)
+RECIENTES_PROMPT = 3    # ediciones cuyos titulos se le pasan a la IA para no repetir
 
 
 def limpiar_html(texto):
@@ -153,6 +157,67 @@ def parsear_feed(xml_bytes, fuente, corte):
     return items
 
 
+RE_ENLACE_EDICION = re.compile(r'<h3><a href="(https?://[^"]+)"[^>]*>(.*?)</a></h3>', re.S)
+RE_HREF = re.compile(r'href="(https?://[^"]+)"')
+
+
+def _leer_edicion(html):
+    """(enlaces a la fuente original, titulos) de una edicion publicada."""
+    enlaces = {u for u in RE_HREF.findall(html) if "blamanexd.github.io" not in u}
+    titulos = [limpiar_html(t) for _, t in RE_ENLACE_EDICION.findall(html)]
+    return enlaces, [t for t in titulos if t]
+
+
+def _html_local(fecha):
+    ruta = os.path.join(PROYECTO, "resumenes", fecha + ".html")
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return f.read()
+    except OSError:
+        return ""
+
+
+def enlaces_publicados(dias=HISTORIAL_DIAS):
+    """Enlaces ya usados en ediciones anteriores y titulos recientes.
+
+    Lee el archivo local (resumenes/) y el sitio publicado, para que una
+    noticia que ya salio no vuelva a aparecer en una edicion siguiente.
+    Si algo falla, avisa y devuelve lo que tenga: nunca tumba la edicion.
+    """
+    # Fechas disponibles: archivo local + indice del sitio
+    fechas = set()
+    carpeta = os.path.join(PROYECTO, "resumenes")
+    if os.path.isdir(carpeta):
+        fechas |= {f[:-5] for f in os.listdir(carpeta)
+                   if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.html", f)}
+    try:
+        indice = obtener(SITIO + "/resumenes/index.html").decode("utf-8", "replace")
+        fechas |= set(re.findall(r'href="(\d{4}-\d{2}-\d{2})\.html"', indice))
+    except Exception as e:
+        print("  !! no se pudo leer el indice del sitio (%s): se usa solo el archivo local" % e)
+
+    publicados = set()
+    recientes = []   # (fecha, titulos) de la mas nueva a la mas vieja
+    for fecha in sorted(fechas, reverse=True)[:dias]:
+        html = _html_local(fecha)
+        if not html:
+            try:
+                html = obtener("%s/resumenes/%s.html" % (SITIO, fecha)).decode("utf-8", "replace")
+            except Exception as e:
+                print("  !! no se pudo leer la edicion %s (%s)" % (fecha, e))
+                continue
+        enlaces, titulos = _leer_edicion(html)
+        publicados |= enlaces
+        recientes.append((fecha, titulos))
+
+    # Titulos de las ediciones mas nuevas, para pedirle a la IA que no repita
+    recortados = []
+    for fecha, titulos in recientes[:RECIENTES_PROMPT]:
+        for t in titulos:
+            recortados.append({"fecha": fecha, "titulo": t})
+    return publicados, recortados
+
+
 def interpretar_fecha(texto):
     """Convierte fechas de feeds a (legible, ISO)."""
     if not texto:
@@ -206,6 +271,17 @@ def main():
             vistos.add(it["enlace"])
             unicos.append(it)
 
+    # Quitar lo que ya salio en ediciones anteriores (no repetir noticias)
+    print("\nLeyendo ediciones anteriores para no repetir noticias...")
+    publicados, recientes = enlaces_publicados()
+    if publicados:
+        antes = len(unicos)
+        unicos = [it for it in unicos if it["enlace"] not in publicados]
+        print("  -> %d titulares ya publicados descartados (quedan %d)"
+              % (antes - len(unicos), len(unicos)))
+    else:
+        print("  !! sin historial disponible: no se filtro nada")
+
     # Fuentes que no traen imagen en el feed: buscar og:image en la noticia
     sin_imagen = {}
     for it in unicos:
@@ -229,6 +305,7 @@ def main():
             "total": len(unicos),
             "con_imagen": sum(1 for i in unicos if i["imagen"]),
             "errores": errores,
+            "recientes": recientes,
             "titulares": unicos,
         }, f, ensure_ascii=False, indent=2)
 

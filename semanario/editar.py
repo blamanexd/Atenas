@@ -245,11 +245,12 @@ def main():
 
     hoy, numero = fecha_hoy()
     print("Redactando edicion del %s con %d titulares..." % (hoy, len(items)))
+    recientes = bruto.get("recientes", [])
 
     clave = os.environ.get("GEMINI_API_KEY", "").strip()
     ed = None
     if clave:
-        prompt = construir_prompt(items, hoy, numero)
+        prompt = construir_prompt(items, hoy, numero, recientes)
         try:
             ed, modelo = pedir_a_ia(clave, prompt, hoy)
             print("  -> IA OK con modelo %s" % modelo)
@@ -279,7 +280,15 @@ def main():
           % (len(ed["destacados"]), len(ed["secciones"]), total))
 
 
-def construir_prompt(items, hoy, numero):
+def construir_prompt(items, hoy, numero, recientes=None):
+    bloque_recientes = ""
+    if recientes:
+        lineas = "\n".join(
+            "- %s · %s" % (r.get("fecha", ""), r.get("titulo", "")) for r in recientes)
+        bloque_recientes = """
+YA PUBLICADO EN EDICIONES ANTERIORES (PROHIBIDO repetir):
+%s
+""" % lineas
     return """Eres el editor de "ATENAS", un periodico digital personal en español.
 Referencia: Atenas, la ciudad de la sabiduría. El lema fijo es "La ciudad de la sabiduría".
 Prepara la edición del día %s (edición nº %s).
@@ -311,10 +320,12 @@ REGLAS:
 7. No repitas la misma noticia en destacados y en secciones.
 8. Copia EXACTAMENTE "titulo": "ATENAS" y "bajada": "La ciudad de la sabiduría".
    Son fijos: no los cambies ni los traduzcas.
-
+9. NO repitas noticias de la lista "YA PUBLICADO": ni la misma historia con otro título.
+   Busca ángulos nuevos y, si todo lo útil ya salió, escribe menos noticias.
+%s
 TITULARES DEL DÍA:
 %s
-""" % (hoy, numero, numero, armar_bloque(items, hoy))
+""" % (hoy, numero, numero, bloque_recientes, armar_bloque(items, hoy))
 
 
 if __name__ == "__main__":
