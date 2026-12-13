@@ -37,9 +37,11 @@ guarda en el dispositivo es el tamaño de letra elegido.
 
 1. **`semanario/recolectar.py`** visita diez fuentes (TechCrunch, The Verge, Ars Technica,
    Nature, etc.) y guarda los titulares del día en `semanario/datos/bruto.json`.
+   Antes descarta lo que ya salió en las últimas ediciones: una noticia no se repite.
 2. **`semanario/editar.py`** envía esos titulares a **Gemini** (nivel gratuito) y recibe la
    edición redactada en español: titular, resumen, «por qué importa», secciones y foto.
    Si la IA falla o llega a su límite, hay un texto de respaldo: la edición nunca sale en blanco.
+   Un candado final quita noticias repetidas dentro de la misma edición.
 3. **`semanario/publicar.py`** descarga y valida las fotos, limpia emojis, compone la página
    con el estilo vintage y genera la portada y el índice de ediciones.
 4. **`semanario/limpiar.py 14`** conserva solo las últimas catorce ediciones.
