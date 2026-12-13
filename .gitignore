@@ -12,5 +12,7 @@ work/
 *.apk
 !descargas/atenas.apk
 pimeyes-extraccion/
+*.keystore
+*.jks
 DOCUMENTACION.md
 INSTRUCCIONES.md

@@ -49,6 +49,21 @@ def sin_emojis(texto):
     return re.sub(r"\s+", " ", limpio).strip()
 
 
+def url_segura(u):
+    """Solo permite enlaces http(s), anclas y rutas relativas locales.
+    Bloquea javascript:, data: y otros esquemas: si un titular o una
+    fuente vinieran manipulados, el enlace queda anulado."""
+    u = str(u or "").strip()
+    if u.startswith("//"):
+        return "https:" + u
+    bajo = u.lower()
+    if bajo.startswith(("http://", "https://", "#", "/")):
+        return u
+    if ":" not in u.split("/")[0]:
+        return u
+    return "#"
+
+
 def descargar_imagenes(noticias):
     """Descarga las fotos a resumenes/imagenes/ para que el periodico
     funcione siempre (sin depender de sitios externos)."""
@@ -81,6 +96,12 @@ def descargar_imagenes(noticias):
                 datos = urllib.request.urlopen(req, timeout=20).read()
                 if len(datos) < 800:
                     raise ValueError("imagen demasiado pequena")
+                es_foto = (datos[:3] == b"\xff\xd8\xff"                                # JPEG
+                           or datos[:4] == b"\x89PNG"                                 # PNG
+                           or datos[:4] == b"GIF8"                                    # GIF
+                           or (datos[:4] == b"RIFF" and datos[8:12] == b"WEBP"))       # WebP
+                if not es_foto:
+                    raise ValueError("el contenido no es una imagen valida")
                 with open(ruta, "wb") as f:
                     f.write(datos)
             n["imagen_local"] = "imagenes/" + nombre
@@ -101,7 +122,7 @@ def bloque_imagen(n, eager=False):
             cap = '<figcaption>Foto: %s</figcaption>' % esc(n["fuente"])
         prio = ' loading="eager" fetchpriority="high"' if eager else ' loading="lazy"'
         return ('<figure class="foto"><img src="%s" alt="%s"%s>%s</figure>'
-                % (esc(img), esc(sin_emojis(n["titulo"])), prio, cap))
+                % (esc(url_segura(img)), esc(sin_emojis(n["titulo"])), prio, cap))
     return ('<div class="ornamento" aria-hidden="true">'
             '<span class="grieta"></span>❦<span class="grieta"></span></div>')
 
@@ -125,9 +146,9 @@ def tarjeta_noticia(n, clase=""):
         <p class="resumen">%s</p>
         %s
         <footer class="fuente">%s · <a href="%s" target="_blank" rel="noopener">Ver fuente ↗</a>%s</footer>
-      </article>""" % (clase, bloque_imagen(n), esc(n["url"]), esc(sin_emojis(n["titulo"])),
+      </article>""" % (clase, bloque_imagen(n), esc(url_segura(n["url"])), esc(sin_emojis(n["titulo"])),
                        esc(n.get("resumen", "")), porque,
-                       esc(n.get("fuente", "")), esc(n["url"]), fecha)
+                       esc(n.get("fuente", "")), esc(url_segura(n["url"])), fecha)
 
 
 def caja_rail(titulo, cuerpo, clase=""):
@@ -307,6 +328,8 @@ PLANTILLA = """<!DOCTYPE html>
 <link rel="apple-touch-icon" href="../iconos/atenas-180.png">
 <link rel="manifest" href="../manifest.json">
 <meta name="theme-color" content="#241a12">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="no-referrer">
 <style>
 /* ================= PAPEL Y TINTA ================= */
 :root {
@@ -859,6 +882,8 @@ INDICE_TEMPLATE = """<!DOCTYPE html>
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="../iconos/atenas-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="../iconos/atenas-180.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="no-referrer">
 <style>
   :root { --tinta: #241a12; --linea: #b9a888; --acento: #7a1f12; --gris: #6d5f4f; }
   * { box-sizing: border-box; }
