@@ -366,16 +366,17 @@ a { color: var(--acento); }
 .app-ios-info ol { margin: 6px 0 2px 18px; padding: 0; }
 /* Boton flotante de descarga, justo encima del control de zoom */
 .descarga-flotante {
-  position: fixed; right: 12px; bottom: 76px; z-index: 30;
-  width: 52px; height: 44px;
+  position: fixed; right: 16px; bottom: 78px; z-index: 30;
+  width: 40px; height: 40px;
   display: flex; align-items: center; justify-content: center;
-  background: var(--papel-alto); color: var(--tinta);
-  border: 1px solid var(--tinta); border-radius: 2px;
-  box-shadow: 3px 3px 0 rgba(36,26,18,.35);
-  font-size: 1.35rem; line-height: 1; text-decoration: none;
+  text-decoration: none; opacity: .85;
 }
-.descarga-flotante:hover { background: rgba(122,31,18,.09); color: var(--acento); }
-.descarga-flotante.rec { outline: 2px solid var(--acento); outline-offset: 2px; }
+.descarga-flotante img {
+  width: 34px; height: 34px; display: block;
+  filter: drop-shadow(2px 2px 0 rgba(36,26,18,.22));
+}
+.descarga-flotante:hover { opacity: 1; }
+.descarga-flotante.rec { outline: 2px solid var(--acento); outline-offset: 3px; border-radius: 50%; }
 /* Seccion de descarga (a la que lleva el boton flotante) */
 .descargar-app {
   margin: 34px 0 8px; padding: 22px 18px 20px; text-align: center;
@@ -426,7 +427,7 @@ a { color: var(--acento); }
   <span class="sr" aria-live="polite" id="esc-aviso"></span>
 </div>
 <a class="descarga-flotante" id="btn-flotante-descarga" href="#descargar-app"
-   aria-label="Descargar la app de Atenas" title="Descargar la app">⬇</a>
+   aria-label="Descargar la app de Atenas" title="Descargar la app"><img src="../iconos/descargar.png" alt="" width="34" height="34"></a>
 <div class="hoja">
 
   <div class="cinta">
@@ -690,7 +691,7 @@ a { color: var(--acento); }
   <footer class="pie">
     <span class="flor" aria-hidden="true">❦</span>
     <p>ATENAS · Nº 0 · sábado, 12 de diciembre de 2026</p>
-    <p>Compuesto y publicado el 12/12/2026 18:57 · Todas las historias enlazan a su fuente original</p>
+    <p>Compuesto y publicado el 12/12/2026 19:00 · Todas las historias enlazan a su fuente original</p>
     <p>Retícula, columnas y consultas de contenedor según Modern Web Guidance</p>
   </footer>
 
