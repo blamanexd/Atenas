@@ -35,6 +35,8 @@ guarda en el dispositivo es el tamaño de letra elegido.
                                 git push (rama edicion)  →  GitHub Pages  →  lectores
 ```
 
+0. **`semanario/sincronizar.py`** recupera del sitio las ediciones anteriores que
+   falten en la copia local, para que al publicar la nueva no se pierdan las viejas.
 1. **`semanario/recolectar.py`** visita diez fuentes (TechCrunch, The Verge, Ars Technica,
    Nature, etc.) y guarda los titulares del día en `semanario/datos/bruto.json`.
    Antes descarta lo que ya salió en las últimas ediciones: una noticia no se repite.

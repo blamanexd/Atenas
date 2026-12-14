@@ -4,10 +4,13 @@ name: Publicar Atenas
 on:
   schedule:
     - cron: '0 12 * * *'
-    # Red de seguridad: GitHub puede saltarse una ejecución programada sin
-    # avisar. A las 12:30 UTC (7:30 AM Colombia) se reintenta, y el candado
-    # del primer paso no publica nada si la edición de hoy ya existe.
-    - cron: '30 12 * * *'
+    # Varios intentos: GitHub puede saltarse o retrasar una ejecución
+    # programada sin avisar. El candado del primer paso evita que se
+    # publiquen ediciones duplicadas: solo el primer intento que llegue
+    # con la edición pendiente hace el trabajo.
+    - cron: '0 13 * * *'
+    - cron: '0 14 * * *'
+    - cron: '0 15 * * *'
   workflow_dispatch:
     inputs:
       forzar:
@@ -49,6 +52,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: 'Paso 0.5 · Recuperar el archivo de ediciones del sitio'
+        if: steps.hoy.outputs.existe != 'true'
+        run: python semanario/sincronizar.py
 
       - name: 'Paso 1 · Recolectar titulares de las 10 fuentes'
         if: steps.hoy.outputs.existe != 'true'
