@@ -1,0 +1,161 @@
+{
+  "titulo": "ATENAS",
+  "bajada": "La ciudad de la sabiduría",
+  "numero": "353",
+  "destacados": [
+    {
+      "titulo": "Anthropic supera los dos billones de valor",
+      "resumen": "La valoración de Anthropic ha rebasado el umbral de los dos billones de dólares tras una fuerte subida en bolsa. Esta cifra la sitúa en un selecto grupo de empresas tecnológicas que han alcanzado dicha capitalización de mercado.",
+      "por_que": "Para el analista de datos, refleja la vertiginosa revalorización de los gigantes de la IA generativa en los mercados públicos.",
+      "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "fuente": "MarketWatch",
+      "fecha": "18/12/2026",
+      "imagen": "https://images.mktw.net/im-49241169"
+    },
+    {
+      "titulo": "Líderes de ciberseguridad alarmados por los ataques de IA",
+      "resumen": "Los responsables de seguridad informática se muestran profundamente preocupados ante un incremento masivo en ciberataques impulsados por inteligencia artificial. Algunos expertos advierten que las defensas actuales podrían ser insuficientes frente a la sofisticación de las amenazas.",
+      "por_que": "Evidencia cómo el aumento del riesgo digital obliga a repriorizar presupuestos corporativos hacia soluciones defensivas automatizadas.",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "fuente": "TechCrunch",
+      "fecha": "19/12/2026",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819"
+    }
+  ],
+  "secciones": [
+    {
+      "nombre": "Tecnología e IA",
+      "icono": "🤖",
+      "noticias": [
+        {
+          "titulo": "Anthropic quiere frenar el desarrollo de IA",
+          "resumen": "Mientras Wall Street proyecta ingresos multimillonarios, la propia empresa, investigadores de seguridad y legisladores abogan por establecer restricciones en el ritmo de desarrollo de modelos cada vez más potentes.",
+          "por_que": "Muestra la tensión estructural entre las exigencias financieras de crecimiento y la gestión prudente del riesgo tecnológico.",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "fuente": "TechCrunch",
+          "fecha": "18/12/2026",
+          "imagen": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+        },
+        {
+          "titulo": "OpenAI integra chat de vídeo en vivo en ChatGPT",
+          "resumen": "La plataforma ahora permite a los usuarios mostrar su entorno mediante la cámara del teléfono para obtener respuestas basadas en lo que la IA está viendo en tiempo real. Esta actualización amplía las capacidades multimodales del asistente.",
+          "por_que": "Ilumina la carrera por reducir la latencia en interfaces visuales interactivas impulsadas por modelos de visión artificial.",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "fuente": "TechCrunch",
+          "fecha": "18/12/2026",
+          "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+        },
+        {
+          "titulo": "Software de salud crítico offline por incidente de seguridad",
+          "resumen": "AdvancedMD suspendió el funcionamiento de sus sistemas de software médico, utilizado por miles de proveedores, debido a un problema de seguridad. La interrupción afectó historiales de pacientes y la programación de citas.",
+          "por_que": "Demuestra el impacto operativo crítico de las vulnerabilidades informáticas en sectores esenciales como la sanidad.",
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "fuente": "TechCrunch",
+          "fecha": "18/12/2026",
+          "imagen": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "nombre": "Datos y analítica",
+      "icono": "📊",
+      "noticias": [
+        {
+          "titulo": "Los bots superan a los humanos en el tráfico de internet",
+          "resumen": "Un análisis anual de Cloudflare confirma que el volumen de tráfico automatizado generado por bots ha superado por primera vez al de los usuarios humanos. El estudio refleja un ecosistema digital cada vez más poblado por agentes automáticos.",
+          "por_que": "Aporta métricas indispensables para recalibrar las métricas de audiencia y seguridad en la analítica web corporativa.",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "fuente": "MIT Technology Review",
+          "fecha": "16/12/2026",
+          "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600"
+        },
+        {
+          "titulo": "Replanteando la infraestructura empresarial para la IA",
+          "resumen": "Los líderes de tecnologías de la información están reevaluando la estrategia de la nube adoptada durante la última década. Muchos buscan mantener los sistemas críticos más cerca de casa debido a las nuevas exigencias de procesamiento.",
+          "por_que": "Señala un cambio en la asignación de presupuestos de infraestructura hacia arquitecturas híbridas o locales.",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "fuente": "MIT Technology Review",
+          "fecha": "16/12/2026",
+          "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840"
+        },
+        {
+          "titulo": "Flipping the script on longevity narratives in media",
+          "resumen": "Nuevas iniciativas culturales y científicas buscan replantear la narrativa en torno a la búsqueda de la longevidad en los medios de comunicación. Se pretende superar el estereotipo del buscador de juventud como antagonista.",
+          "por_que": "Permite analizar los cambios en la percepción social y los flujos de inversión hacia tecnologías de extensión de la vida.",
+          "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+          "fuente": "MIT Technology Review",
+          "fecha": "17/12/2026",
+          "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "nombre": "Ciencia",
+      "icono": "🔬",
+      "noticias": [
+        {
+          "titulo": "Nanotecnología para reciclar cemento endurecido",
+          "resumen": "Investigadores han desarrollado un método para regenerar cemento ya utilizado mediante pulsos térmicos eléctricos en pocos segundos. El proceso busca mitigar las altas emisiones de CO₂ asociadas a la fabricación tradicional.",
+          "por_que": "Representa un avance clave para la sostenibilidad industrial y la reducción de la huella de carbono en la construcción.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "18/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/plant-animal-ocean-microbe.webp"
+        },
+        {
+          "titulo": "Una IA detecta signos tempranos de Alzheimer por la voz",
+          "resumen": "Científicos avanzan en una herramienta de cribado basada en inteligencia artificial capaz de identificar indicios de demencia analizando patrones de voz en menos de un minuto. El método detecta cambios cognitivos sutiles previos a los test convencionales.",
+          "por_que": "Ilustra el potencial de los biomarcadores vocales para transformar el diagnóstico clínico preventivo a gran escala.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "15/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp"
+        },
+        {
+          "titulo": "Sustancias en el semen de abeja combaten parásitos",
+          "resumen": "Investigadores han descubierto que las abejas macho producen ácidos protectores en su líquido seminal que ayudan a prevenir la propagación de parásitos mortales en las colmenas. Este hallazgo natural abre vías para proteger las poblaciones mundiales.",
+          "por_que": "Ofrece datos biológicos aplicables a la preservación de ecosistemas agrícolas amenazados por patógenos.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "17/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/honey-bee-close-up.webp"
+        }
+      ]
+    },
+    {
+      "nombre": "Mercados y finanzas",
+      "icono": "💰",
+      "noticias": [
+        {
+          "titulo": "La inflación impulsada por la IA exigirá tipos más altos",
+          "resumen": "El presidente de la Reserva Federal de Nueva York señaló que la alta demanda generada por la inteligencia artificial está impulsando los precios al alza. Esta presión inflacionaria probablemente requerirá tasas de interés más elevadas.",
+          "por_que": "Conecta directamente la inversión tecnológica masiva con la política monetaria y las previsiones macroeconómicas.",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "fuente": "CNBC",
+          "fecha": "18/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&amp;w=1920&amp;h=1080"
+        },
+        {
+          "titulo": "Micron realiza una apuesta de 100 mil millones en chips de IA",
+          "resumen": "La compañía impulsa una inversión masiva para fabricar chips de memoria avanzados destinados al auge de la infraestructura de inteligencia artificial. El proyecto busca revitalizar la región industrial del norte de Nueva York.",
+          "por_que": "Ilustra el gasto de capital físico requerido para sostener la cadena de suministro de hardware especializado.",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+          "fuente": "CNBC",
+          "fecha": "18/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080"
+        },
+        {
+          "titulo": "Las aerolíneas apuestan por los viajes prémium para asegurar beneficios",
+          "resumen": "Grandes compañías aéreas informan que los asientos de alta gama y los servicios exclusivos se han convertido en el motor principal de rentabilidad futura. La estrategia busca compensar la volatilidad en las cabinas de clase económica.",
+          "por_que": "Permite analizar los patrones de consumo diferenciados y la salud financiera del sector de servicios de alta gama.",
+          "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "fuente": "CNBC",
+          "fecha": "18/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&amp;w=1920&amp;h=1080"
+        }
+      ]
+    }
+  ],
+  "cierre": "La jornada deja patente que el vertiginoso crecimiento financiero de la inteligencia artificial choca frontalmente con crecientes desafíos regulatorios y de ciberseguridad. Para los analistas, gestionar el riesgo sistémico será tan prioritario como capturar el valor económico en juego.",
+  "fecha": "2026-12-19"
+}
