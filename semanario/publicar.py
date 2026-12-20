@@ -17,7 +17,7 @@ import os
 import re
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 PROYECTO = os.path.dirname(BASE)
@@ -267,7 +267,9 @@ def main():
         "SECCIONES": secciones_html,
         "RAIL": rail,
         "CIERRE": cierre,
-        "GENERADO": datetime.now().strftime("%d/%m/%Y %H:%M"),
+        # GitHub corre en UTC (12:00 UTC = 7:00 AM en Colombia). Mostrar la
+        # hora de Medellín evita que la edición parezca publicada "en el futuro".
+        "GENERADO": datetime.now(timezone(timedelta(hours=-5))).strftime("%d/%m/%Y %H:%M"),
         "TOTAL": str(len(todas)),
     }
     for clave, valor in reemplazos.items():
@@ -299,18 +301,35 @@ def publicar_indices(fecha_txt):
     with open(os.path.join(SALIDA_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(indice)
 
+    # El celular puede tener guardada la portada de ayer en su caché. En vez
+    # de un refresco fijo, se calcula la fecha de hoy (Colombia, UTC-5) y se
+    # comprueba si esa edición ya existe; el suficiente "?v=" fuerza una
+    # descarga nueva incluso si el teléfono tenía la página guardada.
     raiz = ('<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
-            '<meta http-equiv="refresh" content="0; url=resumenes/%s.html">'
             '<title>Atenas</title>'
             '<link rel="icon" href="favicon.ico" sizes="any">'
             '<link rel="icon" type="image/png" href="iconos/atenas-192.png" sizes="192x192">'
             '<link rel="apple-touch-icon" href="iconos/atenas-180.png">'
             '<link rel="manifest" href="manifest.json">'
-            '<meta name="theme-color" content="#241a12"></head>'
+            '<meta name="theme-color" content="#241a12">'
+            '<script>'
+            '(function(){'
+            'var hoy=new Date(Date.now()-5*3600000).toISOString().slice(0,10);'
+            'var fijo="%s";'
+            'var destino=hoy;'
+            'var sello=Date.now();'
+            'fetch("resumenes/"+hoy+".html?t="+sello,{method:"HEAD"})'
+            '.then(function(r){if(!r.ok)destino=fijo;})'
+            '.catch(function(){destino=fijo;})'
+            '.then(function(){'
+            'location.replace("resumenes/"+destino+".html?v="+sello);'
+            '});'
+            '})();'
+            '</script></head>'
             '<body style="font-family:Georgia,serif;background:#f3e9d2;'
             'color:#241a12;display:grid;place-items:center;min-height:100vh;'
             'text-align:center">'
-            '<p>Abriendo la última edición…<br><a href="resumenes/%s.html">'
+            '<p>Abriendo la edición de hoy…<br><a href="resumenes/%s.html">'
             '%s</a><br><a href="resumenes/index.html">Ediciones anteriores</a>'
             '</p></body></html>') % (ediciones[0], ediciones[0], ediciones[0])
     with open(os.path.join(PROYECTO, "index.html"), "w", encoding="utf-8") as f:
