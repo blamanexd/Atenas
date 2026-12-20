@@ -11,6 +11,7 @@ import android.webkit.WebViewClient;
 /** Atenas: abre la edicion del dia en una ventana limpia, sin barras del navegador. */
 public class MainActivity extends Activity {
     private WebView web;
+    private boolean primerInicio = true;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,6 +23,8 @@ public class MainActivity extends Activity {
         s.setDomStorageEnabled(true);          // recuerda el tamano de letra elegido
         s.setLoadWithOverviewMode(true);
         s.setUseWideViewPort(true);
+        // Sin caché: si el celular guardó la portada de ayer, no la muestra hoy.
+        s.setCacheMode(WebSettings.LOAD_NO_CACHE);
         // Endurecimiento: la app solo habla con el sitio HTTPS de Atenas.
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
@@ -32,6 +35,16 @@ public class MainActivity extends Activity {
         }
         web.setWebViewClient(new WebViewClient());
         web.loadUrl("https://blamanexd.github.io/Atenas/");
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // Al volver de segundo plano, recarga para traer la edición del día.
+        if (web != null && !primerInicio) {
+            web.reload();
+        }
+        primerInicio = false;
     }
 
     @Override
