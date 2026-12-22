@@ -469,13 +469,13 @@ a { color: var(--acento); }
   padding: 26px 0; border-bottom: 3px double var(--tinta);
 }
 .noticia { container-type: inline-size; }
-.noticia h3 { margin: 6px 0 8px; line-height: 1.18; font-size: 1.25rem; font-weight: 700; }
+.noticia h3 { margin: 6px 0 8px; line-height: 1.15; font-size: 1.25rem; font-weight: 700; text-wrap: balance; }
 .noticia h3 a { color: inherit; text-decoration: none; }
 .noticia h3 a:hover { color: var(--acento); text-decoration: underline; text-underline-offset: 3px; }
 .resumen { margin: 0 0 8px; font-size: 0.96875rem; text-align: justify; hyphens: auto; }
 .destacada h3 {
   font-size: clamp(1.75rem, 4vw, 2.875rem); font-weight: 900;
-  letter-spacing: -.5px; margin-top: 10px;
+  letter-spacing: -.5px; margin-top: 10px; line-height: 1.08; text-wrap: balance;
 }
 .destacada .resumen::first-letter {
   font-family: "Old English Text MT", Georgia, serif;

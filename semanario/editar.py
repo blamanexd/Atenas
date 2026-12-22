@@ -416,9 +416,10 @@ Cada noticia: {"titulo", "resumen", "por_que", "url", "fuente", "fecha", "imagen
 REGLAS:
 1. SOLO usa los titulares y enlaces de abajo. PROHIBIDO inventar noticias, URLs o imágenes.
 2. Copia "url", "fuente", "fecha" e "imagen" EXACTAMENTE como vienen en la lista.
-3. Redacta SIEMPRE en español: títulos atractivos de máximo 15 palabras, resumen de 2 o 3
-   frases, y "por_que" con UNA frase de contexto para un analista de datos (por qué importa).
-   Aunque la fuente esté en inglés, tú escribes en español.
+3. Redacta SIEMPRE en español: títulos cortos y directos de máximo 12 palabras, sin punto
+   final y sin fórmulas repetidas; resumen de 2 o 3 frases, y "por_que" con UNA frase de
+   contexto para un analista de datos (por qué importa). Aunque la fuente esté en inglés,
+   tú escribes en español.
 4. Selecciona lo más importante y descarta promociones, cupones y noticias triviales.
 5. Los destacados son las 2 noticias más importantes (la primera es la principal).
 6. Si una sección no tiene material útil, déjala con menos noticias; si no hay nada, elimínala.
