@@ -109,6 +109,13 @@ def pedir_a_ia(clave, prompt, fecha_txt):
     errores = []
     for modelo in candidatos_modelo(clave)[:8]:
         cuerpo = json.dumps({
+            "systemInstruction": {
+                "parts": [{"text": (
+                    "Eres el editor de un periódico en español llamado ATENAS. "
+                    "Escribe SIEMPRE en español. Nunca respondas en inglés. "
+                    "Si las fuentes están en inglés, traduce y redacta en español natural."
+                )}]
+            },
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
                 "temperature": 0.4,
@@ -138,6 +145,70 @@ def pedir_a_ia(clave, prompt, fecha_txt):
             errores.append("%s -> %s" % (modelo, e))
             print("  !! fallo con %s: %s" % (modelo, e))
     raise RuntimeError("Ningun modelo respondio: %s" % " | ".join(errores))
+
+
+def parece_ingles(texto):
+    """Heurística simple: ¿el texto parece estar mayormente en inglés?"""
+    palabras = (" " + " ".join(str(texto or "").lower().split()) + " ")
+    marcas = [" the ", " and ", " with ", " from ", " that ", " this ", " your ",
+              " has ", " have ", " will ", " its ", " into ", " after ", " over ",
+              " new ", " says ", " how ", " why ", " what ", " could ", " may ",
+              " for ", " but ", " not ", " are ", " was ", " were ", " been ",
+              " their ", " our ", " more ", " than ", " can ", " also ", " using "]
+    golpes = sum(1 for m in marcas if m in palabras)
+    letras = len([c for c in palabras if c.isalpha()])
+    # Inglés típico: varias palabras funcionales inglesas en un texto con contenido.
+    return golpes >= 2 and letras > 30
+
+
+def texto_edicion(ed):
+    partes = [ed.get("cierre", "")]
+    for n in (ed.get("destacados") or []):
+        partes += [n.get("titulo", ""), n.get("resumen", ""), n.get("por_que", "")]
+    for s in (ed.get("secciones") or []):
+        for n in (s.get("noticias") or []):
+            partes += [n.get("titulo", ""), n.get("resumen", ""), n.get("por_que", "")]
+    return " ".join(partes)
+
+
+def edicion_en_ingles(ed):
+    """True si la edición salió mayormente en inglés."""
+    texto = texto_edicion(ed)
+    # Muestra por noticia: si la mayoría de noticias suena a inglés, es inglés.
+    total = 0
+    en = 0
+    for n in (ed.get("destacados") or []):
+        total += 1
+        if parece_ingles(" ".join([n.get("titulo", ""), n.get("resumen", "")])):
+            en += 1
+    for s in (ed.get("secciones") or []):
+        for n in (s.get("noticias") or []):
+            total += 1
+            if parece_ingles(" ".join([n.get("titulo", ""), n.get("resumen", "")])):
+                en += 1
+    return total > 0 and (en >= max(3, total // 2) or parece_ingles(texto))
+
+
+def forzar_espanol(clave, ed, fecha_txt):
+    """Si la IA respondió en inglés, pide una traducción fiel al español."""
+    prompt = (
+        "El siguiente JSON es una edición de periódico pero está en INGLÉS. "
+        "Devuélvelo con EXACTAMENTE la misma estructura y los mismos valores de "
+        "url, fuente, fecha e imagen (cópialos sin tocar). "
+        "Traduce y redacta en ESPAÑOL natural: titulo, resumen, por_que y cierre. "
+        "No inventes datos. Responde SOLO el JSON.\n\n"
+        + json.dumps(ed, ensure_ascii=False)
+    )
+    try:
+        corregida, modelo = pedir_a_ia(clave, prompt, fecha_txt)
+        corregida = validar(corregida)
+        if not edicion_en_ingles(corregida):
+            print("  -> edición traducida al español con %s" % modelo)
+            return corregida
+        print("  !! la traducción siguió en inglés con %s" % modelo)
+    except Exception as e:
+        print("  !! no se pudo traducir al español: %s" % e)
+    return ed
 
 
 def validar(ed):
@@ -281,8 +352,16 @@ def main():
 
     if not ed:
         ed = respaldo_automatico(items, hoy)
-
-    ed = validar(ed)
+        ed = validar(ed)
+        # Sin redacción la IA copió titulares en inglés: intentar traducirlos.
+        if clave and edicion_en_ingles(ed):
+            print("  !! respaldo en inglés: intentando traducir al español")
+            ed = forzar_espanol(clave, ed, hoy)
+    else:
+        ed = validar(ed)
+        if clave and edicion_en_ingles(ed):
+            print("  !! la IA respondió en inglés: pidiendo versión en español")
+            ed = forzar_espanol(clave, ed, hoy)
     ed["fecha"] = hoy
     ed["numero"] = numero
     ed["titulo"] = PLANTILLA_SALIDA["titulo"]       # el nombre no lo decide la IA
