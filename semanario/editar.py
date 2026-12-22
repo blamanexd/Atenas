@@ -309,9 +309,14 @@ def construir_prompt(items, hoy, numero, recientes=None):
 YA PUBLICADO EN EDICIONES ANTERIORES (PROHIBIDO repetir):
 %s
 """ % lineas
-    return """Eres el editor de "ATENAS", un periodico digital personal en español.
+    return """Eres el editor de "ATENAS", un periodico digital personal en ESPAÑOL.
 Referencia: Atenas, la ciudad de la sabiduría. El lema fijo es "La ciudad de la sabiduría".
 Prepara la edición del día %s (edición nº %s).
+
+IDIOMA OBLIGATORIO: TODO el texto que redactes (titulos, resumen, por_que y cierre)
+DEBE estar en español. Nunca escribas en inglés ni copies titulares en inglés: tradúcelos
+y redáctalos en español natural. Solo se permiten en inglés nombres propios, siglas o
+nombres de productos.
 
 ESTRUCTURA EXACTA DE SALIDA (solo JSON, sin markdown, sin comentarios):
 {
@@ -325,15 +330,16 @@ ESTRUCTURA EXACTA DE SALIDA (solo JSON, sin markdown, sin comentarios):
     {"nombre": "Ciencia", "icono": "\U0001f52c", "noticias": [ <3 noticias> ]},
     {"nombre": "Mercados y finanzas", "icono": "\U0001f4b0", "noticias": [ <3 noticias> ]}
   ],
-  "cierre": "<1 o 2 frases con tu lectura como analista>"
+  "cierre": "<1 o 2 frases con tu lectura como analista, en español>"
 }
 Cada noticia: {"titulo", "resumen", "por_que", "url", "fuente", "fecha", "imagen"}
 
 REGLAS:
 1. SOLO usa los titulares y enlaces de abajo. PROHIBIDO inventar noticias, URLs o imágenes.
 2. Copia "url", "fuente", "fecha" e "imagen" EXACTAMENTE como vienen en la lista.
-3. Redacta en español: títulos atractivos de máximo 15 palabras, resumen de 2 o 3 frases,
-   y "por_que" con UNA frase de contexto para un analista de datos (por qué importa).
+3. Redacta SIEMPRE en español: títulos atractivos de máximo 15 palabras, resumen de 2 o 3
+   frases, y "por_que" con UNA frase de contexto para un analista de datos (por qué importa).
+   Aunque la fuente esté en inglés, tú escribes en español.
 4. Selecciona lo más importante y descarta promociones, cupones y noticias triviales.
 5. Los destacados son las 2 noticias más importantes (la primera es la principal).
 6. Si una sección no tiene material útil, déjala con menos noticias; si no hay nada, elimínala.
@@ -348,6 +354,8 @@ REGLAS:
     describe como pendiente o posible (ej.: no digas "revoluciona la producción a
     gran escala" si aún falta desarrollarla). El "por qué importa" debe nacer de
     lo que la fuente realmente dice.
+11. Si un titular de la lista "YA PUBLICADO" aparece en inglés, ignóralo como referencia
+    de idioma: tu edición siempre va en español.
 %s
 TITULARES DEL DÍA:
 %s
