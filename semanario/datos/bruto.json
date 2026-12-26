@@ -1,0 +1,2015 @@
+{
+  "generado": "26/12/2026 12:01",
+  "total": 205,
+  "con_imagen": 165,
+  "errores": [],
+  "recientes": [
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Un tribunal de Ámsterdam prohíbe las gafas inteligentes de Meta por riesgos de privacidad"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "El jeque del espionaje de EAU cede una participación en el banco criptográfico de la familia Trump"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Roblox pagará 75 millones de dólares para resolver una demanda sobre seguridad infantil en Texas"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Rabbit actualiza su dispositivo R1 con un nuevo sistema operativo centrado en agentes"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "La IA entra de lleno en los despachos de abogados para redactar documentos complejos"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Pequeños rastreadores revelan los patrones migratorios de los insectos en América"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "MIT publica los conjuntos de datos detrás de su investigación sobre muertes en la frontera"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Comparativa de seis librerías en Python para la obtención de respuestas estructuradas en LLMs"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Una breve conversación con inteligencia artificial modifica creencias falsas en un tercio de las personas"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "La dieta mediterránea mejorada reduce significativamente el riesgo de diabetes tipo 2"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "La UNESCO advierte que un tsunami en el Mediterráneo es casi inevitable"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "El mercado del cobre enfrenta un déficit de inversión minera de 332.000 millones de dólares"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Inversores experimentados apuestan por la ciberseguridad ante el auge de ataques impulsados por IA"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "La confianza económica de los votantes republicanos en Estados Unidos sufre un retroceso"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Sam Altman propone una nueva agencia federal para regular la seguridad de la IA"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "EE. UU. y China extienden su tregua comercial por seis meses"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Tesla entrega su primer Cybercab sin volante a un cliente privado"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Cloudflare reporta un aumento del 3.000% en respuestas a ciberataques"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "OpenAI reanuda las pruebas del modelo experimental EIM-1"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Investigadores analizan el impacto de la IA en la percepción de futuro"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Lanzan Nod, un asistente de código abierto con ordenador propio"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Gartner predice la cancelación de proyectos de agentes de IA"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Un estudio con adultos jóvenes vincula las estatinas con menor riesgo cardiovascular"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Descubren un inusual cáncer contagioso que se propaga entre peces"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Científicos transforman madera ordinaria en un supermaterial transparente"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Imperial Brands valora una OPA de Altria y Japan Tobacco"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "La inflación PCE subyacente en EE. UU. alcanza máximos de tres años"
+    },
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Venden una participación en la matriz de los Golden State Warriors por 11.000 millones"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "This astrophysicist’s techniques could reveal the very first stars"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "AI agents are asking questions about their consciousness"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "SpaceX recovered Starship and its booster together for the first time"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "The Download: The year’s worst tech and biology’s AI reckoning"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "The six worst technologies of 2026"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Boosting one protein helps the brain clear its own Alzheimer’s plaques"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Stanford scientists discover a surprising seafood that may reverse signs of aging"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it."
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "A look back at the European unicorns of 2026",
+      "enlace": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "fecha": "25/12/2026",
+      "resumen": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "2026 was the year AI pace-quitting became a thing",
+      "enlace": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "fecha": "25/12/2026",
+      "resumen": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "enlace": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "fecha": "24/12/2026",
+      "resumen": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "enlace": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "fecha": "24/12/2026",
+      "resumen": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Why tech made us feel insane this year",
+      "enlace": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "fecha": "24/12/2026",
+      "resumen": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Popular to-do app Things now works with ChatGPT and Claude",
+      "enlace": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "fecha": "24/12/2026",
+      "resumen": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "enlace": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "fecha": "24/12/2026",
+      "resumen": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "enlace": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "fecha": "23/12/2026",
+      "resumen": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "enlace": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "fecha": "23/12/2026",
+      "resumen": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "enlace": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "fecha": "23/12/2026",
+      "resumen": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "enlace": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "fecha": "22/12/2026",
+      "resumen": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2024/12/Image-1.jpg?resize=1200,700",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "enlace": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "fecha": "22/12/2026",
+      "resumen": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "enlace": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "fecha": "22/12/2026",
+      "resumen": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+      "imagen": "",
+      "fuente": "TechCrunch",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "enlace": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "fecha": "26/12/2026",
+      "resumen": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "enlace": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "fecha": "25/12/2026",
+      "resumen": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Jensen Huang and the dark side of the founder myth",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "fecha": "25/12/2026",
+      "resumen": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Volkswagen is the canary in China’s automotive coal mine",
+      "enlace": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "fecha": "25/12/2026",
+      "resumen": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "enlace": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "fecha": "24/12/2026",
+      "resumen": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "fecha": "24/12/2026",
+      "resumen": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "enlace": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "fecha": "24/12/2026",
+      "resumen": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The night sky is not your server farm",
+      "enlace": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "fecha": "24/12/2026",
+      "resumen": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "fuente": "The Verge",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+      "enlace": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+      "fecha": "26/12/2026",
+      "resumen": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+      "imagen": "https://media.wired.com/photos/6987b72673aa5764e1253930/master/pass/The%20Best%20Puffer%20Jackets%20to%20Survive%20the%20Cold.png",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+      "enlace": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+      "fecha": "26/12/2026",
+      "resumen": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+      "imagen": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "fecha": "26/12/2026",
+      "resumen": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "imagen": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Prediction Markets Are Ruining Reality TV",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+      "fecha": "26/12/2026",
+      "resumen": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+      "imagen": "https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "enlace": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "fecha": "26/12/2026",
+      "resumen": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "imagen": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "enlace": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "fecha": "26/12/2026",
+      "resumen": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+      "imagen": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+      "enlace": "https://www.wired.com/story/att-vs-tmobile/",
+      "fecha": "26/12/2026",
+      "resumen": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+      "imagen": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "You’ll Need to Update Your Phone More Often Now",
+      "enlace": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "fecha": "26/12/2026",
+      "resumen": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "imagen": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "enlace": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "fecha": "25/12/2026",
+      "resumen": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "imagen": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Element Roku TV Smart Projector Review: Simply Budget",
+      "enlace": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "fecha": "25/12/2026",
+      "resumen": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "imagen": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Folding Phones Finally Broke Through in 2026",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "fecha": "25/12/2026",
+      "resumen": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "imagen": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "fecha": "25/12/2026",
+      "resumen": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "imagen": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Everything to Look for When Buying a New Laptop Right Now",
+      "enlace": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "fecha": "25/12/2026",
+      "resumen": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "imagen": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "This Is What a Quantum Guitar Sounds Like",
+      "enlace": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "fecha": "25/12/2026",
+      "resumen": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "imagen": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "enlace": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+      "fecha": "24/12/2026",
+      "resumen": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+      "imagen": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+      "enlace": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+      "fecha": "24/12/2026",
+      "resumen": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+      "imagen": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "fecha": "24/12/2026",
+      "resumen": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "imagen": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "fecha": "24/12/2026",
+      "resumen": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "imagen": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+      "enlace": "https://www.wired.com/review/klh-audio-model-four/",
+      "fecha": "24/12/2026",
+      "resumen": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+      "imagen": "https://media.wired.com/photos/6b237468b2bcb76748c43b63/master/pass/Review-KLH-Audio-Model-Four-Speakers-112026-top-art-SOURCE-KLH.jpg.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "enlace": "https://www.wired.com/review/pebble-index-01/",
+      "fecha": "24/12/2026",
+      "resumen": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+      "imagen": "https://media.wired.com/photos/6b2a96d72a92a55da35eaacb/master/pass/DSC_0808.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "enlace": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "fecha": "24/12/2026",
+      "resumen": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+      "imagen": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/master/pass/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+      "enlace": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+      "fecha": "23/12/2026",
+      "resumen": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+      "imagen": "https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+      "enlace": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+      "fecha": "23/12/2026",
+      "resumen": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
+      "imagen": "https://media.wired.com/photos/6b286b4293af3ca41aa3c342/master/pass/Sceye%20ST1%20Lauch%206.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
+      "enlace": "https://www.wired.com/story/best-unlimited-phone-plans/",
+      "fecha": "23/12/2026",
+      "resumen": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
+      "imagen": "https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The Waymo Wars Are Just Beginning",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "fecha": "23/12/2026",
+      "resumen": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+      "imagen": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "fecha": "23/12/2026",
+      "resumen": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+      "imagen": "https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
+      "enlace": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
+      "fecha": "23/12/2026",
+      "resumen": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
+      "imagen": "https://media.wired.com/photos/6b29d45e25bcb3bf15035350/master/pass/Review--Bose-Lifestyle-Ultra-Speaker.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Best Dell Laptops and Monitors (2026)",
+      "enlace": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
+      "fecha": "23/12/2026",
+      "resumen": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
+      "imagen": "https://media.wired.com/photos/6b298d398cb604c47e6d621f/master/pass/dell%2027%20plus%204k%2002.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "enlace": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "fecha": "23/12/2026",
+      "resumen": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "imagen": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "enlace": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "fecha": "23/12/2026",
+      "resumen": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+      "imagen": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "enlace": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "fecha": "23/12/2026",
+      "resumen": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "imagen": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "enlace": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "fecha": "22/12/2026",
+      "resumen": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "imagen": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "enlace": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "fecha": "22/12/2026",
+      "resumen": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+      "imagen": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/master/pass/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "enlace": "https://www.wired.com/story/the-best-android-tablets/",
+      "fecha": "22/12/2026",
+      "resumen": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+      "imagen": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "I Don’t Have to Touch My Toilet, and Neither Should You",
+      "enlace": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
+      "fecha": "22/12/2026",
+      "resumen": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
+      "imagen": "https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+      "enlace": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+      "fecha": "22/12/2026",
+      "resumen": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+      "imagen": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "enlace": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+      "fecha": "22/12/2026",
+      "resumen": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
+      "imagen": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "fecha": "22/12/2026",
+      "resumen": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "imagen": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+      "fecha": "22/12/2026",
+      "resumen": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+      "imagen": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+      "enlace": "https://www.wired.com/review/amflow-tl-carbon/",
+      "fecha": "22/12/2026",
+      "resumen": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+      "imagen": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+      "enlace": "https://www.wired.com/story/best-multi-use-air-purifier/",
+      "fecha": "22/12/2026",
+      "resumen": "These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.",
+      "imagen": "https://media.wired.com/photos/6b23739606c99330fb15d499/master/pass/The-Best-Multiuse-Air-Purifiers-Do-More-Than-Just-Clean-the-Room.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+      "enlace": "https://www.wired.com/review/pebble-time-2/",
+      "fecha": "22/12/2026",
+      "resumen": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
+      "imagen": "https://media.wired.com/photos/6b240bfd76ab80bf72084782/master/pass/DSC_0773.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "enlace": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "fecha": "21/12/2026",
+      "resumen": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "imagen": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "enlace": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "fecha": "21/12/2026",
+      "resumen": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "imagen": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "enlace": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "fecha": "21/12/2026",
+      "resumen": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "imagen": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "enlace": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+      "fecha": "21/12/2026",
+      "resumen": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+      "imagen": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "enlace": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "fecha": "21/12/2026",
+      "resumen": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "imagen": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
+      "enlace": "https://www.wired.com/story/best-smart-chess-boards/",
+      "fecha": "21/12/2026",
+      "resumen": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
+      "imagen": "https://media.wired.com/photos/6a29e83ec33929cf4244d286/master/pass/The-Best-Smart-Chess-Boards.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "What’s the Winter Solstice? Celebrations, Science, Livestream",
+      "enlace": "https://www.wired.com/story/winter-solstice/",
+      "fecha": "21/12/2026",
+      "resumen": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
+      "imagen": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+      "fecha": "21/12/2026",
+      "resumen": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
+      "imagen": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg",
+      "fuente": "Wired",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
+      "enlace": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
+      "fecha": "26/12/2026",
+      "resumen": "No, no nos hemos equivocado: los Pixel no tienen anuncios integrados en el SO que les pone Google, ni bloatware de terceros como ocurre con otros Android . Tampoco ves banners en sus ajustes o en apps del sistema: aquí lo que encontrarás y pueden molestar son avisos promocionales y sugerencias propias de los de Mountain View. Son alertas más parecidas a la notificación de una tienda, véase Play St",
+      "imagen": "https://i.blogs.es/219a84/google-pixel-11/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+      "enlace": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+      "fecha": "26/12/2026",
+      "resumen": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\", escribió la directiva. \"Estamos viendo compañías obsesionadas con quitar personas de en medio para acabar pagando m",
+      "imagen": "https://i.blogs.es/bcd149/eva-ivars/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
+      "enlace": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
+      "fecha": "26/12/2026",
+      "resumen": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas innovaciones se acaben convirtiendo en empresas punteras. El informe Draghi de 2024 es una losa: casi el 30% de los unicornios made in Europa nacidos entre 2008 y 2021 movieron su actividad fuera del viejo ",
+      "imagen": "https://i.blogs.es/3acf37/captura-de-pantalla-2026-12-22-a-las-8.23.00/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
+      "enlace": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
+      "fecha": "26/12/2026",
+      "resumen": "Hace más o menos un año, Windows Server añadió la compatibilidad nativa con las operaciones de entrada y salida NVME. Eso es exactamente 14 años después de esta tecnología se lanzara. ¿El resultado? Se redujo el uso de CPU hasta un 47% y mejoró el rendimiento de lectura aleatoria hasta un 78%. De hecho, en ese momento algunos usuarios descubrieron cómo llevarlo a las versiones de Windows para uso ",
+      "imagen": "https://i.blogs.es/5bd5a4/nvme-drive/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+      "enlace": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+      "fecha": "26/12/2026",
+      "resumen": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el aviso a clientes en España, la brecha está confirmada desde el 17) relativo al sistema de reseñas de su proveedor Yotpo e Iberia ha avisado a algunos clientes de un acceso no autoriz",
+      "imagen": "https://i.blogs.es/7945e7/eric-prouzet-nthnc5-z334-unsplash/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Casi todos los PC de los 90 tenían un botón \"Turbo\". Su función original era hacerlos más lentos",
+      "enlace": "https://www.xataka.com/historia-tecnologica/casi-todos-pc-90-tenian-boton-turbo-su-funcion-original-era-hacerlos-lentos",
+      "fecha": "26/12/2026",
+      "resumen": "Si tienes más de 35 años, posiblemente recuerdes que la mayoría de los PC antiguos tenían un botón llamado ' Turbo '. Este adicional, situado generalmente en la parte frontal de la torre del ordenador, no era un detalle simplemente estético o un recurso de marketing, aunque sí tenía cierta porción de esto último. En la actualidad, salvo algunas excepciones por parte de Intel y sus CPU Alder Lake ,",
+      "imagen": "https://i.blogs.es/ddcfc1/boton-turbo-lento/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
+      "enlace": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
+      "fecha": "25/12/2026",
+      "resumen": "Cada vez somos padres y madres más tarde . Y eso si llegamos a serlo algún día, claro. El fenómeno está requeteestudiado y afecta a países de todo el globo, desde la lejana Corea del Sur o Japón a buena parte de Europa o Estados Unidos . Sin embargo, los estudios que analizan la edad a la que hombres y mujeres tienen su primer retoño suelen pasar por alto otra cuestión: ¿Cómo afecta a la abuelidad",
+      "imagen": "https://i.blogs.es/90d82b/ekaterina-shakharova-l4nwl3195u0-unsplash/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
+      "enlace": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago",
+      "fecha": "25/12/2026",
+      "resumen": "Hubo un tiempo en el que los videoclubs se encontraban entre los lugares más visitados de cualquier ciudad o pueblo. Ya no es solamente que para muchos fuesen el único lugar en el que podían conseguir las películas que no podían ver en el cine, es que incluso llegaban a convertirse en un sitio de reunión para todos los amantes del séptimo arte. Sin embargo, esa época hace mucho que quedó atrás y l",
+      "imagen": "https://i.blogs.es/830ef8/img/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
+      "enlace": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
+      "fecha": "25/12/2026",
+      "resumen": "Desde 1942, La Crisálida vende botones, hilos, agujas y todo tipo de artículos de mercería en A Coruña. Esta tienda centenaria tiene hoy un escaparate que va mucho más allá de las calles de Galicia : más de 818.000 personas siguen sus vídeos en redes sociales , donde su propietario, Ramón Santos, muestra el día a día del negocio con un estilo cercano, espontáneo y “poco producido”. Lo que empezó c",
+      "imagen": "https://i.blogs.es/518a21/photo-1755857390534-51328c2ff92f/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
+      "enlace": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
+      "fecha": "25/12/2026",
+      "resumen": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos como el cansancio, el dolor de cabeza o la sed. Sin embargo, hay un síndrome realmente interesante que aparece en estas fechas tan señaladas y que se llama 'síndrome del corazón festivo'. Y no es que el corazón comience a bailar al ritmo de ",
+      "imagen": "https://i.blogs.es/06b156/corazonn/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
+      "enlace": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
+      "fecha": "25/12/2026",
+      "resumen": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE . La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las medidas de seguridad razonables\" y que, además, había avisado tarde. El castigo fue un apercibimiento, es decir, un toque de atención por escrito. En 2024 le tocó a France Travail, que viene a ser el SEPE f",
+      "imagen": "https://i.blogs.es/fa23ed/pexels-sora-shimazaki-5926389/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
+      "enlace": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+      "fecha": "25/12/2026",
+      "resumen": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti... de ellos. Fue Dario Amodei , CEO de Anthropic, quien, en un ensayo titulado ‘We must pace the frontier’, llamó a ralentizar el desarrollo de nuevos modelos ante el riesgo de perder el control de su propia tecnología. Dos de sus rivales, sus homólogos en OpenAI, Sam Altman, y xAI, Elo",
+      "imagen": "https://i.blogs.es/47ee4e/photo-1655635643617-72e0b62b9278/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Discord y Xbox están rehaciendo sus apps con el mismo lenguaje. En plena crisis de RAM, es una noticia fabulosa",
+      "enlace": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
+      "fecha": "25/12/2026",
+      "resumen": "La app de Xbox para PC tarda, según Xbox, 10,7 segundos en llegar a la pantalla de inicio en una ROG Ally X20 . Con el rediseño de noviembre, la espera baja a 4,6 segundos y, con la versión que acaban de reescribir en Rust, a 1,7. Esta nueva versión llega apenas unos días después de que Discord desplegase una versión de su app rehecha desde cero con el mismo lenguaje de programación. Un lenguaje d",
+      "imagen": "https://i.blogs.es/3c7bc9/rust/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Temo convertirme en el padre que no deseo en Navidad",
+      "enlace": "https://www.xataka.com/opinion/temo-convertirme-padre-que-no-deseo-navidad",
+      "fecha": "25/12/2026",
+      "resumen": "\"Aberfan, ¿te suena Aberfan?\". Uno busca esa sonrisa, esos ojos iluminados, esa magia flotando en el salón la mañana del 6 de enero; pero lo que le acaba preguntando a su hijo de cinco años es si le suena un remoto pueblo galés que fue sepultado en 1966 por unos 40.000 metros cúbicos de escombros de las minas del valle. —Pues poco carbón te va a parecer comparado con el que te van a traer los Reye",
+      "imagen": "https://i.blogs.es/1a7475/xataka-opinion-padre-navidad-carbon/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "El ladrillo se ha convertido en el refugio de las grandes fortunas. Y eso ha disparado la inversión inmobiliaria a cifras récord",
+      "enlace": "https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones",
+      "fecha": "25/12/2026",
+      "resumen": "Al repasar las inversiones inmobiliarias registradas en España entre enero y septiembre, la consultora CBRE se ha encontrado con una sorpresa: ese enorme flujo de activos supera ya los 16.300 millones de euros . No solo supone un 25% más que durante el mismo período de 2025, según los cálculos de la firma, también marca un nuevo “máximo histórico”. Son datos reveladores, aunque sorprenden menos cu",
+      "imagen": "https://i.blogs.es/c89f5f/c-dustin-91aqt9p4mo8-unsplash/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Los oftalmólogos coinciden: “Las lesiones oculares por corcho de champán son poco comunes, pero pueden ser devastadores cuando ocurren”",
+      "enlace": "https://www.xataka.com/medicina-y-salud/oftalmologos-coinciden-lesiones-oculares-corcho-champan-poco-comunes-pueden-ser-devastadores-cuando-ocurren",
+      "fecha": "25/12/2026",
+      "resumen": "La Navidad es una de las fechas del año en las que más botellas de champán abrimos. Esto implica el temido momento de quitar el corcho. Hay quien lo hace con miedo y muchísimo cuidado, pero también quien casi se lo toma a broma y deja que el tapón salga volando a toda velocidad. Generalmente no pasa nada. Sin embargo, si el corcho impacta en el ojo de alguien las consecuencias pueden ser graves. R",
+      "imagen": "https://i.blogs.es/dda108/abrir-champan/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "En 1882 la electricidad necesitaba demostrar que era segura. Así que en EEUU alguien se inventó el árbol de Navidad luminoso",
+      "enlace": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
+      "fecha": "25/12/2026",
+      "resumen": "A estas alturas del año es probable que tengas en el salón, el balcón o quizás el jardín un bonito árbol iluminado con luces de colores. Y seguramente sea así porque llevas toda tu vida haciendo lo mismo: llega diciembre y toca sacar el abeto artificial de la caja, desempolvarlo y decorarlo con bolas, espumillón y guirnaldas de luces. Pero... ¿Por qué? Sabemos que los árboles de Navidad enraízan e",
+      "imagen": "https://i.blogs.es/38f330/mike-cox-3uqybrpwpso-unsplash/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "En 2009, un centén segoviano se vendió por 800.000 euros. Ahora es la moneda más cara de toda Europa",
+      "enlace": "https://www.xataka.com/magnet/2009-centen-segoviano-se-vendio-800-000-euros-ahora-moneda-cara-toda-europa",
+      "fecha": "25/12/2026",
+      "resumen": "Monedas, billetes, medallas... la numismática es para los coleccionistas una aventura que nunca se termina. Pero de entre todas las opciones que ofrece esta categoría de coleccionismo las primeras son las preferidas de los expertos. Con el pago en tarjeta (o incluso con el móvil), las monedas ya apenas se usan , pero hace décadas eran el método de pago más común en nuestro país. Sobre todo antes d",
+      "imagen": "https://i.blogs.es/56ef05/moneda-heraldica-dorada-sobre-gris/1024_2000.png",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
+      "enlace": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
+      "fecha": "24/12/2026",
+      "resumen": "Lo veo siempre que me desplazo en transporte público o estoy en una gran zona comercial: cuando me meto en un ascensor con otros desconocidos, alguien pulsa el botón para cerrar las puertas con la intención de así partir hacia la planta a la que queremos ir más pronto. Y resulta que, en muchos ascensores de Estados Unidos, ese botón no hace absolutamente nada desde hace más de treinta años. En eso",
+      "imagen": "https://i.blogs.es/d0125e/photo-1585293878107-569e3ebdab53/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "La invención del panettone: la obsesión de España por el dulce italiano ya le pisa los talones al tradicional roscón",
+      "enlace": "https://www.xataka.com/magnet/invencion-panettone-obsesion-espana-dulce-italiano-le-pisa-talones-al-tradicional-roscon",
+      "fecha": "24/12/2026",
+      "resumen": "En la última década, el panetone ha inundado el mercado español, provocando una guerra entre los fabricantes italianos y cambiando sustancialmente algunos de los hábitos más asentados de la Navidad española. La pregunta es... ¿por qué? Y hay parte de la explicación que es consustancial a las modas culinarias, claro. Fiebres que vienen y van sin una explicación más sólida que la volubilidad del púb",
+      "imagen": "https://i.blogs.es/70f66d/photo-1577997292450-3d6823b0d934/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Aparta, Rudolph, que llegan los ciervos que brillan de verdad",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/aparta-rudolph-que-llegan-ciervos-que-brillan-verdad",
+      "fecha": "24/12/2026",
+      "resumen": "¡Piensa en renos brillantes! Lo más probable es que te haya venido a la mente Rudolph, el reno de Papá Noel cuya nariz roja brilla sin parar. Pero Rudolph es un reno mágico. Cuando eres un animal con magia, brillar es lo más normal del mundo. Por eso, es aún más fascinante que existan ciervos totalmente normales que también brillan en la oscuridad. La única diferencia es que en su caso no les bril",
+      "imagen": "https://i.blogs.es/422b33/ciervo-de-cola-blanca/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Buscaban un caza perdido en 1962 y encontraron una goleta intacta que se hundió en 1880 con 2.000 barriles de pólvora",
+      "enlace": "https://www.xataka.com/magnet/buscaban-caza-perdido-1962-encontraron-goleta-intacta-que-se-hundio-1880-2-000-barriles-polvora",
+      "fecha": "24/12/2026",
+      "resumen": "El 1 de agosto de 1880, un fuerte temporal mandó al fondo del lago Superior, en la frontera entre Estados Unidos y Canadá, una pequeña goleta de 15 metros de eslora llamada Tom Boy. La buena noticia es que todos sus ocupantes salvaron la vida. La mala noticia es que toda la mercancía que llevaba, unos 2.000 barriles de pólvora negra, y también la embarcación, desaparecieron. Casi siglo y medio des",
+      "imagen": "https://i.blogs.es/194e9c/naufragio-sumergido-en-aguas-profundas/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+      "enlace": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+      "fecha": "24/12/2026",
+      "resumen": "Varios países habían rondado la idea, pero ha sido Países Bajos quien le ha puesto el cascabel al gato: un tribunal de Ámsterdam ha prohibido de forma cautelar a Meta comercializar sus gafas inteligentes con efecto inmediato, lo que atañe tanto a sus modelos propios como a los desarrollados con Ray-Ban y Oakley. Y no acaba aquí la cosa: en un segundo fallo , a instancias de la asociación de consum",
+      "imagen": "https://i.blogs.es/bf5368/gafas/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "La psicología tiene claro por qué volvemos siempre a las mismas películas de Navidad y no es solo por la nostalgia",
+      "enlace": "https://www.xataka.com/investigacion/psicologia-tiene-claro-que-volvemos-siempre-a-mismas-peliculas-navidad-no-solo-nostalgia",
+      "fecha": "24/12/2026",
+      "resumen": "Cuando estamos en plena época navideña, es bastante común sentarse en el sofá y buscar esas películas que asociamos directamente con la Navidad, como puede ocurrir con Harry Potter, The Holidays, Love Actually, Solo en casa o El Grinch . Y la pregunta que nos podemos hacer es bastante clara: ¿por qué volvemos siempre a las mismas películas clásicas de esta época? Tres formas de entrar en el ritual",
+      "imagen": "https://i.blogs.es/ad34c8/ver-pelicula/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "SpaceX admite que frenó Starlink en Ucrania: supuestamente se estaban saltando las normas, pero Ucrania lo niega",
+      "enlace": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
+      "fecha": "24/12/2026",
+      "resumen": "El 23 de diciembre, SpaceX reconoció que en octubre limitó la velocidad de Starlink en Ucrania, después de comprobar que estaban conectándose a su red con drones . Según la compañía de Elon Musk, el contrato con la Fuerza Aérea de Estados Unidos, que fue la que solicitó las conexiones para Ucrania, era para uso desde tierra y mar, no desde el aire. Por su lado, los funcionarios ucranianos han lame",
+      "imagen": "https://i.blogs.es/adbdd7/guerra-de-ucrania/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Xiaomi 18 Pro Max, análisis: un telefonazo que se gana las miradas por detrás y el respeto por delante",
+      "enlace": "https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones",
+      "fecha": "24/12/2026",
+      "resumen": "Pocas veces tiene uno la oportunidad de hacerse con un móvil de apariencia distinta. O algo que se sale de lo común. Con la evolución a smartphone, el dispositivo ha adoptado un uniforme estándar: pantalla enorme por delante, cara lisa por detrás y un módulo de cámaras que puede variar en forma y diseño. Y encontrarse con una pantalla en esa zona descoloca, he visto esa mirada más de una vez cuand",
+      "imagen": "https://i.blogs.es/e04d72/xiaomi-18-pro-max-02/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Deborah Wells, psicóloga experta en comportamiento animal: “Los perros pueden vivir las fiestas navideñas de una forma mucho menos positiva que sus dueños”",
+      "enlace": "https://www.xataka.com/magnet/deborah-wells-psicologa-experta-comportamiento-animal-perros-pueden-vivir-fiestas-navidenas-forma-mucho-positiva-que-sus-duenos",
+      "fecha": "24/12/2026",
+      "resumen": "La Navidad es la época del año favorita de muchas personas, pero para otros es un periodo de estrés constante. Incluso quienes disfrutamos de estas fechas podemos sentirnos a veces abrumados con tantos planes y estímulos. Pero lo nuestro no es nada en comparación con lo que sufren los perros . Todo ese estrés es mucho mayor para unos animales que, al fin y al cabo, suelen disfrutar mucho de las ru",
+      "imagen": "https://i.blogs.es/63a993/perro-en-navidad/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Da exactamente igual que los coches incendiados en Gijón sean eléctricos o no",
+      "enlace": "https://www.xataka.com/opinion/da-exactamente-igual-que-coches-incendiados-gijon-sean-electricos-no",
+      "fecha": "24/12/2026",
+      "resumen": "Hace unos días, más de 300 coches eléctricos ardieron en Gijón. Luego supimos que no eran eléctricos . Como era y no era eléctrico el coche que desencadenó un tremendo incendio al sur de Madrid el pasado verano. O el que provocó lo propio en un aparcamiento de Alcorcón hace ya algún tiempo. En lugar de tres centenares de coches eléctricos puros, el agua salada de Gijón bañó a coches con grandes ba",
+      "imagen": "https://i.blogs.es/8b607f/xataka-opinion-coches-incendiados-gijon-lupa/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "Spotify no funciona: los usuarios reportan una caída en plena Nochebuena [Actualización]",
+      "enlace": "https://www.xataka.com/servicios/spotify-no-funciona-usuarios-reportan-caida-plena-nochebuena",
+      "fecha": "24/12/2026",
+      "resumen": "Actualización: A partir de las 13:30, el servicio ha comenzado a recuperar su actividad con normalidad tras casi dos horas de incidencia. Al momento de escribir esta actualización las notificaciones en Downdetector son aisladas dando el servicio por plenamente operativo. Spotify no ha comunicado el motivo de la caída de su servicio de música en streaming. Si hoy, día de Nochebuena, pensabas poner ",
+      "imagen": "https://i.blogs.es/47084a/pexels-indraprojectsofficial-27742641/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "seccion": "Tecnología e IA"
+    },
+    {
+      "titulo": "The problem with crop-based jet fuel",
+      "enlace": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "fecha": "23/12/2026",
+      "resumen": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just ... grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
+      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
+      "fuente": "MIT Technology Review",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "enlace": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "fecha": "23/12/2026",
+      "resumen": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+      "fuente": "MIT Technology Review",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "The Download: Science’s existential AI crisis and the right to know",
+      "enlace": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "fecha": "23/12/2026",
+      "resumen": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;",
+      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+      "fuente": "MIT Technology Review",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+      "enlace": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+      "fecha": "24/12/2026",
+      "resumen": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
+      "imagen": "https://www.kdnuggets.com/wp-content/uploads/5-Fun-Projects-to-Build-Over-the-Holiday-Break-Claude-Code-Local-Models.png",
+      "fuente": "KDnuggets",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+      "enlace": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
+      "fecha": "22/12/2026",
+      "resumen": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
+      "imagen": "https://www.kdnuggets.com/wp-content/uploads/kdn-ai-for-business-automation-how-to-build-and-run-a-company-with-ai-agents-tools-and-real-examples-01.png",
+      "fuente": "KDnuggets",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "Guardio vs Bitdefender: Browser Protection or Full Suite",
+      "enlace": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
+      "fecha": "22/12/2026",
+      "resumen": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
+      "imagen": "https://www.kdnuggets.com/wp-content/uploads/flyd-F7aZ8G7gGBQ-unsplash.png",
+      "fuente": "KDnuggets",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+      "enlace": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+      "fecha": "22/12/2026",
+      "resumen": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
+      "imagen": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-2-concurrency-io-bound-1200x600-1.png",
+      "fuente": "KDnuggets",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+      "enlace": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+      "fecha": "22/12/2026",
+      "resumen": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over the holiday break.",
+      "imagen": "https://www.kdnuggets.com/wp-content/uploads/awan_7_free_courses_learn_ai_engineering_holiday_break_1.png",
+      "fuente": "KDnuggets",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+      "enlace": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+      "fecha": "21/12/2026",
+      "resumen": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+      "imagen": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_quantum_computing_threatening_modern_encryption_ready_4.png",
+      "fuente": "KDnuggets",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+      "enlace": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+      "fecha": "19/12/2026",
+      "resumen": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+      "imagen": "https://www.kdnuggets.com/wp-content/uploads/awan_youre_probably_chatgpt_full_potential_10_plugins_worth_installing_11.png",
+      "fuente": "KDnuggets",
+      "seccion": "Datos y analítica"
+    },
+    {
+      "titulo": "Scientists discover a surprisingly human trait in baboons",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "fecha": "",
+      "resumen": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "imagen": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+      "fecha": "",
+      "resumen": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+      "imagen": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+      "fecha": "",
+      "resumen": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced",
+      "imagen": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "fecha": "",
+      "resumen": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "imagen": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Eating less sugar early in life may protect your mental health for decades",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+      "fecha": "",
+      "resumen": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
+      "imagen": "https://www.sciencedaily.com/images/1920/happy-baby-eating-lollipop.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "This bacteria-powered computer gets more powerful as it grows",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "fecha": "",
+      "resumen": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+      "imagen": "https://www.sciencedaily.com/images/1920/bacteria-powered-computer-processor.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Ozempic may become less effective every time you stop and restart it",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+      "fecha": "",
+      "resumen": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
+      "imagen": "https://www.sciencedaily.com/images/1920/ozempic-semaglutide-injection-pens.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+      "fecha": "",
+      "resumen": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
+      "imagen": "https://www.sciencedaily.com/images/1920/fresh-garlic-close.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+      "fecha": "",
+      "resumen": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
+      "imagen": "https://www.sciencedaily.com/images/1920/woman-with-glass-of-fresh-beetroot-juice.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+      "fecha": "",
+      "resumen": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+      "imagen": "https://www.sciencedaily.com/images/1920/disintegrating-dna.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists discover a better way to make materials glow in the dark",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "fecha": "",
+      "resumen": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+      "imagen": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists discover a hidden weakness in “forever chemicals”",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "fecha": "",
+      "resumen": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
+      "imagen": "https://www.sciencedaily.com/images/1920/flame-based-mass-spectrometry.webp",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+      "fecha": "",
+      "resumen": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests showed that these simple changes could improve nutritional quality by 10% while reducing meal costs by up to 34%.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "AI can predict your risk of death from just one photo of your face",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "fecha": "",
+      "resumen": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibilities for studying biological aging.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "fecha": "",
+      "resumen": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Why do some people develop an irregular heartbeat 40 years too early?",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
+      "fecha": "",
+      "resumen": "Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Engineers create revolutionary new sound technology that could transform music",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+      "fecha": "",
+      "resumen": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "fecha": "",
+      "resumen": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "fecha": "",
+      "resumen": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+      "fecha": "",
+      "resumen": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
+      "fecha": "",
+      "resumen": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening a promising path toward slowing disease progression.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "fecha": "",
+      "resumen": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "fecha": "",
+      "resumen": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+      "fecha": "",
+      "resumen": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system. The breakthrough could reveal previously unknown mechanisms behind type 1 diabetes and open the door to new treatment strategies.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Your pet may not be the stress reliever you think it is",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+      "fecha": "",
+      "resumen": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "fecha": "",
+      "resumen": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Mars may still be capable of supporting life today, scientists say",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+      "fecha": "",
+      "resumen": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery of Martian life.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "This australian frog has a hidden color-shifting superpower",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "fecha": "",
+      "resumen": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Losing muscle as you age could signal a 42% higher risk of dementia",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+      "fecha": "",
+      "resumen": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+      "fecha": "",
+      "resumen": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "fecha": "",
+      "resumen": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+      "fecha": "",
+      "resumen": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "fecha": "",
+      "resumen": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "A 72-year-old invention could unlock more powerful quantum computers",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+      "fecha": "",
+      "resumen": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several limitations of existing amplifiers, potentially making quantum computers more accurate, reliable, and",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+      "fecha": "",
+      "resumen": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+      "fecha": "",
+      "resumen": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "The secret to a longer life may involve less protein, not fewer calories",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+      "fecha": "",
+      "resumen": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "A common dietary fat may be fueling chronic itching",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+      "fecha": "",
+      "resumen": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "enlace": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "fecha": "",
+      "resumen": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+      "imagen": "",
+      "fuente": "ScienceDaily",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "enlace": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "fecha": "25/12/2026",
+      "resumen": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "enlace": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "fecha": "25/12/2026",
+      "resumen": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "fecha": "25/12/2026",
+      "resumen": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "DR Congo floods kill at least 115 in Kinshasa",
+      "enlace": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "enlace": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "enlace": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "enlace": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Couple told to move caravan parked outside their flood-wrecked home",
+      "enlace": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbb3/live/5de33e30-ff7b-11f1-8061-f1fe7bbd3e63.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "enlace": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "enlace": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Final supermoon of 2026 lights up sky across Scotland",
+      "enlace": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3244/live/68fd1b20-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "enlace": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Severe weather threatens busy US holiday travel",
+      "enlace": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "fecha": "23/12/2026",
+      "resumen": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "How the West's new animal arrivals are settling in",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "fecha": "25/12/2026",
+      "resumen": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329d/live/13806c70-fac9-11f1-ae35-e9a3296410f4.png",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Beavers return to valley after 500-year absence",
+      "enlace": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb7/live/700e97e0-fe1c-11f1-8a12-ff4890b186c7.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "fecha": "22/12/2026",
+      "resumen": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "enlace": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "fecha": "22/12/2026",
+      "resumen": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+      "enlace": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+      "fecha": "22/12/2026",
+      "resumen": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d47/live/f6d3cdd0-fd46-11f1-846a-eb263a05727a.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "enlace": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Christmas supermoon shines in festive skies",
+      "enlace": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7d4/live/f4e78ad0-ff8e-11f1-9dfe-497ae87e6995.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Dozens killed in second deadly mudslide in Peru in a week",
+      "enlace": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "fecha": "23/12/2026",
+      "resumen": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Wales' longest drought in 20 years comes to an end",
+      "enlace": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "fecha": "19/12/2026",
+      "resumen": "Parts of the country were under drought status for a total of 148 days.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f35f/live/140d04c0-fd29-11f1-857b-116d6e26972c.png",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "Mistletoe claims world record for its super-sized genome",
+      "enlace": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+      "fecha": "23/12/2026",
+      "resumen": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+      "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "BBC Inside Science",
+      "enlace": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
+      "fecha": "24/12/2026",
+      "resumen": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+      "imagen": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
+      "fuente": "BBC Ciencia",
+      "seccion": "Ciencia"
+    },
+    {
+      "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "enlace": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "fecha": "25/12/2026",
+      "resumen": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "imagen": "https://images.mktw.net/im-88436405",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "enlace": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "fecha": "25/12/2026",
+      "resumen": "“Her employer does not offer any retirement plan.”",
+      "imagen": "https://images.mktw.net/im-85577589",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "enlace": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "fecha": "25/12/2026",
+      "resumen": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "imagen": "https://images.mktw.net/im-62481411",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "enlace": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "fecha": "25/12/2026",
+      "resumen": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "imagen": "https://images.mktw.net/im-81259084",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "enlace": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "fecha": "25/12/2026",
+      "resumen": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "imagen": "https://images.mktw.net/im-88436405",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+      "enlace": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+      "fecha": "25/12/2026",
+      "resumen": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
+      "imagen": "https://images.mktw.net/im-09042543",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "enlace": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "fecha": "24/12/2026",
+      "resumen": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "imagen": "https://images.mktw.net/im-29429589",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Is the stock market open on Christmas? Will the post office deliver mail?",
+      "enlace": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "fecha": "24/12/2026",
+      "resumen": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+      "imagen": "https://images.mktw.net/im-84333710",
+      "fuente": "MarketWatch",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "enlace": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "fecha": "26/12/2026",
+      "resumen": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "enlace": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "fecha": "24/12/2026",
+      "resumen": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108576894-1798045766284-gettyimages-2284010441-AFP_B99C8FE.jpeg?v=1798045787&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "enlace": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "fecha": "25/12/2026",
+      "resumen": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/107273684-1689778222281-young-black-man-in-a-job-interview-2023-04-03-22-51-46-utc.jpg?v=1690293615&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Business is booming in the year-round Christmas town",
+      "enlace": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "fecha": "24/12/2026",
+      "resumen": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108574741-1797614755985-gettyimages-2214390430-516a4548.jpeg?v=1797614780&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+      "enlace": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+      "fecha": "23/12/2026",
+      "resumen": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108575694-1797881401732-gettyimages-1228081063-HOUSING_STARTS.jpeg?v=1797881448&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+      "enlace": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "fecha": "24/12/2026",
+      "resumen": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108576951-1798050404204-gettyimages-159834376-Tim_Allen-001_AQU115-007.jpeg?v=1798050445&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "enlace": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "fecha": "24/12/2026",
+      "resumen": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/107326322-1698772881165-IMG_8209.jpg?v=1698773377&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "enlace": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "fecha": "23/12/2026",
+      "resumen": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108577054-1798063525859-gettyimages-2310650600-AFP_E3C343E.jpeg?v=1798063662&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "enlace": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "fecha": "23/12/2026",
+      "resumen": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "enlace": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "fecha": "24/12/2026",
+      "resumen": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108569288-1797007951931-gettyimages-2241812214-rosebankdemo18-10-25-8.jpeg?v=1797008082&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "enlace": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "fecha": "24/12/2026",
+      "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108029121-1725466612391-gettyimages-2126124799-cros-notitle240402_npyDd.jpeg?v=1753906816&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "enlace": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "fecha": "23/12/2026",
+      "resumen": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108576938-1798049338473-gettyimages-2304972253-AFP_D7N928Y.jpeg?v=1798049356&amp;w=1920&amp;h=1080",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "enlace": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "fecha": "23/12/2026",
+      "resumen": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "enlace": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "fecha": "24/12/2026",
+      "resumen": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "enlace": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "fecha": "23/12/2026",
+      "resumen": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "enlace": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "fecha": "23/12/2026",
+      "resumen": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "enlace": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "fecha": "23/12/2026",
+      "resumen": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "enlace": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "fecha": "24/12/2026",
+      "resumen": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "enlace": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "fecha": "23/12/2026",
+      "resumen": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Japan’s megabanks are betting billions on India’s credit boom",
+      "enlace": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "fecha": "23/12/2026",
+      "resumen": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "enlace": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "fecha": "24/12/2026",
+      "resumen": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "enlace": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "fecha": "23/12/2026",
+      "resumen": "Mike Khouw breaks down an options trade in Chewy.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "enlace": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "fecha": "23/12/2026",
+      "resumen": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    },
+    {
+      "titulo": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+      "enlace": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+      "fecha": "23/12/2026",
+      "resumen": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
+      "imagen": "",
+      "fuente": "CNBC",
+      "seccion": "Mercados y finanzas"
+    }
+  ]
+}

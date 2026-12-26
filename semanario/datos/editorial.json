@@ -1,0 +1,161 @@
+{
+  "titulo": "ATENAS",
+  "bajada": "La ciudad de la sabiduría",
+  "numero": "360",
+  "destacados": [
+    {
+      "titulo": "Europa vio nacer 57 nuevas empresas unicornio durante el año 2026",
+      "resumen": "El ecosistema tecnológico europeo ha registrado la creación de 57 nuevas empresas unicornio a lo largo de 2026. Esto representa un ritmo superior a una nueva compañía valorada en más de mil millones de dólares cada semana.",
+      "por_que": "Refleja la resistencia y el dinamismo del capital de riesgo en Europa pese a las dificultades macroeconómicas.",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "fuente": "TechCrunch",
+      "fecha": "25/12/2026",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800"
+    },
+    {
+      "titulo": "El auge del abandono laboral en IA por temor a la falta de seguridad",
+      "resumen": "Los investigadores de inteligencia artificial están optando por abandonar sus puestos de trabajo ante el temor de que el ritmo de desarrollo supere las medidas de seguridad. Esta tendencia impulsa nuevas demandas de regulación para 2027.",
+      "por_que": "Muestra la creciente tensión ética dentro de los laboratorios de vanguardia que podría ralentizar la carrera hacia la súper inteligencia.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "fuente": "TechCrunch",
+      "fecha": "25/12/2026",
+      "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+    }
+  ],
+  "secciones": [
+    {
+      "nombre": "Tecnología e IA",
+      "icono": "🤖",
+      "noticias": [
+        {
+          "titulo": "La aplicación de tareas Things añade compatibilidad nativa con ChatGPT y Claude",
+          "resumen": "Los usuarios de la popular aplicación de organización pueden solicitar a su asistente de inteligencia artificial preferido que cree tareas, organice proyectos y gestione calendarios directamente. Esta integración busca agilizar la productividad personal.",
+          "por_que": "Evidencia la consolidación de los asistentes conversacionales como capas de interfaz universales para software de productividad.",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "fuente": "TechCrunch",
+          "fecha": "24/12/2026",
+          "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
+        },
+        {
+          "titulo": "Palo Alto Networks adquiere Terra Security para frenar amenazas impulsadas por IA",
+          "resumen": "La compañía de ciberseguridad ha anunciado la compra de Terra Security con el objetivo de ayudar a las organizaciones a parchear vulnerabilidades antes de que los atacantes automatizados puedan explotarlas.",
+          "por_que": "Ilustra cómo la industria de la seguridad defensiva debe adoptar capacidades algorítmicas avanzadas para contrarrestar ciberataques dinámicos.",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "fuente": "TechCrunch",
+          "fecha": "23/12/2026",
+          "imagen": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
+        },
+        {
+          "titulo": "Google libera las habilidades de sus Gemini Gems para todos los usuarios",
+          "resumen": "Las funciones personalizadas de inteligencia artificial de Google pasan a estar disponibles de forma gratuita para cualquier usuario, permitiendo personalizar las interacciones sin necesidad de planes de pago.",
+          "por_que": "Democratiza el acceso a herramientas de personalización algorítmica en un mercado altamente competitivo.",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "fuente": "Wired",
+          "fecha": "26/12/2026",
+          "imagen": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg"
+        }
+      ]
+    },
+    {
+      "nombre": "Datos y analítica",
+      "icono": "📊",
+      "noticias": [
+        {
+          "titulo": "El dilema de los combustibles de aviación sostenibles basados en cultivos",
+          "resumen": "El aumento en los precios del combustible de aviación ha impulsado la búsqueda de alternativas como los carburantes derivados del maíz y la soja. Sin embargo, su escalabilidad genera profundos debates sobre el impacto agrícola y ambiental.",
+          "por_que": "Destaca el conflicto crítico entre la demanda energética del transporte aéreo y la sostenibilidad de los recursos terrestres.",
+          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+          "fuente": "MIT Technology Review",
+          "fecha": "23/12/2026",
+          "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600"
+        },
+        {
+          "titulo": "Estrategias para optimizar código Python con alta carga de operaciones de E/S",
+          "resumen": "Un análisis técnico compara cuatro métodos diferentes para construir un verificador de URLs por lotes en Python, evaluando bucles secuenciales, hilos, programación asíncrona y arquitecturas con colas y semáforos.",
+          "por_que": "Ofrece métricas prácticas de rendimiento para ingenieros que manejan flujos masivos de datos en red.",
+          "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+          "fuente": "KDnuggets",
+          "fecha": "22/12/2026",
+          "imagen": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-2-concurrency-io-bound-1200x600-1.png"
+        },
+        {
+          "titulo": "La convergencia de la IA y la computación cuántica amenaza el cifrado moderno",
+          "resumen": "Los avances recientes en inteligencia artificial y sistemas cuánticos ponen en riesgo los estándares actuales de encriptación de datos, desde la banca en línea hasta las criptomonedas, exigiendo sistemas criptográficamente ágiles.",
+          "por_que": "Subraya la urgencia de migrar hacia arquitecturas de seguridad capaces de resistir futuros descifrados cuánticos.",
+          "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+          "fuente": "KDnuggets",
+          "fecha": "21/12/2026",
+          "imagen": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_quantum_computing_threatening_modern_encryption_ready_4.png"
+        }
+      ]
+    },
+    {
+      "nombre": "Ciencia",
+      "icono": "🔬",
+      "noticias": [
+        {
+          "titulo": "Una mayor ingesta de fibra reduce la presión arterial mediante la microbiota intestinal",
+          "resumen": "Científicos han descubierto que la fibra alimenta bacterias intestinales que aumentan la acidez e inducen a las células inmunitarias a suprimir la inflamación. Este mecanismo biológico ofrece nuevas vías para tratar la hipertensión.",
+          "por_que": "Conecta la dieta microbiológica con la regulación inmunológica y cardiovascular a nivel molecular.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "20/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp"
+        },
+        {
+          "titulo": "La restricción de azúcar en la infancia temprana protege la salud mental a largo plazo",
+          "resumen": "Un estudio histórico basado en el racionamiento de azúcar en el Reino Unido sugiere que limitar este ingrediente durante los primeros 1000 días de vida reduce significativamente el riesgo de sufrir ansiedad y depresión.",
+          "por_que": "Aporta evidencia epidemiológica sobre el impacto duradero de la nutrición temprana en el desarrollo neurológico.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "18/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/happy-baby-eating-lollipop.webp"
+        },
+        {
+          "titulo": "El telescopio South Pole revela el mapa más claro del universo invisible",
+          "resumen": "Utilizando los vestigios de luz del Big Bang, los científicos han creado el mapa más sensible hasta la fecha sobre la distribución de la materia en el cosmos, facilitando el estudio de la materia oscura.",
+          "por_que": "Permite refinar los modelos cosmológicos sobre la estructura y evolución del universo temprano.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "15/12/2026",
+          "imagen": "https://www.sciencedaily.com/images/1920/bacteria-powered-computer-processor.webp"
+        }
+      ]
+    },
+    {
+      "nombre": "Mercados y finanzas",
+      "icono": "💰",
+      "noticias": [
+        {
+          "titulo": "Predicciones financieras para 2027 contemplan ciberataques a bancos centrales y auge de farmacéuticos",
+          "resumen": "Informes de análisis de mercado para 2027 recogen escenarios de riesgo como ciberataques a entidades financieras, cambios estratégicos de grandes corporaciones y el impacto de los fármacos de pérdida de peso en el sector de consumo.",
+          "por_que": "Anticipa los principales vectores de riesgo sistémico y cambios estructurales para los inversores institucionales.",
+          "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+          "fuente": "CNBC",
+          "fecha": "26/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&amp;w=1920&amp;h=1080"
+        },
+        {
+          "titulo": "Inversores institucionales vuelven a apostar por Nvidia y CoreWeave tras correcciones",
+          "resumen": "Gestores de fondos han incrementado su exposición a empresas de infraestructura de inteligencia artificial tras considerar que las recientes caídas en bolsa han situado sus valoraciones en niveles atractivos.",
+          "por_que": "Muestra la confianza del capital de riesgo en el ciclo de gasto a largo plazo en hardware para IA.",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+          "fuente": "CNBC",
+          "fecha": "23/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108576938-1798049338473-gettyimages-2304972253-AFP_D7N928Y.jpeg?v=1798049356&amp;w=1920&amp;h=1080"
+        },
+        {
+          "titulo": "Los principales bancos de Japón destinan miles de millones al mercado de crédito en India",
+          "resumen": "Las grandes instituciones financieras japonesas están realizando importantes inversiones en la economía de la India, aprovechando las oportunidades de expansión en el sector crediticio ante la cautela de los bancos occidentales.",
+          "por_que": "Evidencia un cambio geográfico en los flujos de inversión bancaria asiática hacia mercados emergentes de alta tracción.",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "fuente": "CNBC",
+          "fecha": "23/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&amp;w=1920&amp;h=1080"
+        }
+      ]
+    }
+  ],
+  "cierre": "La automatización avanzada y las tensiones regulatorias exigen una vigilancia analítica rigurosa en este cierre de año. En ATENAS seguiremos decodificando las señales del cambio.",
+  "fecha": "2026-12-26"
+}

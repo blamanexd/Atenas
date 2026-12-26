@@ -1,0 +1,21 @@
+ATENAS — app de Android (codigo fuente)
+=======================================
+
+La app es una ventana WebView que abre https://blamanexd.github.io/Atenas/
+sin barras del navegador. El APK compilado vive en descargas/atenas.apk.
+
+Endurecimiento aplicado:
+- Solo HTTPS (network_security_config.xml prohíbe el tráfico en texto plano).
+- WebView sin acceso a archivos del teléfono, sin geolocalización,
+  sin contenido mixto, navegación segura de Android activada.
+- android:debuggable="false" (no depurable por USB).
+
+La llave de firma (debug.keystore) NO está en el repositorio:
+Android exige la misma firma para actualizar la app instalada, así que
+hay una copia privada fuera del repo. Si se pierde, habrá que desinstalar
+la versión vieja para instalar una firmada con una llave nueva.
+Nunca subir la llave ni compartirla.
+
+Compilar (requiere JDK 17 + Android SDK ya descargados en la carpeta
+temporal de esta PC): ver construir_apk.ps1 en
+%TEMP%\opencode\android-atenas\ (ejecutar con -ExecutionPolicy Bypass).
