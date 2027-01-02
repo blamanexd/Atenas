@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Acerca de Atenas — La ciudad de la sabiduría</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="iconos/atenas-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="iconos/atenas-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#241a12">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Qué es Atenas, cómo se lee, de dónde vienen sus noticias, cuándo se actualiza y cómo funciona por dentro.">
+<style>
+  :root {
+    --tinta: #241a12;
+    --tinta-suave: #4a3c2d;
+    --gris: #6d5f4f;
+    --linea: #b9a888;
+    --acento: #7a1f12;
+    --papel: #f3e9d2;
+  }
+  * { box-sizing: border-box; }
+  html { background: #3a2f22; }
+  body {
+    margin: 0; padding: 26px 14px 66px;
+    color: var(--tinta);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.68;
+    background:
+      radial-gradient(ellipse at 20% 10%, rgba(120,90,50,.10), transparent 60%),
+      linear-gradient(180deg, #efe4c9, #f5ecd9 45%, #eee0c0);
+    min-height: 100vh;
+  }
+  .hoja {
+    max-width: 780px; margin: 0 auto;
+    background: var(--papel);
+    padding: 30px clamp(18px, 5vw, 46px) 40px;
+    border-top: 8px solid var(--tinta);
+    box-shadow: 0 0 0 1px #c9b795, 0 14px 40px rgba(0,0,0,.38);
+  }
+  .antetitulo {
+    text-align: center; text-transform: uppercase; letter-spacing: 3px;
+    font-size: .7rem; color: var(--gris); margin-bottom: 10px;
+  }
+  h1 {
+    text-align: center; font-weight: 400; margin: 4px 0 2px;
+    font-family: "Old English Text MT", Georgia, serif;
+    font-size: clamp(2.1rem, 8vw, 3.2rem); letter-spacing: 2px;
+  }
+  .lema { text-align: center; font-style: italic; color: var(--gris); margin: 0 0 4px; }
+  .filete { border: none; border-top: 3px double var(--tinta); margin: 18px 0 10px; }
+  h2 {
+    font-size: 1.05rem; letter-spacing: 2.5px; text-transform: uppercase;
+    margin: 30px 0 10px; padding-bottom: 5px; border-bottom: 1px solid var(--linea);
+  }
+  h2 .num { color: var(--acento); }
+  h3 { font-size: 1rem; margin: 16px 0 4px; }
+  p { margin: 8px 0; text-align: justify; }
+  .entradilla { font-size: 1.06rem; }
+  .entradilla::first-letter {
+    float: left; font-family: "Old English Text MT", Georgia, serif;
+    font-size: 3.1rem; line-height: .82; padding: 4px 8px 0 0; color: var(--acento);
+  }
+  ul, ol { margin: 8px 0 8px 1.1rem; padding: 0; }
+  li { margin: 7px 0; text-align: left; }
+  .mini { font-size: .86rem; color: var(--gris); }
+  .nota {
+    border: 1px dashed var(--linea); background: rgba(255,255,255,.35);
+    padding: 12px 16px; margin: 16px 0; font-size: .93rem;
+  }
+  .nota b { color: var(--acento); }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .92rem; }
+  th, td { border-bottom: 1px solid var(--linea); padding: 8px 6px; text-align: left; vertical-align: top; }
+  th { text-transform: uppercase; letter-spacing: 1.5px; font-size: .7rem; color: var(--gris); }
+  .volver {
+    display: inline-block; margin-top: 26px; padding: 9px 18px;
+    border: 1px solid var(--tinta); color: var(--tinta); text-decoration: none;
+    text-transform: uppercase; letter-spacing: 2px; font-size: .72rem;
+    background: rgba(255,255,255,.4); box-shadow: 3px 3px 0 rgba(36,26,18,.22);
+  }
+  .volver:hover { background: var(--tinta); color: var(--papel); }
+  footer.pie {
+    margin-top: 34px; padding-top: 16px; border-top: 3px double var(--tinta);
+    text-align: center; font-size: .7rem; color: var(--gris);
+    text-transform: uppercase; letter-spacing: 2.5px;
+  }
+  footer.pie .flor { display: block; font-size: 1.25rem; letter-spacing: 0; margin-bottom: 6px; color: var(--tinta); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <div class="antetitulo">Hecho en Medellín · Año I · Carta al lector</div>
+  <h1>ATENAS</h1>
+  <p class="lema">Acerca del periódico — la ciudad de la sabiduría</p>
+  <hr class="filete">
+
+  <p class="entradilla">Atenas es un periódico diario escrito en español que se arma solo cada mañana. No tiene redacción con personas, ni publicidad, ni cuentas de usuario: es un pequeño sistema automático que lee las noticias del día, las redacta en limpio con ayuda de una inteligencia artificial y las compone con una apariencia de diario antiguo. Esta página explica, sin tecnicismos, qué es, cómo se lee y cómo funciona por dentro.</p>
+
+  <h2><span class="num">I</span> · Qué es Atenas</h2>
+  <p>Atenas es una <b>edición diaria de noticias de tecnología y ciencia</b>, pensada para leerse en un par de minutos y siempre en español. Cada edición trae:</p>
+  <ul>
+    <li><b>Una noticia principal</b>, con su foto y su resumen.</li>
+    <li><b>Secciones</b> (tecnología, ciencia, inteligencia artificial, innovación, entre otras) con notas breves.</li>
+    <li><b>Un párrafo «por qué importa»</b> en cada historia: qué cambia con esa noticia.</li>
+    <li><b>El enlace a la fuente original</b> al pie de cada nota, para comprobarla o leerla completa.</li>
+    <li><b>Una foto en cada historia</b>, descargada de la fuente y validada antes de publicarse.</li>
+  </ul>
+  <p class="mini">El nombre viene de la Atenas clásica, la ciudad de la sabiduría; el icono es el Partenón.</p>
+
+  <h2><span class="num">II</span> · Cómo se lee</h2>
+  <h3>Desde el computador</h3>
+  <p>Se abre la dirección <b>blamanexd.github.io/Atenas</b> en cualquier navegador y aparece la edición del día. Si se prefiere, existe un acceso directo que la abre como una ventana limpia, sin barras del navegador, como si fuera un programa.</p>
+  <h3>Desde el celular</h3>
+  <p>Es exactamente el <b>mismo periódico</b>, con las mismas noticias y el mismo diseño adaptado a la pantalla. Se puede leer por datos móviles o por WiFi: no hace falta instalar nada. Aun así, hay dos comodidades:</p>
+  <ul>
+    <li><b>Android:</b> un botón al final de cada edición permite descargar la app (un archivo APK). Al instalarla, el periódico se abre a pantalla completa, sin barra de direcciones.</li>
+    <li><b>iPhone:</b> en Safari se puede usar «Compartir → Agregar a pantalla de inicio». Queda el icono del Partenón en el teléfono y abre como una app.</li>
+  </ul>
+  <h3>Los tres controles de la edición</h3>
+  <table>
+    <tr><th>Control</th><th>Para qué sirve</th></tr>
+    <tr><td><b>A− / 100% / A+</b></td><td>Cambia el tamaño de la letra en seis pasos. La elección se recuerda en ese dispositivo para la próxima vez.</td></tr>
+    <tr><td><b>Botón de descarga</b></td><td>Lleva a la sección donde se explica cómo instalar Atenas en el celular.</td></tr>
+    <tr><td><b>«Ver fuente»</b></td><td>Abre en otra pestaña el artículo original en el que se basa la nota.</td></tr>
+  </table>
+
+  <h2><span class="num">III</span> · De dónde vienen las noticias</h2>
+  <p>Ninguna noticia se inventa de la nada. Cada mañana el sistema visita <b>diez fuentes periodísticas y científicas de referencia</b> (entre ellas TechCrunch, The Verge, Ars Technica, Nature y otras), toma los titulares publicados ese día y los envía a una inteligencia artificial (Gemini, de Google) con una instrucción muy concreta: <b>redactar en español, en tono de diario, sin exagerar y sin inventar datos</b>.</p>
+  <p>La inteligencia artificial devuelve la edición ordenada por importancia: elige la noticia principal, reparte las demás en secciones, escribe el resumen y el «por qué importa», y propone una imagen para cada historia. Después el sistema:</p>
+  <ul>
+    <li><b>Descarga y valida las fotos</b>: si un archivo no es realmente una imagen, se descarta.</li>
+    <li><b>Comprueba los enlaces</b>: solo se aceptan direcciones web normales (http o https); cualquier enlace manipulado queda anulado.</li>
+    <li><b>Limpia el texto</b>: fuera emojis y adornos que restan seriedad; solo quedan ornamentos tipográficos clásicos.</li>
+    <li><b>Compone la página</b> con el estilo de papel envejecido, columnas y filetes del periódico impreso.</li>
+  </ul>
+  <div class="nota"><b>Honestidad editorial:</b> el texto está escrito por una máquina a partir de fuentes reales, no por un periodista. Por eso cada historia enlaza siempre a su origen: la fuente es la que respalda lo que se lee. Si una fuente no responde, la edición sale igual, con un texto de respaldo, en lugar de quedar en blanco.</div>
+
+  <h2><span class="num">IV</span> · Cuándo se actualiza</h2>
+  <p>Una sola vez al día, a las <b>7:00 de la mañana, hora de Colombia</b>. No hay ediciones a medias ni cambios durante el día: lo que se lee en la mañana es la edición de esa fecha. Se conservan las <b>últimas catorce ediciones</b> en el índice; las más antiguas se retiran para que el archivo no crezca sin control.</p>
+  <p class="mini">El trabajo ocurre en la nube, no en el computador de nadie: si el PC está apagado, la edición sale igual.</p>
+
+  <h2><span class="num">V</span> · Privacidad y seguridad</h2>
+  <p>Atenas se diseñó para pedir lo mínimo posible:</p>
+  <ul>
+    <li><b>Sin cuentas y sin registro:</b> no hay usuarios, contraseñas ni perfiles.</li>
+    <li><b>Sin publicidad ni rastreadores:</b> no hay anuncios, ni analítica de terceros, ni cookies de seguimiento.</li>
+    <li><b>Sin datos personales:</b> lo único que se guarda es el tamaño de letra elegido, y se guarda <b>en el propio dispositivo</b>, no en un servidor.</li>
+    <li><b>Conexión cifrada (HTTPS)</b> en todo el sitio, y la app de Android solo se comunica por HTTPS.</li>
+    <li><b>Enlaces sin fuga de información:</b> al abrir una fuente externa no se le comunica desde qué página se llegó.</li>
+    <li><b>Contenido controlado:</b> una política de seguridad en cada página impide que se ejecute código ajeno aunque el texto viniera manipulado.</li>
+  </ul>
+  <p>Al pulsar «Ver fuente» se sale de Atenas y se entra en el sitio de otra empresa, que tiene sus propias reglas de privacidad; eso ya no está bajo nuestro control.</p>
+
+  <h2><span class="num">VI</span> · Cómo funciona por dentro</h2>
+  <p>Para quien sienta curiosidad, el recorrido diario es este:</p>
+  <ol>
+    <li><b>Suena el reloj.</b> Un servicio gratuito de GitHub (Actions) activa el proceso cada día a las 7:00.</li>
+    <li><b>Recolectar.</b> Un programa en Python visita las diez fuentes y guarda los titulares del día.</li>
+    <li><b>Redactar.</b> Esos titulares se envían a la inteligencia artificial, que devuelve la edición en español.</li>
+    <li><b>Componer.</b> Otro programa arma la página con sus fotos, su estilo y sus controles.</li>
+    <li><b>Publicar.</b> El resultado se sube al sitio y GitHub Pages lo sirve al mundo.</li>
+    <li><b>Leer.</b> La edición aparece en el computador y en el celular, igual en ambos.</li>
+  </ol>
+  <p>Todo el sistema funciona con <b>planes gratuitos</b>: no hay servidores propios, ni bases de datos, ni pagos mensuales. La clave de la inteligencia artificial se guarda cifrada en GitHub y nunca aparece en el código ni en la página.</p>
+
+  <h2><span class="num">VII</span> · Versión y créditos</h2>
+  <table>
+    <tr><th>Dato</th><th>Detalle</th></tr>
+    <tr><td>Versión actual</td><td><b>Atenas v1.0</b> (diciembre de 2026)</td></tr>
+    <tr><td>Periodicidad</td><td>Una edición diaria, 7:00 AM (hora de Colombia)</td></tr>
+    <tr><td>Idioma</td><td>Español</td></tr>
+    <tr><td>Icono</td><td>Grabado del Partenón de 1829, de dominio público (Wikimedia Commons), coloreado a la paleta del periódico</td></tr>
+    <tr><td>Tipografías</td><td>Las del propio sistema (Georgia y Old English Text MT), sin descargas externas</td></tr>
+    <tr><td>Costo</td><td>Ninguno: servicios gratuitos de GitHub y de la IA</td></tr>
+  </table>
+  <p class="mini">Las noticias pertenecen a sus autores y medios originales; Atenas solo las resume y enlaza. Los textos de esta página son una explicación del funcionamiento del periódico.</p>
+
+  <a class="volver" href="resumenes/index.html">Volver a las ediciones</a>
+
+  <footer class="pie">
+    <span class="flor" aria-hidden="true">&#10086;</span>
+    <span>Atenas v1.0 · Hecho en Medellín</span>
+  </footer>
+</div>
+</body>
+</html>

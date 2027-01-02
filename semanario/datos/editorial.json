@@ -1,0 +1,161 @@
+{
+  "titulo": "ATENAS",
+  "bajada": "La ciudad de la sabiduría",
+  "numero": "2",
+  "destacados": [
+    {
+      "titulo": "Estados Unidos veta por ley los vehículos conectados chinos durante quince años",
+      "resumen": "La administración estadounidense ha puesto en vigor la ley Connected Vehicle Security Act, prohibiendo los automóviles vinculados a tecnología china por al menos quince años. La medida busca blindar la seguridad nacional ante posibles riesgos de espionaje y control remoto sobre la infraestructura de transporte. Esta decisión contrasta fuertemente con la postura comercial europea, donde la adopción de estos vehículos sigue en curso.",
+      "por_que": "Refleja cómo la fragmentación geopolítica está imponiendo barreras regulatorias estrictas que transforman las cadenas de suministro de hardware y software conectado.",
+      "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+      "fuente": "Xataka",
+      "fecha": "02/01/2027",
+      "imagen": "https://i.blogs.es/bbf208/imagen-de-chatgpt-2-ene-2027-10_38_07/1024_2000.jpeg"
+    },
+    {
+      "titulo": "Nueva York activa la ley RAISE con mayores exigencias para gigantes de IA",
+      "resumen": "A partir de este mes de enero entra en vigor la ley RAISE en el estado de Nueva York, dirigida a supervisar a compañías líderes como OpenAI, Anthropic, Google y Meta. La normativa impone requisitos estrictos para el reporte obligatorio de incidentes y fallos de seguridad en modelos frontera. Con este marco normativo, los reguladores estatales buscan mitigar riesgos derivados del despliegue masivo de sistemas autónomos.",
+      "por_que": "Establece un precedente regulatorio que obligará a los equipos de desarrollo a auditar con mayor rigor la trazabilidad y la seguridad operativa de sus modelos.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "fuente": "CNBC",
+      "fecha": "01/01/2027",
+      "imagen": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&amp;w=1920&amp;h=1080"
+    }
+  ],
+  "secciones": [
+    {
+      "nombre": "Tecnología e IA",
+      "icono": "🤖",
+      "noticias": [
+        {
+          "titulo": "Plaud sufre una brecha de seguridad en transcripciones y audios confidenciales",
+          "resumen": "La compañía de dispositivos de grabación inteligente Plaud confirmó una intrusión no autorizada en sus bases de datos. Los atacantes consiguieron acceder a grabaciones completas, transcripciones automáticas y resúmenes generados por inteligencia artificial de conversaciones de usuarios. La empresa admitió el incidente mientras evalúa el alcance real de la información comprometida.",
+          "por_que": "Subraya la vulnerabilidad que enfrentan los dispositivos de captura continua cuando integran procesamiento en la nube sin salvaguardas perimetrales adecuadas.",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "fuente": "The Verge",
+          "fecha": "01/01/2027",
+          "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "titulo": "Las empresas de robótica impulsan el regreso de las fusiones con SPAC",
+          "resumen": "Los fabricantes de robots han recurrido de forma masiva a fusiones con vehículos de propósito especial de adquisición para dar el salto a los mercados bursátiles. Esta vía alternativa de financiamiento les permite sortear los plazos tradicionales de una oferta pública de venta y captar capital rápidamente. La necesidad de sostener los intensos costes de investigación y manufactura explica esta reactivación financiera.",
+          "por_que": "Permite monitorizar el flujo de capital que busca liquidez temprana en sectores de automatización física intensivos en capital.",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "fuente": "TechCrunch",
+          "fecha": "01/01/2027",
+          "imagen": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+        },
+        {
+          "titulo": "La banca italiana suspende portales web y aplicaciones ante amenazas de ciberataques",
+          "resumen": "Diversas entidades financieras en Italia desconectaron sus portales y aplicaciones de banca digital de manera temporal durante el fin de semana festivo. La medida preventiva fue ejecutada por el consorcio tecnológico de servicios bancarios CSE para contener posibles intrusiones coordinadas. El corte operativo buscó proteger las plataformas durante días de menor dotación presencial de supervisión.",
+          "por_que": "Ilustra el alto impacto operativo que el riesgo cibernético está generando en infraestructuras críticas del sector financiero europeo.",
+          "url": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
+          "fuente": "Xataka",
+          "fecha": "02/01/2027",
+          "imagen": "https://i.blogs.es/843cc7/banca-d-italia_-mantenimiento-digital-1-/1024_2000.jpeg"
+        }
+      ]
+    },
+    {
+      "nombre": "Datos y analítica",
+      "icono": "📊",
+      "noticias": [
+        {
+          "titulo": "Anthropic envió títulos de conversaciones y datos de ubicación a un tercero",
+          "resumen": "La firma de investigación en inteligencia artificial Anthropic reconoció haber transferido por error títulos de chats y ubicaciones de usuarios a Sift durante más de dos años. La compañía utilizaba dicho proveedor para tareas de prevención de fraude, pero admitió que los registros remitidos excedían las necesidades de seguridad. Los títulos contenían información sensible generada por los propios usuarios en sus sesiones de Claude.",
+          "por_que": "Pone de relieve los riesgos de fuga de metadatos sensibles en las canalizaciones de analítica compartidas con proveedores externos.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "fuente": "The Verge",
+          "fecha": "01/01/2027",
+          "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "titulo": "Un proyecto tridimensional cartografía trece millones de inmuebles en España",
+          "resumen": "Una plataforma digital de acceso público ha integrado datos de catastro para reconstruir trece millones de edificaciones españolas en modelos tridimensionales interactivos. El proyecto permite inspeccionar la morfología, el uso y las características volumétricas de cada inmueble con gran precisión geométrica. La herramienta supera la representación bidimensional estándar y facilita el análisis del tejido urbano a gran escala.",
+          "por_que": "Demuestra el potencial de abrir y transformar datos catastrales en gemelos digitales útiles para modelado territorial y tasación predictiva.",
+          "url": "https://www.xataka.com/servicios/google-maps-catastro-clasico-puedes-ver-tu-casa-otros-13-millones-edificios-espana-3d",
+          "fuente": "Xataka",
+          "fecha": "02/01/2027",
+          "imagen": "https://i.blogs.es/b5f672/vista-aerea-3d-de-ciudad-verde/1024_2000.jpeg"
+        },
+        {
+          "titulo": "Cinco minutos de diálogo con inteligencia artificial logran revertir creencias erróneas",
+          "resumen": "Un experimento de interacción conversacional reveló que casi un tercio de los participantes abandonaron ideas falsas tras dialogar apenas cinco minutos con un chatbot. El poder de persuasión resultó notablemente más alto cuando los usuarios creían interactuar con un experto humano en lugar de una máquina. El hallazgo evidencia la capacidad de estos sistemas para influir en los procesos de análisis crítico y procesamiento cognitivo.",
+          "por_que": "Aporta métricas clave sobre el sesgo de autoridad y la vulnerabilidad analítica de los usuarios frente a salidas generadas por modelos de lenguaje.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "",
+          "imagen": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp"
+        }
+      ]
+    },
+    {
+      "nombre": "Ciencia",
+      "icono": "🔬",
+      "noticias": [
+        {
+          "titulo": "Remolinos magnéticos permiten localizar fallos ocultos en dispositivos cuánticos",
+          "resumen": "Un equipo de físicos descubrió que pequeños torbellinos magnéticos pueden mapear microdefectos internos en hardware cuántico sin necesidad de desarmar los componentes. Esta técnica de diagnóstico no destructivo podría abaratar considerablemente el control de calidad en memorias y sensores avanzados. La inspección magnética reduce los elevados costes vinculados a los métodos analíticos tradicionales de laboratorio.",
+          "por_que": "Abre una vía experimental de bajo coste para optimizar el rendimiento y la fiabilidad de la arquitectura de computación cuántica.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "",
+          "imagen": "https://www.sciencedaily.com/images/1920/mapping-the-energy-landscape.webp"
+        },
+        {
+          "titulo": "Rocas lunares del Apolo 17 conservan huellas químicas desconocidas en la Tierra",
+          "resumen": "Muestras selladas desde 1972 recogidas durante la misión Apolo 17 revelaron una firma de azufre anómala que no tiene equivalente en nuestro planeta. Los científicos barajan que este rastro corresponda a la antigua atmósfera lunar o conserve secuelas del impacto protoplanetario original. El estudio aporta nuevos datos sobre los eventos formativos del sistema Tierra-Luna.",
+          "por_que": "Proporciona parámetros geoquímicos inéditos para contrastar simulaciones sobre la evolución del impacto y formación planetaria temprana.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "",
+          "imagen": "https://www.sciencedaily.com/images/1920/apollo-17-harrison-schmitt-on-moon.webp"
+        },
+        {
+          "titulo": "Identifican dos tipos específicos de células cerebrales implicadas en la depresión",
+          "resumen": "Investigadores localizaron alteraciones genéticas directas en dos subtipos celulares del cerebro humano asociados a la sintomatología depresiva. El hallazgo vincula anomalías funcionales con circuitos que modulan el estrés crónico, el estado de ánimo y los procesos inflamatorios. Este mapeo detallado promete servir de base para el diseño de tratamientos farmacológicos con mayor diana biológica.",
+          "por_que": "Añade precisión a los modelos neurobiológicos al identificar biomarcadores celulares específicos en lugar de correlaciones neurológicas difusas.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+          "fuente": "ScienceDaily",
+          "fecha": "",
+          "imagen": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp"
+        }
+      ]
+    },
+    {
+      "nombre": "Mercados y finanzas",
+      "icono": "💰",
+      "noticias": [
+        {
+          "titulo": "El barril de crudo podría superar los cien dólares ante tensiones bélicas",
+          "resumen": "El precio del petróleo experimentó fuertes repuntes tras conocerse nuevas operaciones militares en Oriente Medio e informes sobre posibles ataques contra infraestructura energética de Irán. Diversos estrategas advierten de que las cotizaciones internacionales podrían cruzar la cota de los 100 dólares por barril de mantenerse la escalada. La prima de riesgo geopolítico vuelve a instalarse con fuerza en los contratos de materias primas.",
+          "por_que": "Incrementa la probabilidad de presiones inflacionarias importadas que condicionen las sendas de tipos de interés de los bancos centrales.",
+          "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+          "fuente": "CNBC",
+          "fecha": "02/01/2027",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108579893-1798884831028-gettyimages-2311937263-AA_02012027_3106741.jpeg?v=1798884855&amp;w=1920&amp;h=1080"
+        },
+        {
+          "titulo": "Donald Trump impone un arancel del 35% al sector automotriz canadiense",
+          "resumen": "La Casa Blanca anunció una subida de aranceles hasta el 35% sobre las importaciones automotrices procedentes de Canadá, justificando la orden en consideraciones de seguridad nacional. La medida impacta de lleno en las cadenas de ensamblaje transfronterizas integradas bajo el acuerdo comercial de Norteamérica. Fabricantes y proveedores anticipan sobrecostes y fricciones logísticas inmediatas.",
+          "por_que": "Altera las matrices de costes en la industria manufacturera y añade volatilidad cambiaria entre el dólar estadounidense y el canadiense.",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "fuente": "CNBC",
+          "fecha": "31/12/2026",
+          "imagen": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&amp;w=1920&amp;h=1080"
+        },
+        {
+          "titulo": "Un tribunal federal frena los futuros perpetuos sobre acciones en plataformas cripto",
+          "resumen": "Un juez federal de Nueva York ordenó suspender temporalmente las autorizaciones para operar contratos de futuros perpetuos sobre valores individuales en plataformas como Kalshi, Coinbase y Bitnomial. La decisión judicial paraliza una de las operativas financieras más negociadas recientemente mientras se resuelve el litigio regulatorio. La medida plantea un nuevo desafío sobre los límites entre los mercados de predicción y las bolsas tradicionales.",
+          "por_que": "Supone una intervención judicial directa que limita la liquidez de nuevos instrumentos derivados híbridos entre criptoactivos y renta variable.",
+          "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+          "fuente": "CNBC",
+          "fecha": "31/12/2026",
+          "imagen": ""
+        }
+      ]
+    }
+  ],
+  "cierre": "El endurecimiento regulatorio y los choques arancelarios marcan el inicio de 2027 con claros límites a la expansión desregulada de la tecnología y el comercio transfronterizo. En este contexto, el control riguroso de la gobernanza de datos y la gestión del riesgo geopolítico resultarán determinantes para la estabilidad operativa de las organizaciones.",
+  "fecha": "2027-01-02"
+}

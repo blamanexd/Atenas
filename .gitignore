@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+
+# Proyectos y notas personales que NO van al repositorio publico de Atenas
+informe-publico/
+.agents/
+.opencode/
+CrosshairApp/
+CrosshairProto/
+tools/
+work/
+*.apk
+!descargas/atenas.apk
+pimeyes-extraccion/
+*.keystore
+*.jks
+DOCUMENTACION.md
+INSTRUCCIONES.md
